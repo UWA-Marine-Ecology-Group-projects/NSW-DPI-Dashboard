@@ -19,7 +19,8 @@
 #     give one value per transect (like DEW). For abundance and biomass this
 #     is the transect total divided by the number of blocks
 #   - Biomass uses the RLS biomass column (grams)
-#   - Size thresholds use size_class > 20 cm and > 30 cm (same as BRUV > 200 mm)
+#   - Size thresholds use size_class >= 20 cm and >= 30 cm (BRUV uses length_mm >= 200 and >= 300)
+#   - B20, B30, A20 and A30 are teleosts (Actinopterygii) only
 #   - ALT/BLT: same large-bodied carnivore list as BRUVs, fish with
 #     size_class (in mm) > length at maturity
 #   - Species richness drops a genus "spp" record in a block when a named
@@ -155,13 +156,42 @@ alt_samples <- lbc_fish %>%
   average_blocks("alt")
 
 ## Abundance and biomass bigger than 20 and 30 cm ----
-fish_bigger_20 <- rls_fish %>% filter(size_class > 20)
-fish_bigger_30 <- rls_fish %>% filter(size_class > 30)
+fish_bigger_20 <- rls_fish %>% filter(size_class >= 20)
+fish_bigger_30 <- rls_fish %>% filter(size_class >= 30)
 
-b20_samples <- fish_bigger_20 %>% transmute(survey_id, value = biomass / 1000) %>% average_blocks("b20")
-a20_samples <- fish_bigger_20 %>% transmute(survey_id, value = total) %>% average_blocks("a20")
-b30_samples <- fish_bigger_30 %>% transmute(survey_id, value = biomass / 1000) %>% average_blocks("b30")
-a30_samples <- fish_bigger_30 %>% transmute(survey_id, value = total) %>% average_blocks("a30")
+# Teleosts only (B20, B30, A20 and A30)
+teleosts_bigger_20 <- fish_bigger_20 %>% filter(class %in% "Actinopterygii")
+teleosts_bigger_30 <- fish_bigger_30 %>% filter(class %in% "Actinopterygii")
+
+b20_samples <- teleosts_bigger_20 %>% transmute(survey_id, value = biomass / 1000) %>% average_blocks("b20")
+a20_samples <- teleosts_bigger_20 %>% transmute(survey_id, value = total) %>% average_blocks("a20")
+b30_samples <- teleosts_bigger_30 %>% transmute(survey_id, value = biomass / 1000) %>% average_blocks("b30")
+a30_samples <- teleosts_bigger_30 %>% transmute(survey_id, value = total) %>% average_blocks("a30")
+
+## Group abundance (elasmobranchs, wrasses, sparids, morwongs) ----
+# Sum of all species in each group, averaged over blocks (zero where none seen).
+# Same groups as the BRUV script:
+#   - Elasmobranchs: class Elasmobranchii (sharks and rays)
+#   - Wrasses: Labridae (and Odacidae, if listed separately)
+#   - Sparids: Sparidae
+#   - Morwongs: Cheilodactylidae, plus Latridae morwongs (not the trumpeters
+#     Latris, Latridopsis and Mendosoma)
+group_fish <- list(
+  elasmobranch_abundance = rls_fish %>% filter(class %in% "Elasmobranchii"),
+  wrasse_abundance       = rls_fish %>% filter(family %in% c("Labridae", "Odacidae")),
+  sparid_abundance       = rls_fish %>% filter(family %in% "Sparidae"),
+  morwong_abundance      = rls_fish %>% filter(family %in% "Cheilodactylidae" |
+                                                 (family %in% "Latridae" & !genus %in% c("Latris", "Latridopsis", "Mendosoma")))
+)
+
+# Species in each group in the RLS data (check these look right)
+lapply(group_fish, function(x) distinct(x, family, genus, species))
+
+group_abundance_samples <- bind_rows(lapply(names(group_fish), function(metric_name) {
+  group_fish[[metric_name]] %>%
+    transmute(survey_id, value = total) %>%
+    average_blocks(metric_name)
+}))
 
 # Combine all metrics ----
 metrics <- bind_rows(
@@ -173,7 +203,8 @@ metrics <- bind_rows(
   b20_samples,
   a20_samples,
   b30_samples,
-  a30_samples
+  a30_samples,
+  group_abundance_samples
 ) %>%
   left_join(
     rls_metadata %>% select(survey_id, campaignid, sample, sample_url, bioregion, status, date, year),
@@ -229,12 +260,13 @@ top_10_by_status <- function(fish_subset, metric_name, use_biomass = FALSE) {
 }
 
 top_10_diagnostic_a_and_b <- bind_rows(
-  top_10_by_status(fish_bigger_20, "a20"),
-  top_10_by_status(fish_bigger_20, "b20", use_biomass = TRUE),
-  top_10_by_status(fish_bigger_30, "a30"),
-  top_10_by_status(fish_bigger_30, "b30", use_biomass = TRUE),
+  top_10_by_status(teleosts_bigger_20, "a20"),
+  top_10_by_status(teleosts_bigger_20, "b20", use_biomass = TRUE),
+  top_10_by_status(teleosts_bigger_30, "a30"),
+  top_10_by_status(teleosts_bigger_30, "b30", use_biomass = TRUE),
   top_10_by_status(lbc_fish, "alt"),
-  top_10_by_status(lbc_fish, "blt", use_biomass = TRUE)
+  top_10_by_status(lbc_fish, "blt", use_biomass = TRUE),
+  bind_rows(lapply(names(group_fish), function(metric_name) top_10_by_status(group_fish[[metric_name]], metric_name)))
 ) %>%
   select(bioregion, year, status, scientific, family, genus, species, metric, value, se) %>%
   left_join(common_names, by = c("family", "genus", "species")) %>%

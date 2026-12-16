@@ -427,7 +427,8 @@ metric_tab_body_ui <- function(metric_id, prefix = "bioregion", year_choices = N
       
     },
     
-    if (metric_id %in% c("a20", "b20", "a30", "b30", "alt", "blt")) {
+    if (metric_id %in% c("a20", "b20", "a30", "b30", "alt", "blt",
+                   "elasmobranch_abundance", "wrasse_abundance", "sparid_abundance", "morwong_abundance")) {
       
       card(
         full_screen = TRUE,
@@ -2969,10 +2970,10 @@ server <- function(input, output, session) {
   #   
   #   # Axis label
   #   x_lab <- dplyr::case_when(
-  #     metric_id == "a20" ~ "Average abundance >20 cm per BRUV",
-  #     metric_id == "a30" ~ "Average abundance >30 cm per BRUV",
-  #     metric_id == "b20" ~ "Average biomass >20 cm per BRUV (kg)",
-  #     metric_id == "b30" ~ "Average biomass >30 cm per BRUV (kg)"
+  #     metric_id == "a20" ~ "Average abundance of teleosts ≥20 cm per BRUV",
+  #     metric_id == "a30" ~ "Average abundance of teleosts ≥30 cm per BRUV",
+  #     metric_id == "b20" ~ "Average biomass of teleosts ≥20 cm per BRUV (kg)",
+  #     metric_id == "b30" ~ "Average biomass of teleosts ≥30 cm per BRUV (kg)"
   #   )
   #   
   #   
@@ -3165,12 +3166,16 @@ server <- function(input, output, session) {
     # ---------------------------------------------------------
     
     x_lab <- dplyr::case_when(
-      metric_id == "a20" ~ "Average abundance >20 cm per",
-      metric_id == "a30" ~ "Average abundance >30 cm per",
-      metric_id == "b20" ~ "Average biomass >20 cm per",
-      metric_id == "b30" ~ "Average biomass >30 cm per",
+      metric_id == "a20" ~ "Average abundance of teleosts ≥20 cm per",
+      metric_id == "a30" ~ "Average abundance of teleosts ≥30 cm per",
+      metric_id == "b20" ~ "Average biomass of teleosts ≥20 cm per",
+      metric_id == "b30" ~ "Average biomass of teleosts ≥30 cm per",
       metric_id == "alt" ~ "Average abundance LT per",
-      metric_id == "blt" ~ "Average biomass LT per"
+      metric_id == "blt" ~ "Average biomass LT per",
+      metric_id == "elasmobranch_abundance" ~ "Average abundance of elasmobranchs per",
+      metric_id == "wrasse_abundance" ~ "Average abundance of wrasses per",
+      metric_id == "sparid_abundance" ~ "Average abundance of sparids per",
+      metric_id == "morwong_abundance" ~ "Average abundance of morwongs per"
     )
     
     # Add BRUV or transect, and kg for biomass
@@ -3254,7 +3259,8 @@ server <- function(input, output, session) {
   }
   
   # MAKE PLOTS -----
-  for (id in c("a20", "b20", "a30", "b30", "alt", "blt")) {
+  for (id in c("a20", "b20", "a30", "b30", "alt", "blt",
+                   "elasmobranch_abundance", "wrasse_abundance", "sparid_abundance", "morwong_abundance")) {
     
     local({
       

@@ -312,6 +312,11 @@ alt_samples <- length_mass_lbc %>%
 
 lh <- CheckEM::australia_life_history
 
+# Teleosts (bony fish) only, for B20, B30, A20 and A30
+teleosts <- CheckEM::australia_life_history %>%
+  dplyr::filter(class %in% "Actinopterygii") %>%
+  dplyr::distinct(family, genus, species)
+
 length_for_size_biomass <- bruv_length %>%
   left_join(CheckEM::australia_life_history) %>%
   dplyr::left_join(genus_length) %>%
@@ -328,7 +333,8 @@ length_for_size_biomass <- bruv_length %>%
   glimpse()
 
 b20_samples <- length_for_size_biomass %>%
-  dplyr::filter(length_mm > 200) %>% # FOR BLT > Length of maturity
+  dplyr::semi_join(teleosts, by = c("family", "genus", "species")) %>% # teleosts only
+  dplyr::filter(length_mm >= 200) %>%
   dplyr::group_by(sample_url) %>%
   dplyr::summarise(biomass_kg = sum(mass_g, na.rm = T)/1000) %>%
   dplyr::right_join(length_samples) %>%
@@ -338,7 +344,8 @@ b20_samples <- length_for_size_biomass %>%
   dplyr::select(campaignid, sample, sample_url, metric, value) 
 
 a20_samples <- length_for_size_biomass %>%
-  dplyr::filter(length_mm > 200) %>% # FOR BLT > Length of maturity
+  dplyr::semi_join(teleosts, by = c("family", "genus", "species")) %>% # teleosts only
+  dplyr::filter(length_mm >= 200) %>%
   dplyr::group_by(sample_url) %>%
   dplyr::summarise(number = sum(count)) %>%
   dplyr::right_join(length_samples) %>%
@@ -348,7 +355,8 @@ a20_samples <- length_for_size_biomass %>%
   dplyr::select(campaignid, sample, sample_url, metric, value) 
 
 b30_samples <- length_for_size_biomass %>%
-  dplyr::filter(length_mm > 300) %>% # FOR BLT > Length of maturity
+  dplyr::semi_join(teleosts, by = c("family", "genus", "species")) %>% # teleosts only
+  dplyr::filter(length_mm >= 300) %>%
   dplyr::group_by(sample_url) %>%
   dplyr::summarise(biomass_kg = sum(mass_g, na.rm = T)/1000) %>%
   dplyr::right_join(length_samples) %>%
@@ -358,7 +366,8 @@ b30_samples <- length_for_size_biomass %>%
   dplyr::select(campaignid, sample, sample_url, metric, value) 
 
 a30_samples <- length_for_size_biomass %>%
-  dplyr::filter(length_mm > 300) %>% # FOR BLT > Length of maturity
+  dplyr::semi_join(teleosts, by = c("family", "genus", "species")) %>% # teleosts only
+  dplyr::filter(length_mm >= 300) %>%
   dplyr::group_by(sample_url) %>%
   dplyr::summarise(number = sum(count)) %>%
   dplyr::right_join(length_samples) %>%
@@ -368,7 +377,7 @@ a30_samples <- length_for_size_biomass %>%
   dplyr::select(campaignid, sample, sample_url, metric, value) 
 
 fish_bigger_20 <- length_for_size_biomass %>%
-  dplyr::filter(length_mm > 200) %>% 
+  dplyr::filter(length_mm >= 200) %>%
   dplyr::group_by(sample_url, family, genus, species) %>%
   dplyr::summarise(number = sum(count), mass_g =sum(mass_g)) %>%
   ungroup() %>%
@@ -384,6 +393,7 @@ fish_bigger_20 <- length_for_size_biomass %>%
 # 152 * 2450
 
 top_10_abundance_bioregion <- fish_bigger_20 %>%
+  dplyr::semi_join(teleosts, by = c("family", "genus", "species")) %>% # teleosts only
   dplyr::full_join(length_samples) %>%
   dplyr::group_by(bioregion, year, scientific) %>%
   dplyr::summarise(avg_number = mean(number), 
@@ -395,6 +405,7 @@ top_10_abundance_bioregion <- fish_bigger_20 %>%
   distinct(bioregion, scientific, year)
 
 top_10_biomass_bioregion <- fish_bigger_20 %>%
+  dplyr::semi_join(teleosts, by = c("family", "genus", "species")) %>% # teleosts only for B20
   dplyr::full_join(length_samples) %>%
   dplyr::group_by(bioregion, year, scientific) %>%
   dplyr::summarise(avg_number = mean(number), avg_mass_g =mean(mass_g)) %>%
@@ -414,16 +425,18 @@ fish_bigger_200_status <- fish_bigger_20 %>%
   ungroup()
 
 top_10_a20 <- fish_bigger_200_status %>%
+  dplyr::semi_join(teleosts, by = c("family", "genus", "species")) %>% # teleosts only
   semi_join(top_10_abundance_bioregion) %>%
   dplyr::mutate(metric = "a20", value = avg_number, se = se_num)
 
 top_10_b20 <- fish_bigger_200_status %>%
+  dplyr::semi_join(teleosts, by = c("family", "genus", "species")) %>% # teleosts only
   semi_join(top_10_biomass_bioregion) %>%
   dplyr::mutate(metric = "b20", value = avg_mass_g / 1000, se = se_mass / 1000)
 
 # Bigger than 30 cm ----
 fish_bigger_30 <- length_for_size_biomass %>%
-  dplyr::filter(length_mm > 300) %>% 
+  dplyr::filter(length_mm >= 300) %>%
   dplyr::group_by(sample_url, family, genus, species) %>%
   dplyr::summarise(number = sum(count), mass_g =sum(mass_g)) %>%
   ungroup() %>%
@@ -440,6 +453,7 @@ length(unique(fish_bigger_30$scientific))
 nrow(fish_bigger_30)
 
 top_10_abundance_bioregion_30 <- fish_bigger_30 %>%
+  dplyr::semi_join(teleosts, by = c("family", "genus", "species")) %>% # teleosts only
   dplyr::full_join(length_samples) %>%
   dplyr::group_by(bioregion, year, scientific) %>%
   dplyr::summarise(avg_number = mean(number), avg_mass_g =mean(mass_g)) %>%
@@ -450,6 +464,7 @@ top_10_abundance_bioregion_30 <- fish_bigger_30 %>%
   distinct(bioregion, scientific, year)
 
 top_10_biomass_bioregion_30 <- fish_bigger_30 %>%
+  dplyr::semi_join(teleosts, by = c("family", "genus", "species")) %>% # teleosts only for B30
   dplyr::full_join(length_samples) %>%
   dplyr::group_by(bioregion, scientific, year) %>%
   dplyr::summarise(avg_number = mean(number), avg_mass_g =mean(mass_g)) %>%
@@ -469,13 +484,83 @@ fish_bigger_300_status <- fish_bigger_30 %>%
   ungroup()
 
 top_10_a30 <- fish_bigger_300_status %>%
+  dplyr::semi_join(teleosts, by = c("family", "genus", "species")) %>% # teleosts only
   semi_join(top_10_abundance_bioregion_30) %>%
   dplyr::mutate(metric = "a30", value = avg_number, se = se_num)
 
 top_10_b30 <- fish_bigger_300_status %>%
+  dplyr::semi_join(teleosts, by = c("family", "genus", "species")) %>% # teleosts only
   semi_join(top_10_biomass_bioregion_30) %>%
   dplyr::mutate(metric = "b30", 
                 value = avg_mass_g / 1000, se = se_mass / 1000)
+
+# Group abundance metrics ----
+# Sum of MaxN for all species in each group, per BRUV (zero where none seen)
+#   - Elasmobranchs: class Elasmobranchii (sharks and rays)
+#   - Wrasses: Labridae (and Odacidae, if listed separately)
+#   - Sparids: Sparidae
+#   - Morwongs: Cheilodactylidae, plus Latridae morwongs (not the trumpeters
+#     Latris, Latridopsis and Mendosoma)
+group_species <- CheckEM::australia_life_history %>%
+  dplyr::mutate(
+    group = dplyr::case_when(
+      class %in% "Elasmobranchii" ~ "elasmobranch_abundance",
+      family %in% c("Labridae", "Odacidae") ~ "wrasse_abundance",
+      family %in% "Sparidae" ~ "sparid_abundance",
+      family %in% "Cheilodactylidae" ~ "morwong_abundance",
+      family %in% "Latridae" & !genus %in% c("Latris", "Latridopsis", "Mendosoma") ~ "morwong_abundance"
+    )
+  ) %>%
+  dplyr::filter(!is.na(group)) %>%
+  dplyr::distinct(family, genus, species, group)
+
+group_metric_names <- c("elasmobranch_abundance", "wrasse_abundance", "sparid_abundance", "morwong_abundance")
+
+count_samples_df <- sf::st_drop_geometry(count_samples)
+
+group_abundance_samples <- dplyr::bind_rows(lapply(group_metric_names, function(metric_name) {
+  bruv_count %>%
+    dplyr::semi_join(dplyr::filter(group_species, group == metric_name), by = c("family", "genus", "species")) %>%
+    dplyr::group_by(sample_url) %>%
+    dplyr::summarise(value = sum(count), .groups = "drop") %>%
+    dplyr::right_join(count_samples_df, by = "sample_url") %>%
+    dplyr::mutate(value = tidyr::replace_na(value, 0), metric = metric_name) %>%
+    dplyr::select(campaignid, sample, sample_url, metric, value)
+}))
+
+group_abundance_samples %>% dplyr::count(metric) # one row per successful count BRUV for each group
+
+# Top 10 species in each group (average MaxN per BRUV, zeros included), by status
+group_top_10 <- dplyr::bind_rows(lapply(group_metric_names, function(metric_name) {
+
+  species_values <- bruv_count %>%
+    dplyr::semi_join(dplyr::filter(group_species, group == metric_name), by = c("family", "genus", "species")) %>%
+    dplyr::group_by(sample_url, family, genus, species) %>%
+    dplyr::summarise(value = sum(count), .groups = "drop") %>%
+    dplyr::mutate(scientific = paste(family, genus, species)) %>%
+    tidyr::complete(sample_url = count_samples_df$sample_url,
+                    tidyr::nesting(scientific, family, genus, species),
+                    fill = list(value = 0)) %>%
+    dplyr::inner_join(count_samples_df %>% dplyr::select(sample_url, bioregion, year, status), by = "sample_url")
+
+  top_10 <- species_values %>%
+    dplyr::group_by(bioregion, year, scientific) %>%
+    dplyr::summarise(average = mean(value), .groups = "drop") %>%
+    dplyr::group_by(bioregion, year) %>%
+    dplyr::slice_max(average, n = 10, with_ties = FALSE) %>%
+    dplyr::ungroup() %>%
+    dplyr::distinct(bioregion, year, scientific)
+
+  species_values %>%
+    dplyr::semi_join(top_10, by = c("bioregion", "year", "scientific")) %>%
+    dplyr::group_by(bioregion, year, status, scientific, family, genus, species) %>%
+    dplyr::summarise(
+      se    = sd(value, na.rm = TRUE) / sqrt(sum(!is.na(value))),
+      value = mean(value),
+      .groups = "drop"
+    ) %>%
+    dplyr::mutate(metric = metric_name)
+}))
 
 # Diagnostic plots for a20, b20, a30 and b30 ----
 top_10_diagnostic_a_and_b <- bind_rows(top_10_a20, 
@@ -483,7 +568,8 @@ top_10_diagnostic_a_and_b <- bind_rows(top_10_a20,
                                        top_10_a30, 
                                        top_10_b30,
                                        top_10_alt,
-                                       top_10_blt) %>%
+                                       top_10_blt,
+                                       group_top_10) %>%
   dplyr::select(bioregion, year, status, scientific, family, genus, species, metric, value, se) %>%
   dplyr::left_join(
     common_names,
@@ -499,7 +585,8 @@ metrics <- bind_rows(total_abundance_samples,
                      b20_samples,
                      a20_samples,
                      b30_samples,
-                     a30_samples) %>%
+                     a30_samples,
+                     group_abundance_samples) %>%
   left_join(bioregions) %>%
   left_join(count_samples %>% 
               select(sample_url, sample, date_time, date, status)) %>%

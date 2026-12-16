@@ -66,10 +66,14 @@ metric_defs <- c(
   alt   = "Abundance of large teleosts",
   blt   = "Biomass of large teleosts (BLT)",
   species = "Choose a species",
-  b20 = "Biomass greater than 20 cm",
-  b30 = "Biomass greater than 30 cm",
-  a20 = "Abundance greater than 20 cm",
-  a30 = "Abundance greater than 30 cm"
+  b20 = "Biomass of teleosts ≥ 20 cm",
+  b30 = "Biomass of teleosts ≥ 30 cm",
+  a20 = "Abundance of teleosts ≥ 20 cm",
+  a30 = "Abundance of teleosts ≥ 30 cm",
+  elasmobranch_abundance = "Abundance of elasmobranchs (sharks and rays)",
+  wrasse_abundance = "Abundance of wrasses",
+  sparid_abundance = "Abundance of sparids",
+  morwong_abundance = "Abundance of morwongs"
 )
 
 metric_y_lab <- list(
@@ -82,7 +86,11 @@ metric_y_lab <- list(
   b20 = "Biomass (kg)",
   b30 = "Biomass (kg)",
   a20 = "Average no. individuals",
-  a30 = "Average no. individuals"
+  a30 = "Average no. individuals",
+  elasmobranch_abundance = "Average no. individuals",
+  wrasse_abundance = "Average no. individuals",
+  sparid_abundance = "Average no. individuals",
+  morwong_abundance = "Average no. individuals"
 )
 
 # Deploy app ----
