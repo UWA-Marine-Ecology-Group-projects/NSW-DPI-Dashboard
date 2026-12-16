@@ -1,0 +1,58 @@
+survey_id,program,location,site_code,site_name,bioregion,status,date,year,depth_m,latitude_dd,longitude_dd
+912346126,RLS,Cod Grounds,CG1,Nth of Pinnacles (662),Manning Shelf,Fished,2016-04-21,2016,26,-31.68,152.91
+923401754,RLS,Cod Grounds,CG3,SW flats (66B),Manning Shelf,Fished,2023-05-31,2023,26,-31.68,152.91
+912346111,RLS,Cod Grounds,CG3,SW flats (66B),Manning Shelf,Fished,2016-04-19,2016,26,-31.68,152.91
+2001166,RLS,Cod Grounds,CG3,SW flats (66B),Manning Shelf,Fished,2009-05-14,2009,26,-31.68,152.91
+2001293,RLS,Cod Grounds,CG8,Cod Grounds Pinnacles,Manning Shelf,Fished,2009-05-17,2009,26,-31.68,152.91
+912346127,RLS,Cod Grounds,CG8,Cod Grounds Pinnacles,Manning Shelf,Fished,2016-04-21,2016,26,-31.68,152.91
+923401751,RLS,Cod Grounds,CG8,Cod Grounds Pinnacles,Manning Shelf,Fished,2023-05-31,2023,26,-31.68,152.91
+2001309,RLS,Cod Grounds,CG9,Geek Flats (667),Manning Shelf,Fished,2009-05-16,2009,26,-31.68,152.91
+912346112,RLS,Solitary Islands,PIMP1,Pimpernel Rock,Tweed-Moreton,Fished,2016-04-20,2016,26,-29.7,153.4
+923402133,RLS,Solitary Islands,PIMP1,Pimpernel Rock,Tweed-Moreton,Fished,2023-06-14,2023,26,-29.7,153.4
+923401758,RLS,Cod Grounds,CG1,Nth of Pinnacles (662),Manning Shelf,Fished,2023-05-31,2023,26.5,-31.68,152.91
+923401746,RLS,Cod Grounds,CG9,Geek Flats (667),Manning Shelf,Fished,2023-06-01,2023,26.5,-31.68,152.91
+912346114,RLS,Cod Grounds,CG1,Nth of Pinnacles (662),Manning Shelf,Fished,2016-04-21,2016,27,-31.68,152.91
+923401756,RLS,Cod Grounds,CG1,Nth of Pinnacles (662),Manning Shelf,Fished,2023-05-31,2023,27,-31.68,152.91
+2001019,RLS,Cod Grounds,CG1,Nth of Pinnacles (662),Manning Shelf,Fished,2009-05-14,2009,27,-31.68,152.91
+923401748,RLS,Cod Grounds,CG2,Cod Gardens (CODGAR),Manning Shelf,Fished,2023-06-02,2023,27,-31.68,152.91
+923401753,RLS,Cod Grounds,CG3,SW flats (66B),Manning Shelf,Fished,2023-05-31,2023,27,-31.68,152.91
+2001167,RLS,Cod Grounds,CG3,SW flats (66B),Manning Shelf,Fished,2009-05-14,2009,27,-31.68,152.91
+912346123,RLS,Cod Grounds,CG8,Cod Grounds Pinnacles,Manning Shelf,Fished,2016-04-18,2016,27,-31.68,152.91
+923401750,RLS,Cod Grounds,CG9,Geek Flats (667),Manning Shelf,Fished,2023-06-01,2023,27,-31.68,152.91
+2001310,RLS,Cod Grounds,CG9,Geek Flats (667),Manning Shelf,Fished,2009-05-16,2009,27,-31.68,152.91
+2001109,RLS,Cod Grounds,CG2,Cod Gardens (CODGAR),Manning Shelf,Fished,2009-05-14,2009,28,-31.68,152.91
+912346109,RLS,Cod Grounds,CG2,Cod Gardens (CODGAR),Manning Shelf,Fished,2016-04-18,2016,28,-31.68,152.91
+912346124,RLS,Cod Grounds,CG6,Z - 1 - 28 (M2-28),Manning Shelf,Fished,2016-04-19,2016,28,-31.72,152.88
+912346121,RLS,Cod Grounds,CG9,Geek Flats (667),Manning Shelf,Fished,2016-04-21,2016,28,-31.68,152.91
+923401752,RLS,Cod Grounds,CG4,Z - 3 (666),Manning Shelf,Fished,2023-06-01,2023,28.5,-31.71,152.9
+923401757,RLS,Cod Grounds,CG11,SE lumps (66A),Manning Shelf,Fished,2023-06-02,2023,29,-31.68,152.91
+2000883,RLS,Cod Grounds,CG11,SE lumps (66A),Manning Shelf,Fished,2009-05-17,2009,29,-31.68,152.91
+2001108,RLS,Cod Grounds,CG2,Cod Gardens (CODGAR),Manning Shelf,Fished,2009-05-12,2009,29,-31.68,152.91
+923401747,RLS,Cod Grounds,CG2,Cod Gardens (CODGAR),Manning Shelf,Fished,2023-06-02,2023,29,-31.68,152.91
+912346122,RLS,Cod Grounds,CG2,Cod Gardens (CODGAR),Manning Shelf,Fished,2016-04-18,2016,29,-31.68,152.91
+2001208,RLS,Cod Grounds,CG4,Z - 3 (666),Manning Shelf,Fished,2009-05-15,2009,29,-31.71,152.9
+923401745,RLS,Cod Grounds,CG4,Z - 3 (666),Manning Shelf,Fished,2023-06-01,2023,29,-31.71,152.9
+2001252,RLS,Cod Grounds,CG6,Z - 1 - 28 (M2-28),Manning Shelf,Fished,2009-05-15,2009,29,-31.72,152.88
+912346110,RLS,Cod Grounds,CG6,Z - 1 - 28 (M2-28),Manning Shelf,Fished,2016-04-19,2016,29,-31.72,152.88
+923401744,RLS,Cod Grounds,CG6,Z - 1 - 28 (M2-28),Manning Shelf,Fished,2023-06-01,2023,29,-31.72,152.88
+923401741,RLS,Cod Grounds,CG6,Z - 1 - 28 (M2-28),Manning Shelf,Fished,2023-06-01,2023,29.1,-31.72,152.88
+923401742,RLS,Cod Grounds,CG10,Steves Bommie (668),Manning Shelf,Fished,2023-06-02,2023,29.5,-31.68,152.91
+2001209,RLS,Cod Grounds,CG4,Z - 3 (666),Manning Shelf,Fished,2009-05-15,2009,29.5,-31.71,152.9
+2001253,RLS,Cod Grounds,CG6,Z - 1 - 28 (M2-28),Manning Shelf,Fished,2009-05-15,2009,29.5,-31.72,152.88
+2000859,RLS,Cod Grounds,CG10,Steves Bommie (668),Manning Shelf,Fished,2009-05-17,2009,30,-31.68,152.91
+923401743,RLS,Cod Grounds,CG10,Steves Bommie (668),Manning Shelf,Fished,2023-06-02,2023,30,-31.68,152.91
+912346117,RLS,Cod Grounds,CG11,SE lumps (66A),Manning Shelf,Fished,2016-04-19,2016,30,-31.68,152.91
+923401755,RLS,Cod Grounds,CG11,SE lumps (66A),Manning Shelf,Fished,2023-06-02,2023,30,-31.68,152.91
+2001020,RLS,Cod Grounds,CG1,Nth of Pinnacles (662),Manning Shelf,Fished,2009-05-14,2009,31,-31.68,152.91
+2000860,RLS,Cod Grounds,CG10,Steves Bommie (668),Manning Shelf,Fished,2009-05-17,2009,31,-31.68,152.91
+2001291,RLS,Cod Grounds,CG8,Cod Grounds Pinnacles,Manning Shelf,Fished,2009-05-16,2009,32,-31.68,152.91
+2000884,RLS,Cod Grounds,CG11,SE lumps (66A),Manning Shelf,Fished,2009-05-17,2009,33,-31.68,152.91
+2001274,RLS,Cod Grounds,CG7,Leahs Lumps (L-BUMP),Manning Shelf,Fished,2009-05-15,2009,35,-31.73,152.87
+912346119,RLS,Solitary Islands,PIMP1,Pimpernel Rock,Tweed-Moreton,Fished,2016-04-20,2016,35,-29.7,153.4
+912346120,RLS,Cod Grounds,CG10,Steves Bommie (668),Manning Shelf,Fished,2016-04-21,2016,36,-31.68,152.91
+2001110,RLS,Cod Grounds,CG2,Cod Gardens (CODGAR),Manning Shelf,Fished,2009-05-14,2009,36,-31.68,152.91
+2001292,RLS,Cod Grounds,CG8,Cod Grounds Pinnacles,Manning Shelf,Fished,2009-05-16,2009,36,-31.68,152.91
+2000861,RLS,Cod Grounds,CG10,Steves Bommie (668),Manning Shelf,Fished,2009-05-17,2009,36.5,-31.68,152.91
+912346116,RLS,Cod Grounds,CG7,Leahs Lumps (L-BUMP),Manning Shelf,Fished,2016-04-19,2016,38,-31.73,152.87
+912346118,RLS,Solitary Islands,PIMP1,Pimpernel Rock,Tweed-Moreton,Fished,2016-04-20,2016,38,-29.7,153.4
+2001239,RLS,Cod Grounds,CG5,Deep Wall (665),Manning Shelf,Fished,2009-05-15,2009,42,-31.69,152.9

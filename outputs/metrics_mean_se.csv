@@ -203,6 +203,46 @@ blt,Tweed-Moreton,2022,Fished,44,0.6226887342728719,0.4169316305755598
 blt,Tweed-Moreton,2022,No-Take,23,2.6049716714122044,0.8336547580602023
 blt,Tweed-Moreton,2023,Fished,45,0.13916232430177675,0.06242251389476026
 blt,Tweed-Moreton,2023,No-Take,24,2.3959437375823804,1.032264477806967
+bycatch_abundance,Batemans Shelf,2010,Fished,16,3.8125,2.0437277012035304
+bycatch_abundance,Batemans Shelf,2010,No-Take,15,6.6,3.6316072789567193
+bycatch_abundance,Batemans Shelf,2011,Fished,44,2.6818181818181817,0.38162433416070546
+bycatch_abundance,Batemans Shelf,2011,No-Take,16,2.9375,0.5120933345917845
+bycatch_abundance,Batemans Shelf,2015,Fished,99,2.1313131313131315,0.3114811454115817
+bycatch_abundance,Batemans Shelf,2015,No-Take,62,2.161290322580645,0.2552396955047187
+bycatch_abundance,Batemans Shelf,2016,Fished,99,2.5353535353535355,0.2936534527323225
+bycatch_abundance,Batemans Shelf,2016,No-Take,64,2.78125,0.3344243677396957
+bycatch_abundance,Batemans Shelf,2022,Fished,120,2.7583333333333333,0.25409691608473367
+bycatch_abundance,Batemans Shelf,2022,No-Take,64,3.9375,0.6743879500279176
+bycatch_abundance,Hawkesbury Shelf,2019,Fished,336,3.4851190476190474,0.7021006504346646
+bycatch_abundance,Hawkesbury Shelf,2022,Fished,113,5.716814159292035,1.4041471122779705
+bycatch_abundance,Manning Shelf,2009,Fished,53,5.7924528301886795,1.5244401029251406
+bycatch_abundance,Manning Shelf,2009,No-Take,38,4.842105263157895,0.5233200661090911
+bycatch_abundance,Manning Shelf,2010,Fished,61,4.213114754098361,0.48424057726069475
+bycatch_abundance,Manning Shelf,2010,No-Take,40,4.675,0.4660080058737849
+bycatch_abundance,Manning Shelf,2011,Fished,64,3.9375,0.29703812352187525
+bycatch_abundance,Manning Shelf,2011,No-Take,40,4.675,0.43173398148539427
+bycatch_abundance,Manning Shelf,2013,Fished,63,4.222222222222222,0.594584040726936
+bycatch_abundance,Manning Shelf,2013,No-Take,44,4.4772727272727275,0.4925326492044818
+bycatch_abundance,Manning Shelf,2015,Fished,73,4.136986301369863,0.46421201646475124
+bycatch_abundance,Manning Shelf,2015,No-Take,39,4.769230769230769,0.6378328042543068
+bycatch_abundance,Manning Shelf,2016,Fished,88,4.329545454545454,0.2983416332370359
+bycatch_abundance,Manning Shelf,2016,No-Take,39,6.0256410256410255,0.7701299288237977
+bycatch_abundance,Manning Shelf,2017,Fished,72,4.458333333333333,0.35654922159197094
+bycatch_abundance,Manning Shelf,2017,No-Take,40,4.5,0.38563966175427117
+bycatch_abundance,Manning Shelf,2022,Fished,57,4.964912280701754,0.3925727366480471
+bycatch_abundance,Manning Shelf,2022,No-Take,40,5.525,0.5163822625009896
+bycatch_abundance,Tweed-Moreton,2010,Fished,40,3.95,0.4442654554112832
+bycatch_abundance,Tweed-Moreton,2010,No-Take,24,2.125,0.3961430900900418
+bycatch_abundance,Tweed-Moreton,2011,Fished,48,3.2708333333333335,0.30761549081462936
+bycatch_abundance,Tweed-Moreton,2011,No-Take,24,2.8333333333333335,0.42845639127810103
+bycatch_abundance,Tweed-Moreton,2015,Fished,82,3.573170731707317,0.2771160072658206
+bycatch_abundance,Tweed-Moreton,2015,No-Take,44,3.6136363636363638,0.5557844094802021
+bycatch_abundance,Tweed-Moreton,2016,Fished,48,3.1458333333333335,0.3275061356868441
+bycatch_abundance,Tweed-Moreton,2016,No-Take,24,1.875,0.400690075035412
+bycatch_abundance,Tweed-Moreton,2022,Fished,47,2.723404255319149,0.2446506838982701
+bycatch_abundance,Tweed-Moreton,2022,No-Take,23,1.7391304347826086,0.34559561522999244
+bycatch_abundance,Tweed-Moreton,2023,Fished,48,2.3541666666666665,0.2427852262302015
+bycatch_abundance,Tweed-Moreton,2023,No-Take,24,1.4583333333333333,0.2821961407173188
 cti,Batemans Shelf,2010,Fished,16,18.98667896170557,0.11247890895771265
 cti,Batemans Shelf,2010,No-Take,15,18.943657488987327,0.11824347533682836
 cti,Batemans Shelf,2011,Fished,44,19.082021940503157,0.028531148110421584
@@ -283,6 +323,126 @@ elasmobranch_abundance,Tweed-Moreton,2022,Fished,47,0.48936170212765956,0.104798
 elasmobranch_abundance,Tweed-Moreton,2022,No-Take,23,0.4782608695652174,0.12367184068902781
 elasmobranch_abundance,Tweed-Moreton,2023,Fished,48,0.20833333333333334,0.07854129630064868
 elasmobranch_abundance,Tweed-Moreton,2023,No-Take,24,0.4583333333333333,0.14718575794891015
+herbivore_abundance,Batemans Shelf,2010,Fished,16,1.75,0.4425306015783918
+herbivore_abundance,Batemans Shelf,2010,No-Take,15,2.4,0.43424811867344754
+herbivore_abundance,Batemans Shelf,2011,Fished,44,3.1818181818181817,0.30373420712165705
+herbivore_abundance,Batemans Shelf,2011,No-Take,16,3.25,0.4958158260214505
+herbivore_abundance,Batemans Shelf,2015,Fished,99,3.4444444444444446,0.28289453533880116
+herbivore_abundance,Batemans Shelf,2015,No-Take,62,3.032258064516129,0.23107106044205286
+herbivore_abundance,Batemans Shelf,2016,Fished,99,3.898989898989899,0.31700741667239263
+herbivore_abundance,Batemans Shelf,2016,No-Take,64,3.109375,0.35642987487634237
+herbivore_abundance,Batemans Shelf,2022,Fished,120,3.808333333333333,0.35232239368837226
+herbivore_abundance,Batemans Shelf,2022,No-Take,64,4.234375,0.6750742858520467
+herbivore_abundance,Hawkesbury Shelf,2019,Fished,336,3.080357142857143,0.23489987805645007
+herbivore_abundance,Hawkesbury Shelf,2022,Fished,113,2.893805309734513,0.3307757307427811
+herbivore_abundance,Manning Shelf,2009,Fished,53,5.018867924528302,0.7559587027474485
+herbivore_abundance,Manning Shelf,2009,No-Take,38,4.184210526315789,0.5841131235040323
+herbivore_abundance,Manning Shelf,2010,Fished,61,6.098360655737705,0.4470332795479334
+herbivore_abundance,Manning Shelf,2010,No-Take,40,5.2,0.5982881562831726
+herbivore_abundance,Manning Shelf,2011,Fished,64,3.65625,0.3364576422667236
+herbivore_abundance,Manning Shelf,2011,No-Take,40,4.7,0.6990836492995303
+herbivore_abundance,Manning Shelf,2013,Fished,63,5.5396825396825395,0.7310764730412318
+herbivore_abundance,Manning Shelf,2013,No-Take,44,5,0.7624928516630233
+herbivore_abundance,Manning Shelf,2015,Fished,73,4.917808219178082,0.7956678327656563
+herbivore_abundance,Manning Shelf,2015,No-Take,39,3.923076923076923,0.7432872017038601
+herbivore_abundance,Manning Shelf,2016,Fished,88,5.3522727272727275,1.9242471809401545
+herbivore_abundance,Manning Shelf,2016,No-Take,39,5.435897435897436,1.421255110383776
+herbivore_abundance,Manning Shelf,2017,Fished,72,4.125,0.4952582276450117
+herbivore_abundance,Manning Shelf,2017,No-Take,40,5.025,1.150522456572197
+herbivore_abundance,Manning Shelf,2022,Fished,57,3.7017543859649122,0.3917738979861941
+herbivore_abundance,Manning Shelf,2022,No-Take,40,4.925,1.148793960683361
+herbivore_abundance,Tweed-Moreton,2010,Fished,40,3.325,0.4227315023474393
+herbivore_abundance,Tweed-Moreton,2010,No-Take,24,6.25,2.474690728737341
+herbivore_abundance,Tweed-Moreton,2011,Fished,48,2.9375,1.0929359939536407
+herbivore_abundance,Tweed-Moreton,2011,No-Take,24,2.0833333333333335,0.4034123769714061
+herbivore_abundance,Tweed-Moreton,2015,Fished,82,3.792682926829268,0.5129276676048333
+herbivore_abundance,Tweed-Moreton,2015,No-Take,44,4.931818181818182,1.1108715733639818
+herbivore_abundance,Tweed-Moreton,2016,Fished,48,3.2291666666666665,0.49576181020589805
+herbivore_abundance,Tweed-Moreton,2016,No-Take,24,1.75,0.42242399196246805
+herbivore_abundance,Tweed-Moreton,2022,Fished,47,2.4680851063829787,0.535381855849095
+herbivore_abundance,Tweed-Moreton,2022,No-Take,23,1.6521739130434783,0.324303422873771
+herbivore_abundance,Tweed-Moreton,2023,Fished,48,5.041666666666667,1.4467370762680758
+herbivore_abundance,Tweed-Moreton,2023,No-Take,24,2.6666666666666665,0.5166316023632183
+inverse_simpson,Batemans Shelf,2010,Fished,16,4.535050060817793,0.5445632617656878
+inverse_simpson,Batemans Shelf,2010,No-Take,15,6.738971288218041,0.8733860068476306
+inverse_simpson,Batemans Shelf,2011,Fished,44,6.284345015152322,0.44592745152879537
+inverse_simpson,Batemans Shelf,2011,No-Take,16,7.363534207233537,0.7934641727536621
+inverse_simpson,Batemans Shelf,2015,Fished,99,4.813597906300535,0.24598520341239696
+inverse_simpson,Batemans Shelf,2015,No-Take,62,4.973786116492584,0.30576834468266856
+inverse_simpson,Batemans Shelf,2016,Fished,99,5.709143142349885,0.2741830757909404
+inverse_simpson,Batemans Shelf,2016,No-Take,64,5.465650302308002,0.3269806521789865
+inverse_simpson,Batemans Shelf,2022,Fished,120,6.156458807674033,0.2673268608295012
+inverse_simpson,Batemans Shelf,2022,No-Take,64,5.600760613592015,0.394019855930546
+inverse_simpson,Hawkesbury Shelf,2019,Fished,336,5.147400998787095,0.14833292336533857
+inverse_simpson,Hawkesbury Shelf,2022,Fished,113,5.959498065024443,0.2797771531032681
+inverse_simpson,Manning Shelf,2009,Fished,53,4.827137332902155,0.386717352908318
+inverse_simpson,Manning Shelf,2009,No-Take,38,4.2680805315885255,0.33970723164919625
+inverse_simpson,Manning Shelf,2010,Fished,61,7.082214114574708,0.4293474653166492
+inverse_simpson,Manning Shelf,2010,No-Take,40,6.725662827477233,0.623634632889326
+inverse_simpson,Manning Shelf,2011,Fished,64,5.947067708193646,0.45912992757212817
+inverse_simpson,Manning Shelf,2011,No-Take,40,6.616155826439512,0.44865356818581126
+inverse_simpson,Manning Shelf,2013,Fished,63,6.200513372726391,0.4267062442876664
+inverse_simpson,Manning Shelf,2013,No-Take,44,6.93740325727636,0.4252087954015961
+inverse_simpson,Manning Shelf,2015,Fished,73,5.4015205536212,0.3812890287013959
+inverse_simpson,Manning Shelf,2015,No-Take,39,5.7067953970197856,0.4409472449309422
+inverse_simpson,Manning Shelf,2016,Fished,88,6.253535030308462,0.391989084057791
+inverse_simpson,Manning Shelf,2016,No-Take,39,6.359850508514517,0.48131866677882573
+inverse_simpson,Manning Shelf,2017,Fished,72,6.2009640137900215,0.48943428359068153
+inverse_simpson,Manning Shelf,2017,No-Take,40,6.6706583581122105,0.6105224534368597
+inverse_simpson,Manning Shelf,2022,Fished,57,5.362473576562705,0.37720112743017553
+inverse_simpson,Manning Shelf,2022,No-Take,40,5.395914549115352,0.5606437565534966
+inverse_simpson,Tweed-Moreton,2010,Fished,40,7.380095899151418,0.544350261448114
+inverse_simpson,Tweed-Moreton,2010,No-Take,24,6.24849236646469,0.5879242703427842
+inverse_simpson,Tweed-Moreton,2011,Fished,48,6.746709116364566,0.45298878784779084
+inverse_simpson,Tweed-Moreton,2011,No-Take,24,6.9842187558630755,0.600512896362531
+inverse_simpson,Tweed-Moreton,2015,Fished,82,5.9758142707047215,0.37601354122719977
+inverse_simpson,Tweed-Moreton,2015,No-Take,44,5.8296998505796624,0.4141309624057593
+inverse_simpson,Tweed-Moreton,2016,Fished,48,7.777289248705696,0.6498777225608119
+inverse_simpson,Tweed-Moreton,2016,No-Take,24,5.490394301025975,0.6355492533813973
+inverse_simpson,Tweed-Moreton,2022,Fished,47,7.0944947704343875,0.542195101580206
+inverse_simpson,Tweed-Moreton,2022,No-Take,23,6.583181626682746,0.7513051364925191
+inverse_simpson,Tweed-Moreton,2023,Fished,48,7.136646506564036,0.596794840151492
+inverse_simpson,Tweed-Moreton,2023,No-Take,24,6.577091069405112,0.6724718964619701
+invertivore_abundance,Batemans Shelf,2010,Fished,16,20.25,4.545602270326783
+invertivore_abundance,Batemans Shelf,2010,No-Take,15,17.6,1.3480144128097655
+invertivore_abundance,Batemans Shelf,2011,Fished,44,17.75,1.6444297031572352
+invertivore_abundance,Batemans Shelf,2011,No-Take,16,20.75,2.7164621599916807
+invertivore_abundance,Batemans Shelf,2015,Fished,99,20.525252525252526,1.6767378726864184
+invertivore_abundance,Batemans Shelf,2015,No-Take,62,25.129032258064516,1.7837156139111081
+invertivore_abundance,Batemans Shelf,2016,Fished,99,21.292929292929294,1.3113723690318708
+invertivore_abundance,Batemans Shelf,2016,No-Take,64,21.953125,1.5236934435999403
+invertivore_abundance,Batemans Shelf,2022,Fished,120,27.025,2.726990895059368
+invertivore_abundance,Batemans Shelf,2022,No-Take,64,22.359375,1.38306924966003
+invertivore_abundance,Hawkesbury Shelf,2019,Fished,336,23.330357142857142,0.8521802505541068
+invertivore_abundance,Hawkesbury Shelf,2022,Fished,113,16.194690265486727,0.6100271500092137
+invertivore_abundance,Manning Shelf,2009,Fished,53,26.92452830188679,2.109459147041279
+invertivore_abundance,Manning Shelf,2009,No-Take,38,29.789473684210527,2.2522812505931853
+invertivore_abundance,Manning Shelf,2010,Fished,61,29.770491803278688,1.782181606941849
+invertivore_abundance,Manning Shelf,2010,No-Take,40,37.5,2.690915390908016
+invertivore_abundance,Manning Shelf,2011,Fished,64,24.9375,1.2938489629353531
+invertivore_abundance,Manning Shelf,2011,No-Take,40,35.125,2.054447177497685
+invertivore_abundance,Manning Shelf,2013,Fished,63,25.41269841269841,1.8672857927387314
+invertivore_abundance,Manning Shelf,2013,No-Take,44,31.045454545454547,1.6392240679290782
+invertivore_abundance,Manning Shelf,2015,Fished,73,27.08219178082192,1.4959042795728676
+invertivore_abundance,Manning Shelf,2015,No-Take,39,35.58974358974359,2.8620363890885216
+invertivore_abundance,Manning Shelf,2016,Fished,88,27.011363636363637,1.3933239762396683
+invertivore_abundance,Manning Shelf,2016,No-Take,39,33.05128205128205,1.668534197133016
+invertivore_abundance,Manning Shelf,2017,Fished,72,32.513888888888886,1.7069077477397647
+invertivore_abundance,Manning Shelf,2017,No-Take,40,34.85,2.117554830822206
+invertivore_abundance,Manning Shelf,2022,Fished,57,29.19298245614035,2.268814209581961
+invertivore_abundance,Manning Shelf,2022,No-Take,40,31.8,3.581147216272375
+invertivore_abundance,Tweed-Moreton,2010,Fished,40,20.575,1.8969907005435522
+invertivore_abundance,Tweed-Moreton,2010,No-Take,24,22.375,3.547203685370668
+invertivore_abundance,Tweed-Moreton,2011,Fished,48,18.479166666666668,2.5931219688838927
+invertivore_abundance,Tweed-Moreton,2011,No-Take,24,16.541666666666668,1.3255832277604478
+invertivore_abundance,Tweed-Moreton,2015,Fished,82,22.695121951219512,2.444117311467736
+invertivore_abundance,Tweed-Moreton,2015,No-Take,44,27.727272727272727,2.25709209645629
+invertivore_abundance,Tweed-Moreton,2016,Fished,48,18.625,1.677876750560339
+invertivore_abundance,Tweed-Moreton,2016,No-Take,24,24.166666666666668,3.4260651927997534
+invertivore_abundance,Tweed-Moreton,2022,Fished,47,15.23404255319149,1.078857777266497
+invertivore_abundance,Tweed-Moreton,2022,No-Take,23,17.608695652173914,1.343611925248908
+invertivore_abundance,Tweed-Moreton,2023,Fished,48,15.520833333333334,1.120406138104661
+invertivore_abundance,Tweed-Moreton,2023,No-Take,24,18.083333333333332,1.9260952715712383
 morwong_abundance,Batemans Shelf,2010,Fished,16,1.1875,0.20854156260403664
 morwong_abundance,Batemans Shelf,2010,No-Take,15,1.5333333333333334,0.23637473611411153
 morwong_abundance,Batemans Shelf,2011,Fished,44,1.1818181818181819,0.16979258355400645
@@ -323,6 +483,246 @@ morwong_abundance,Tweed-Moreton,2022,Fished,47,0.48936170212765956,0.12493232367
 morwong_abundance,Tweed-Moreton,2022,No-Take,23,0.43478260869565216,0.1517498325727468
 morwong_abundance,Tweed-Moreton,2023,Fished,48,0.875,0.14472093468524244
 morwong_abundance,Tweed-Moreton,2023,No-Take,24,0.9166666666666666,0.27529079925524097
+nontarget_abundance,Batemans Shelf,2010,Fished,16,27.4375,6.542787855086444
+nontarget_abundance,Batemans Shelf,2010,No-Take,15,16.2,2.664046331643438
+nontarget_abundance,Batemans Shelf,2011,Fished,44,20.704545454545453,3.0673517004036013
+nontarget_abundance,Batemans Shelf,2011,No-Take,16,15,2.692582403567252
+nontarget_abundance,Batemans Shelf,2015,Fished,99,29.424242424242426,2.5757175594403314
+nontarget_abundance,Batemans Shelf,2015,No-Take,62,32.064516129032256,4.490772663548587
+nontarget_abundance,Batemans Shelf,2016,Fished,99,23.484848484848484,2.3413310957686266
+nontarget_abundance,Batemans Shelf,2016,No-Take,64,20.96875,2.532327568010574
+nontarget_abundance,Batemans Shelf,2022,Fished,120,24.533333333333335,1.8996510564630535
+nontarget_abundance,Batemans Shelf,2022,No-Take,64,29.203125,3.300596663794831
+nontarget_abundance,Hawkesbury Shelf,2019,Fished,336,28.922619047619047,1.7430336214591333
+nontarget_abundance,Hawkesbury Shelf,2022,Fished,113,15.955752212389381,1.7776793038724388
+nontarget_abundance,Manning Shelf,2009,Fished,53,45.64150943396226,5.2276960280509845
+nontarget_abundance,Manning Shelf,2009,No-Take,38,53.94736842105263,5.621153322735211
+nontarget_abundance,Manning Shelf,2010,Fished,61,27.442622950819672,3.560831593036852
+nontarget_abundance,Manning Shelf,2010,No-Take,40,32.675,5.181127921453159
+nontarget_abundance,Manning Shelf,2011,Fished,64,40.515625,4.975435301781372
+nontarget_abundance,Manning Shelf,2011,No-Take,40,26.15,5.74462401974273
+nontarget_abundance,Manning Shelf,2013,Fished,63,33.58730158730159,3.9067231637858986
+nontarget_abundance,Manning Shelf,2013,No-Take,44,20.681818181818183,3.3742547101731226
+nontarget_abundance,Manning Shelf,2015,Fished,73,33.342465753424655,4.038071256696207
+nontarget_abundance,Manning Shelf,2015,No-Take,39,17.512820512820515,3.961840892683134
+nontarget_abundance,Manning Shelf,2016,Fished,88,32.69318181818182,3.8526734178508826
+nontarget_abundance,Manning Shelf,2016,No-Take,39,32.38461538461539,7.297755869784459
+nontarget_abundance,Manning Shelf,2017,Fished,72,45.236111111111114,5.423226185547402
+nontarget_abundance,Manning Shelf,2017,No-Take,40,26.4,5.2507386537759055
+nontarget_abundance,Manning Shelf,2022,Fished,57,49.719298245614034,6.450250834719925
+nontarget_abundance,Manning Shelf,2022,No-Take,40,28.15,4.846430089806786
+nontarget_abundance,Tweed-Moreton,2010,Fished,40,16.875,4.630886759518869
+nontarget_abundance,Tweed-Moreton,2010,No-Take,24,18.791666666666668,4.921109206394026
+nontarget_abundance,Tweed-Moreton,2011,Fished,48,16.1875,8.708317956992092
+nontarget_abundance,Tweed-Moreton,2011,No-Take,24,4.958333333333333,1.4045464050236058
+nontarget_abundance,Tweed-Moreton,2015,Fished,82,28.853658536585368,3.8530724629525817
+nontarget_abundance,Tweed-Moreton,2015,No-Take,44,25.40909090909091,3.7302429767737317
+nontarget_abundance,Tweed-Moreton,2016,Fished,48,18.208333333333332,3.8229846047840783
+nontarget_abundance,Tweed-Moreton,2016,No-Take,24,16,3.445223536636093
+nontarget_abundance,Tweed-Moreton,2022,Fished,47,9.404255319148936,1.8713625400265697
+nontarget_abundance,Tweed-Moreton,2022,No-Take,23,15.217391304347826,3.4890888771489883
+nontarget_abundance,Tweed-Moreton,2023,Fished,48,16.354166666666668,2.670015005026855
+nontarget_abundance,Tweed-Moreton,2023,No-Take,24,15.583333333333334,2.832214186474539
+omnivore_abundance,Batemans Shelf,2010,Fished,16,14.75,4.621958459354649
+omnivore_abundance,Batemans Shelf,2010,No-Take,15,6.533333333333333,1.6842878010676787
+omnivore_abundance,Batemans Shelf,2011,Fished,44,10.5,2.561815060834732
+omnivore_abundance,Batemans Shelf,2011,No-Take,16,7.5,2.250925735484551
+omnivore_abundance,Batemans Shelf,2015,Fished,99,19.80808080808081,2.120891593613593
+omnivore_abundance,Batemans Shelf,2015,No-Take,62,15.338709677419354,2.695251474742787
+omnivore_abundance,Batemans Shelf,2016,Fished,99,14.262626262626263,1.735889952368479
+omnivore_abundance,Batemans Shelf,2016,No-Take,64,10.984375,2.1712968140976754
+omnivore_abundance,Batemans Shelf,2022,Fished,120,16.591666666666665,1.6574463092281015
+omnivore_abundance,Batemans Shelf,2022,No-Take,64,19.6875,3.1559872395732538
+omnivore_abundance,Hawkesbury Shelf,2019,Fished,336,18.544642857142858,1.5037424598470166
+omnivore_abundance,Hawkesbury Shelf,2022,Fished,113,10.495575221238939,1.6951688200149944
+omnivore_abundance,Manning Shelf,2009,Fished,53,36.490566037735846,5.134873415561331
+omnivore_abundance,Manning Shelf,2009,No-Take,38,44.5,5.469526336889593
+omnivore_abundance,Manning Shelf,2010,Fished,61,15.491803278688524,3.1959351702545167
+omnivore_abundance,Manning Shelf,2010,No-Take,40,17.6,4.528938291838612
+omnivore_abundance,Manning Shelf,2011,Fished,64,25.84375,4.487759960083136
+omnivore_abundance,Manning Shelf,2011,No-Take,40,14.975,5.397944468700977
+omnivore_abundance,Manning Shelf,2013,Fished,63,22.428571428571427,3.538661771125076
+omnivore_abundance,Manning Shelf,2013,No-Take,44,12.204545454545455,3.22165301441679
+omnivore_abundance,Manning Shelf,2015,Fished,73,23.08219178082192,3.0569650880763226
+omnivore_abundance,Manning Shelf,2015,No-Take,39,8.974358974358974,3.7674447465538594
+omnivore_abundance,Manning Shelf,2016,Fished,88,23.295454545454547,3.5911463421749734
+omnivore_abundance,Manning Shelf,2016,No-Take,39,22.666666666666668,6.929599067036241
+omnivore_abundance,Manning Shelf,2017,Fished,72,33.986111111111114,4.8849635574457055
+omnivore_abundance,Manning Shelf,2017,No-Take,40,14.5,4.048266485603627
+omnivore_abundance,Manning Shelf,2022,Fished,57,38.771929824561404,6.309330796738188
+omnivore_abundance,Manning Shelf,2022,No-Take,40,16.275,3.7325641664156635
+omnivore_abundance,Tweed-Moreton,2010,Fished,40,9.05,4.531082114484919
+omnivore_abundance,Tweed-Moreton,2010,No-Take,24,3.875,2.16302299531486
+omnivore_abundance,Tweed-Moreton,2011,Fished,48,12.6875,8.580612540439578
+omnivore_abundance,Tweed-Moreton,2011,No-Take,24,1.6666666666666667,1.4591871206737324
+omnivore_abundance,Tweed-Moreton,2015,Fished,82,18.890243902439025,3.0126205527529195
+omnivore_abundance,Tweed-Moreton,2015,No-Take,44,14.454545454545455,3.2041949488188943
+omnivore_abundance,Tweed-Moreton,2016,Fished,48,12.75,3.6887431790699057
+omnivore_abundance,Tweed-Moreton,2016,No-Take,24,12.708333333333334,3.533729383737233
+omnivore_abundance,Tweed-Moreton,2022,Fished,47,5.851063829787234,1.7472004098970337
+omnivore_abundance,Tweed-Moreton,2022,No-Take,23,10.26086956521739,3.4937648534217827
+omnivore_abundance,Tweed-Moreton,2023,Fished,48,11.291666666666666,2.564411081752981
+omnivore_abundance,Tweed-Moreton,2023,No-Take,24,9.75,2.490016297019016
+piscivore_abundance,Batemans Shelf,2010,Fished,16,6.4375,2.588385516752351
+piscivore_abundance,Batemans Shelf,2010,No-Take,15,7.066666666666666,3.7167147124803988
+piscivore_abundance,Batemans Shelf,2011,Fished,44,9.204545454545455,2.257845037409358
+piscivore_abundance,Batemans Shelf,2011,No-Take,16,1.8125,0.40019526483955303
+piscivore_abundance,Batemans Shelf,2015,Fished,99,7.151515151515151,1.6258048217931924
+piscivore_abundance,Batemans Shelf,2015,No-Take,62,2.4193548387096775,0.27933250033121326
+piscivore_abundance,Batemans Shelf,2016,Fished,99,8.696969696969697,1.994604893142344
+piscivore_abundance,Batemans Shelf,2016,No-Take,64,3.984375,1.035695310188105
+piscivore_abundance,Batemans Shelf,2022,Fished,120,13.908333333333333,4.484739074962429
+piscivore_abundance,Batemans Shelf,2022,No-Take,64,9.375,2.328385485321099
+piscivore_abundance,Hawkesbury Shelf,2019,Fished,336,10.077380952380953,1.4952780097230718
+piscivore_abundance,Hawkesbury Shelf,2022,Fished,113,18.75221238938053,3.688561841663256
+piscivore_abundance,Manning Shelf,2009,Fished,53,20.62264150943396,3.7771971100342436
+piscivore_abundance,Manning Shelf,2009,No-Take,38,29.473684210526315,9.960714928189734
+piscivore_abundance,Manning Shelf,2010,Fished,61,23.704918032786885,8.19113689548639
+piscivore_abundance,Manning Shelf,2010,No-Take,40,14.9,4.234140847674852
+piscivore_abundance,Manning Shelf,2011,Fished,64,16.046875,3.1517843969206742
+piscivore_abundance,Manning Shelf,2011,No-Take,40,11.975,3.989648063008399
+piscivore_abundance,Manning Shelf,2013,Fished,63,6.333333333333333,1.7603472170650811
+piscivore_abundance,Manning Shelf,2013,No-Take,44,4.9772727272727275,1.4700996774692443
+piscivore_abundance,Manning Shelf,2015,Fished,73,15.013698630136986,3.1847891164713826
+piscivore_abundance,Manning Shelf,2015,No-Take,39,17.28205128205128,6.666020419211938
+piscivore_abundance,Manning Shelf,2016,Fished,88,8.875,1.4751345952794197
+piscivore_abundance,Manning Shelf,2016,No-Take,39,10.487179487179487,4.184005241168631
+piscivore_abundance,Manning Shelf,2017,Fished,72,14.25,2.972141780023857
+piscivore_abundance,Manning Shelf,2017,No-Take,40,5.75,1.0565728341416665
+piscivore_abundance,Manning Shelf,2022,Fished,57,35.80701754385965,11.73868138781433
+piscivore_abundance,Manning Shelf,2022,No-Take,40,42.45,12.389250406744775
+piscivore_abundance,Tweed-Moreton,2010,Fished,40,1.05,0.19595263687288286
+piscivore_abundance,Tweed-Moreton,2010,No-Take,24,1.7083333333333333,0.28538790450656343
+piscivore_abundance,Tweed-Moreton,2011,Fished,48,10.3125,3.820571910745472
+piscivore_abundance,Tweed-Moreton,2011,No-Take,24,2.625,0.5377506156553251
+piscivore_abundance,Tweed-Moreton,2015,Fished,82,10.292682926829269,2.307998203548145
+piscivore_abundance,Tweed-Moreton,2015,No-Take,44,5.318181818181818,1.2185895944303995
+piscivore_abundance,Tweed-Moreton,2016,Fished,48,4.625,1.3075832425395382
+piscivore_abundance,Tweed-Moreton,2016,No-Take,24,7.708333333333333,3.660145304129742
+piscivore_abundance,Tweed-Moreton,2022,Fished,47,6.127659574468085,1.7161196417143247
+piscivore_abundance,Tweed-Moreton,2022,No-Take,23,7.217391304347826,1.9161849879538784
+piscivore_abundance,Tweed-Moreton,2023,Fished,48,9.416666666666666,4.232790912923712
+piscivore_abundance,Tweed-Moreton,2023,No-Take,24,4.958333333333333,1.898205833536877
+planktivore_abundance,Batemans Shelf,2010,Fished,16,9.125,4.386413683181284
+planktivore_abundance,Batemans Shelf,2010,No-Take,15,8.8,3.2967516479970747
+planktivore_abundance,Batemans Shelf,2011,Fished,44,7.7272727272727275,1.7731744435192272
+planktivore_abundance,Batemans Shelf,2011,No-Take,16,3.6875,1.0867334463120812
+planktivore_abundance,Batemans Shelf,2015,Fished,99,10.828282828282829,1.9238781225200727
+planktivore_abundance,Batemans Shelf,2015,No-Take,62,23.016129032258064,4.849206400613437
+planktivore_abundance,Batemans Shelf,2016,Fished,99,10.505050505050505,1.6477825493389426
+planktivore_abundance,Batemans Shelf,2016,No-Take,64,15.890625,3.12433462658515
+planktivore_abundance,Batemans Shelf,2022,Fished,120,7.725,1.5558672948602288
+planktivore_abundance,Batemans Shelf,2022,No-Take,64,13.3125,2.3267205402072295
+planktivore_abundance,Hawkesbury Shelf,2019,Fished,336,7.565476190476191,0.8795864643641071
+planktivore_abundance,Hawkesbury Shelf,2022,Fished,113,4.345132743362832,0.752342518676441
+planktivore_abundance,Manning Shelf,2009,Fished,53,15.88679245283019,3.0104631732802676
+planktivore_abundance,Manning Shelf,2009,No-Take,38,6.868421052631579,1.2181481249763797
+planktivore_abundance,Manning Shelf,2010,Fished,61,7.065573770491803,1.7172969057637968
+planktivore_abundance,Manning Shelf,2010,No-Take,40,11.9,4.571483516153322
+planktivore_abundance,Manning Shelf,2011,Fished,64,11.203125,2.8804020752025834
+planktivore_abundance,Manning Shelf,2011,No-Take,40,11.7,2.5695953986611415
+planktivore_abundance,Manning Shelf,2013,Fished,63,10.174603174603174,1.9917314590801247
+planktivore_abundance,Manning Shelf,2013,No-Take,44,9.75,1.762339462348183
+planktivore_abundance,Manning Shelf,2015,Fished,73,8.150684931506849,2.8376726932259166
+planktivore_abundance,Manning Shelf,2015,No-Take,39,16.58974358974359,3.333613608065349
+planktivore_abundance,Manning Shelf,2016,Fished,88,13.397727272727273,2.6999719304980454
+planktivore_abundance,Manning Shelf,2016,No-Take,39,13.64102564102564,1.87514720231428
+planktivore_abundance,Manning Shelf,2017,Fished,72,9.958333333333334,2.8288723166174488
+planktivore_abundance,Manning Shelf,2017,No-Take,40,18.925,4.616495993327651
+planktivore_abundance,Manning Shelf,2022,Fished,57,12.807017543859649,2.1876903564137873
+planktivore_abundance,Manning Shelf,2022,No-Take,40,14.575,4.1932313437925295
+planktivore_abundance,Tweed-Moreton,2010,Fished,40,4.925,1.4125751625112164
+planktivore_abundance,Tweed-Moreton,2010,No-Take,24,10.666666666666666,4.617102213536273
+planktivore_abundance,Tweed-Moreton,2011,Fished,48,3.4791666666666665,0.7555876859650593
+planktivore_abundance,Tweed-Moreton,2011,No-Take,24,6.833333333333333,1.715938356831167
+planktivore_abundance,Tweed-Moreton,2015,Fished,82,8.195121951219512,2.4298306096198186
+planktivore_abundance,Tweed-Moreton,2015,No-Take,44,7.863636363636363,1.7690643568925353
+planktivore_abundance,Tweed-Moreton,2016,Fished,48,3.3333333333333335,0.7415800013114928
+planktivore_abundance,Tweed-Moreton,2016,No-Take,24,2.7916666666666665,0.8274703170530437
+planktivore_abundance,Tweed-Moreton,2022,Fished,47,5.531914893617022,2.1133142670535072
+planktivore_abundance,Tweed-Moreton,2022,No-Take,23,5.3478260869565215,1.875163967167547
+planktivore_abundance,Tweed-Moreton,2023,Fished,48,5.395833333333333,1.1207028187345751
+planktivore_abundance,Tweed-Moreton,2023,No-Take,24,5.625,2.46630370909733
+shannon,Batemans Shelf,2010,Fished,16,1.8414839467367645,0.11085452005249119
+shannon,Batemans Shelf,2010,No-Take,15,2.179035096594611,0.09781518598829637
+shannon,Batemans Shelf,2011,Fished,44,2.0884382831732418,0.06978999051778424
+shannon,Batemans Shelf,2011,No-Take,16,2.2237529276901356,0.15134487010663694
+shannon,Batemans Shelf,2015,Fished,99,1.8730997380589025,0.043573980092964794
+shannon,Batemans Shelf,2015,No-Take,62,1.9091686495182068,0.05881947577901737
+shannon,Batemans Shelf,2016,Fished,99,2.0323576118896147,0.044709205194956636
+shannon,Batemans Shelf,2016,No-Take,64,1.9884271558142421,0.05584125347486739
+shannon,Batemans Shelf,2022,Fished,120,2.098814924083579,0.04464179675486343
+shannon,Batemans Shelf,2022,No-Take,64,2.027394150146975,0.058861362384252214
+shannon,Hawkesbury Shelf,2019,Fished,336,1.9105058236056351,0.02630533257032015
+shannon,Hawkesbury Shelf,2022,Fished,113,2.0175407070708,0.04179508770827893
+shannon,Manning Shelf,2009,Fished,53,1.8797500625955834,0.07136093472118848
+shannon,Manning Shelf,2009,No-Take,38,1.856332515993407,0.07217572362327243
+shannon,Manning Shelf,2010,Fished,61,2.2471201303757318,0.05721676807280053
+shannon,Manning Shelf,2010,No-Take,40,2.1371778456605495,0.08226418755029556
+shannon,Manning Shelf,2011,Fished,64,2.059803075752411,0.06178618555567791
+shannon,Manning Shelf,2011,No-Take,40,2.216571738474961,0.06486826289820602
+shannon,Manning Shelf,2013,Fished,63,2.136040523164573,0.05881056981053875
+shannon,Manning Shelf,2013,No-Take,44,2.2653191855739245,0.053790273313651236
+shannon,Manning Shelf,2015,Fished,73,1.9863169218334895,0.05470625914432884
+shannon,Manning Shelf,2015,No-Take,39,2.0397013005385083,0.0785229986127407
+shannon,Manning Shelf,2016,Fished,88,2.1101901808464354,0.05222049662375591
+shannon,Manning Shelf,2016,No-Take,39,2.1718356081799772,0.07934058895987962
+shannon,Manning Shelf,2017,Fished,72,2.088598300375066,0.06492260949334157
+shannon,Manning Shelf,2017,No-Take,40,2.173428071046811,0.08070271039702072
+shannon,Manning Shelf,2022,Fished,57,1.9987853030992557,0.07059508839687205
+shannon,Manning Shelf,2022,No-Take,40,1.9331313497323597,0.085044286190712
+shannon,Tweed-Moreton,2010,Fished,40,2.1503590839206823,0.07260868952913319
+shannon,Tweed-Moreton,2010,No-Take,24,2.090632169304645,0.08255254300508295
+shannon,Tweed-Moreton,2011,Fished,48,2.0021415986985804,0.0765977145353656
+shannon,Tweed-Moreton,2011,No-Take,24,2.168635942020663,0.07706247384388137
+shannon,Tweed-Moreton,2015,Fished,82,2.0095697457401593,0.05955085741628303
+shannon,Tweed-Moreton,2015,No-Take,44,2.100311422689821,0.06888830213669332
+shannon,Tweed-Moreton,2016,Fished,48,2.1618941094412514,0.07568065120281386
+shannon,Tweed-Moreton,2016,No-Take,24,1.9329599035439506,0.09347038412607371
+shannon,Tweed-Moreton,2022,Fished,47,2.1196144328822184,0.0674063131068359
+shannon,Tweed-Moreton,2022,No-Take,23,2.1218178079607224,0.09480288311315371
+shannon,Tweed-Moreton,2023,Fished,48,2.130082051267564,0.06403776539377433
+shannon,Tweed-Moreton,2023,No-Take,24,2.144091413090344,0.09023414902209231
+simpson,Batemans Shelf,2010,Fished,16,0.724542109328613,0.03609958475609593
+simpson,Batemans Shelf,2010,No-Take,15,0.8131864956681477,0.024183067187792468
+simpson,Batemans Shelf,2011,Fished,44,0.7894937573956298,0.020347065629234752
+simpson,Batemans Shelf,2011,No-Take,16,0.8081183658305804,0.04629313231032402
+simpson,Batemans Shelf,2015,Fished,99,0.7373509791369152,0.013356224374511807
+simpson,Batemans Shelf,2015,No-Take,62,0.7402932902605383,0.018665355634991013
+simpson,Batemans Shelf,2016,Fished,99,0.7737573046388527,0.012687464859417581
+simpson,Batemans Shelf,2016,No-Take,64,0.7692221000993661,0.015031602690591717
+simpson,Batemans Shelf,2022,Fished,120,0.7788169012854651,0.01392811796586287
+simpson,Batemans Shelf,2022,No-Take,64,0.7560277441624375,0.016896040237275617
+simpson,Hawkesbury Shelf,2019,Fished,336,0.7417995370421482,0.00816835288342371
+simpson,Hawkesbury Shelf,2022,Fished,113,0.7760320399343769,0.013147490899949576
+simpson,Manning Shelf,2009,Fished,53,0.71789350316508,0.021419692787151424
+simpson,Manning Shelf,2009,No-Take,38,0.701043048175251,0.024508223191496432
+simpson,Manning Shelf,2010,Fished,61,0.8122079152123619,0.015900474766653433
+simpson,Manning Shelf,2010,No-Take,40,0.7854326359993611,0.022558655045563585
+simpson,Manning Shelf,2011,Fished,64,0.751745940097111,0.01870296453835021
+simpson,Manning Shelf,2011,No-Take,40,0.8086333127280453,0.01748816711862873
+simpson,Manning Shelf,2013,Fished,63,0.7770291376938114,0.017429366440200687
+simpson,Manning Shelf,2013,No-Take,44,0.8244883685818176,0.013750779657289419
+simpson,Manning Shelf,2015,Fished,73,0.7412559404910166,0.016570948720677922
+simpson,Manning Shelf,2015,No-Take,39,0.7647098701975394,0.02462414069120094
+simpson,Manning Shelf,2016,Fished,88,0.7677097134292197,0.016006640055361628
+simpson,Manning Shelf,2016,No-Take,39,0.7830160617210815,0.025007110289759535
+simpson,Manning Shelf,2017,Fished,72,0.7494393644495174,0.019287236857974677
+simpson,Manning Shelf,2017,No-Take,40,0.7834514214169814,0.021795664382948002
+simpson,Manning Shelf,2022,Fished,57,0.7368385582216899,0.023374141279205816
+simpson,Manning Shelf,2022,No-Take,40,0.7222874978468395,0.02628103667673388
+simpson,Tweed-Moreton,2010,Fished,40,0.8068049919557552,0.023902170683077942
+simpson,Tweed-Moreton,2010,No-Take,24,0.7958079176375874,0.024960178260167762
+simpson,Tweed-Moreton,2011,Fished,48,0.7800450349482448,0.025982615049463125
+simpson,Tweed-Moreton,2011,No-Take,24,0.8184070364494498,0.023918976491280323
+simpson,Tweed-Moreton,2015,Fished,82,0.7540923178919322,0.018597524385132055
+simpson,Tweed-Moreton,2015,No-Take,44,0.7815826418742851,0.017776315182717193
+simpson,Tweed-Moreton,2016,Fished,48,0.8052756098670162,0.020511245888387028
+simpson,Tweed-Moreton,2016,No-Take,24,0.7524265835353176,0.028691913303581472
+simpson,Tweed-Moreton,2022,Fished,47,0.8052995976144673,0.017769153881491022
+simpson,Tweed-Moreton,2022,No-Take,23,0.8002697501199885,0.02122309164865391
+simpson,Tweed-Moreton,2023,Fished,48,0.796736220534136,0.01874576887149108
+simpson,Tweed-Moreton,2023,No-Take,24,0.797933368789374,0.02594519163139759
 sparid_abundance,Batemans Shelf,2010,Fished,16,0.75,0.26614532371118854
 sparid_abundance,Batemans Shelf,2010,No-Take,15,1.0666666666666667,0.34457242885953415
 sparid_abundance,Batemans Shelf,2011,Fished,44,1.0909090909090908,0.19994233264333006
@@ -403,6 +803,326 @@ species_richness,Tweed-Moreton,2022,Fished,47,13.340425531914894,0.6595744680851
 species_richness,Tweed-Moreton,2022,No-Take,23,14.652173913043478,0.9036786822098491
 species_richness,Tweed-Moreton,2023,Fished,48,14.791666666666666,0.5841875710791096
 species_richness,Tweed-Moreton,2023,No-Take,24,14.833333333333334,0.9161724622997183
+targeted_abundance,Batemans Shelf,2010,Fished,16,21.0625,4.8968261404709885
+targeted_abundance,Batemans Shelf,2010,No-Take,15,19.6,2.4
+targeted_abundance,Batemans Shelf,2011,Fished,44,24.954545454545453,2.991169976476772
+targeted_abundance,Batemans Shelf,2011,No-Take,16,19.0625,2.740846508532233
+targeted_abundance,Batemans Shelf,2015,Fished,99,30.2020202020202,2.5321669921114878
+targeted_abundance,Batemans Shelf,2015,No-Take,62,34.70967741935484,3.348392598950676
+targeted_abundance,Batemans Shelf,2016,Fished,99,32.63636363636363,2.9222895546257805
+targeted_abundance,Batemans Shelf,2016,No-Take,64,32.171875,3.6863348769677464
+targeted_abundance,Batemans Shelf,2022,Fished,120,41.75,5.259887980615885
+targeted_abundance,Batemans Shelf,2022,No-Take,64,35.796875,3.015188049189338
+targeted_abundance,Hawkesbury Shelf,2019,Fished,336,30.172619047619047,1.6245932958200235
+targeted_abundance,Hawkesbury Shelf,2022,Fished,113,31,3.5819157026845003
+targeted_abundance,Manning Shelf,2009,Fished,53,53.43396226415094,4.775094846584393
+targeted_abundance,Manning Shelf,2009,No-Take,38,56.026315789473685,9.818878008790064
+targeted_abundance,Manning Shelf,2010,Fished,61,50.47540983606557,8.224301141515081
+targeted_abundance,Manning Shelf,2010,No-Take,40,49.75,6.442720997075214
+targeted_abundance,Manning Shelf,2011,Fished,64,37.21875,3.5557122574440827
+targeted_abundance,Manning Shelf,2011,No-Take,40,47.625,4.055652513183582
+targeted_abundance,Manning Shelf,2013,Fished,63,32.03174603174603,2.8517714200907864
+targeted_abundance,Manning Shelf,2013,No-Take,44,37.75,2.318718070049072
+targeted_abundance,Manning Shelf,2015,Fished,73,40.76712328767123,3.3568531272290376
+targeted_abundance,Manning Shelf,2015,No-Take,39,60.07692307692308,7.674851989269839
+targeted_abundance,Manning Shelf,2016,Fished,88,40.85227272727273,3.81366335087341
+targeted_abundance,Manning Shelf,2016,No-Take,39,46.87179487179487,4.8741488737170515
+targeted_abundance,Manning Shelf,2017,Fished,72,45.02777777777778,4.133055619845681
+targeted_abundance,Manning Shelf,2017,No-Take,40,47.825,4.124176296935563
+targeted_abundance,Manning Shelf,2022,Fished,57,65.57894736842105,11.733649835042446
+targeted_abundance,Manning Shelf,2022,No-Take,40,76.35,14.97551634313788
+targeted_abundance,Tweed-Moreton,2010,Fished,40,18.1,1.618324553040693
+targeted_abundance,Tweed-Moreton,2010,No-Take,24,23.958333333333332,4.0550912562627195
+targeted_abundance,Tweed-Moreton,2011,Fished,48,28.416666666666668,4.843090542693594
+targeted_abundance,Tweed-Moreton,2011,No-Take,24,21.958333333333332,2.1037226895647088
+targeted_abundance,Tweed-Moreton,2015,Fished,82,31.29268292682927,3.0742829798298787
+targeted_abundance,Tweed-Moreton,2015,No-Take,44,30.75,2.0846577890031703
+targeted_abundance,Tweed-Moreton,2016,Fished,48,21.208333333333332,2.1948437183522986
+targeted_abundance,Tweed-Moreton,2016,No-Take,24,31.166666666666668,4.439066794908795
+targeted_abundance,Tweed-Moreton,2022,Fished,47,22.95744680851064,3.0825757588088623
+targeted_abundance,Tweed-Moreton,2022,No-Take,23,25,2.439788755191825
+targeted_abundance,Tweed-Moreton,2023,Fished,48,27.791666666666668,4.876757578545958
+targeted_abundance,Tweed-Moreton,2023,No-Take,24,23.958333333333332,3.5301389545805906
+targeted_both_abundance,Batemans Shelf,2010,Fished,16,16.25,4.840368443276469
+targeted_both_abundance,Batemans Shelf,2010,No-Take,15,12.466666666666667,1.4036234289006186
+targeted_both_abundance,Batemans Shelf,2011,Fished,44,18.977272727272727,2.580109441842623
+targeted_both_abundance,Batemans Shelf,2011,No-Take,16,14.875,3.019209333583877
+targeted_both_abundance,Batemans Shelf,2015,Fished,99,21.171717171717173,2.368149143467557
+targeted_both_abundance,Batemans Shelf,2015,No-Take,62,20.14516129032258,1.6738014211227341
+targeted_both_abundance,Batemans Shelf,2016,Fished,99,23.04040404040404,2.8401703384508536
+targeted_both_abundance,Batemans Shelf,2016,No-Take,64,18.34375,1.5257737352148346
+targeted_both_abundance,Batemans Shelf,2022,Fished,120,33.725,5.106566905487882
+targeted_both_abundance,Batemans Shelf,2022,No-Take,64,23.625,2.6464542765925954
+targeted_both_abundance,Hawkesbury Shelf,2019,Fished,336,22.946428571428573,1.4840152668742903
+targeted_both_abundance,Hawkesbury Shelf,2022,Fished,113,25.106194690265486,3.4681903517588606
+targeted_both_abundance,Manning Shelf,2009,Fished,53,36.81132075471698,3.8741127177223413
+targeted_both_abundance,Manning Shelf,2009,No-Take,38,48.23684210526316,9.825174085921931
+targeted_both_abundance,Manning Shelf,2010,Fished,61,43.557377049180324,8.15972799658369
+targeted_both_abundance,Manning Shelf,2010,No-Take,40,39.4,4.835074840987336
+targeted_both_abundance,Manning Shelf,2011,Fished,64,29.578125,3.272723118576195
+targeted_both_abundance,Manning Shelf,2011,No-Take,40,35.175,3.9167437253739754
+targeted_both_abundance,Manning Shelf,2013,Fished,63,22.841269841269842,2.4622294075710336
+targeted_both_abundance,Manning Shelf,2013,No-Take,44,25.545454545454547,2.113195866713164
+targeted_both_abundance,Manning Shelf,2015,Fished,73,31.410958904109588,3.1080758224791487
+targeted_both_abundance,Manning Shelf,2015,No-Take,39,41.794871794871796,6.824202729819661
+targeted_both_abundance,Manning Shelf,2016,Fished,88,27.011363636363637,2.8230417759764945
+targeted_both_abundance,Manning Shelf,2016,No-Take,39,31.615384615384617,4.900303687278078
+targeted_both_abundance,Manning Shelf,2017,Fished,72,34.06944444444444,3.2738427448537673
+targeted_both_abundance,Manning Shelf,2017,No-Take,40,29.25,2.4249636529129086
+targeted_both_abundance,Manning Shelf,2022,Fished,57,53.24561403508772,11.707838577165681
+targeted_both_abundance,Manning Shelf,2022,No-Take,40,60.5,12.617194210425302
+targeted_both_abundance,Tweed-Moreton,2010,Fished,40,10.675,0.9325918529038112
+targeted_both_abundance,Tweed-Moreton,2010,No-Take,24,11.416666666666666,1.1529996585257025
+targeted_both_abundance,Tweed-Moreton,2011,Fished,48,20.916666666666668,4.3915046668278395
+targeted_both_abundance,Tweed-Moreton,2011,No-Take,24,11.958333333333334,1.294468676557827
+targeted_both_abundance,Tweed-Moreton,2015,Fished,82,21.20731707317073,2.5234663672691076
+targeted_both_abundance,Tweed-Moreton,2015,No-Take,44,19.454545454545453,1.794534380314164
+targeted_both_abundance,Tweed-Moreton,2016,Fished,48,14.395833333333334,1.9571517296893477
+targeted_both_abundance,Tweed-Moreton,2016,No-Take,24,25,4.401498427330981
+targeted_both_abundance,Tweed-Moreton,2022,Fished,47,13.404255319148936,1.8718568040785335
+targeted_both_abundance,Tweed-Moreton,2022,No-Take,23,15.91304347826087,1.8775910092290575
+targeted_both_abundance,Tweed-Moreton,2023,Fished,48,17.0625,4.235049449375117
+targeted_both_abundance,Tweed-Moreton,2023,No-Take,24,13.708333333333334,2.2987702814251114
+targeted_comm_only_abundance,Batemans Shelf,2010,Fished,16,2.6875,0.7567405433832656
+targeted_comm_only_abundance,Batemans Shelf,2010,No-Take,15,4.733333333333333,2.034152840318981
+targeted_comm_only_abundance,Batemans Shelf,2011,Fished,44,3.659090909090909,1.166364031842585
+targeted_comm_only_abundance,Batemans Shelf,2011,No-Take,16,1.6875,0.4445854810944685
+targeted_comm_only_abundance,Batemans Shelf,2015,Fished,99,6.343434343434343,1.120558215589522
+targeted_comm_only_abundance,Batemans Shelf,2015,No-Take,62,11.338709677419354,2.7709056863750074
+targeted_comm_only_abundance,Batemans Shelf,2016,Fished,99,6.848484848484849,0.9979739975812014
+targeted_comm_only_abundance,Batemans Shelf,2016,No-Take,64,10.390625,2.6676539455417907
+targeted_comm_only_abundance,Batemans Shelf,2022,Fished,120,5.483333333333333,1.1967499951481184
+targeted_comm_only_abundance,Batemans Shelf,2022,No-Take,64,9.078125,1.7493344379913351
+targeted_comm_only_abundance,Hawkesbury Shelf,2019,Fished,336,4.613095238095238,0.5431922018329501
+targeted_comm_only_abundance,Hawkesbury Shelf,2022,Fished,113,3.495575221238938,0.6849847846138962
+targeted_comm_only_abundance,Manning Shelf,2009,Fished,53,14.150943396226415,2.8766862570988927
+targeted_comm_only_abundance,Manning Shelf,2009,No-Take,38,5.026315789473684,0.7547731867586955
+targeted_comm_only_abundance,Manning Shelf,2010,Fished,61,3.9672131147540983,1.1205890364390048
+targeted_comm_only_abundance,Manning Shelf,2010,No-Take,40,7.1,3.757010540992426
+targeted_comm_only_abundance,Manning Shelf,2011,Fished,64,5.203125,1.2850598481176072
+targeted_comm_only_abundance,Manning Shelf,2011,No-Take,40,8.775,1.9580496248393022
+targeted_comm_only_abundance,Manning Shelf,2013,Fished,63,6.26984126984127,1.3962143149660453
+targeted_comm_only_abundance,Manning Shelf,2013,No-Take,44,8.022727272727273,1.4373780438619341
+targeted_comm_only_abundance,Manning Shelf,2015,Fished,73,5.123287671232877,0.9399685066859609
+targeted_comm_only_abundance,Manning Shelf,2015,No-Take,39,14.743589743589743,2.9861845516323147
+targeted_comm_only_abundance,Manning Shelf,2016,Fished,88,10.863636363636363,2.380760451762973
+targeted_comm_only_abundance,Manning Shelf,2016,No-Take,39,11.205128205128204,1.658080238458109
+targeted_comm_only_abundance,Manning Shelf,2017,Fished,72,7.111111111111111,1.8372297002980067
+targeted_comm_only_abundance,Manning Shelf,2017,No-Take,40,14.325,3.4877785708061166
+targeted_comm_only_abundance,Manning Shelf,2022,Fished,57,8.789473684210526,1.570350447395382
+targeted_comm_only_abundance,Manning Shelf,2022,No-Take,40,10.675,3.548634172069514
+targeted_comm_only_abundance,Tweed-Moreton,2010,Fished,40,4.525,1.3742072306681088
+targeted_comm_only_abundance,Tweed-Moreton,2010,No-Take,24,6.333333333333333,1.9041018525106004
+targeted_comm_only_abundance,Tweed-Moreton,2011,Fished,48,3.1041666666666665,0.7551475733689488
+targeted_comm_only_abundance,Tweed-Moreton,2011,No-Take,24,6,1.583428677525955
+targeted_comm_only_abundance,Tweed-Moreton,2015,Fished,82,5.829268292682927,1.6234510026790467
+targeted_comm_only_abundance,Tweed-Moreton,2015,No-Take,44,5.636363636363637,1.3488272680514048
+targeted_comm_only_abundance,Tweed-Moreton,2016,Fished,48,2.6041666666666665,0.6807507740944994
+targeted_comm_only_abundance,Tweed-Moreton,2016,No-Take,24,2.375,0.8227131237910158
+targeted_comm_only_abundance,Tweed-Moreton,2022,Fished,47,5.148936170212766,2.1185884334670146
+targeted_comm_only_abundance,Tweed-Moreton,2022,No-Take,23,4.695652173913044,1.8420159760873012
+targeted_comm_only_abundance,Tweed-Moreton,2023,Fished,48,4.270833333333333,1.105971694701047
+targeted_comm_only_abundance,Tweed-Moreton,2023,No-Take,24,4.708333333333333,2.4821676818793255
+targeted_no_snapper_abundance,Batemans Shelf,2010,Fished,16,20.3125,4.917416962525482
+targeted_no_snapper_abundance,Batemans Shelf,2010,No-Take,15,18.533333333333335,2.4531159323965466
+targeted_no_snapper_abundance,Batemans Shelf,2011,Fished,44,23.886363636363637,2.930523174667472
+targeted_no_snapper_abundance,Batemans Shelf,2011,No-Take,16,18,2.4916527312876755
+targeted_no_snapper_abundance,Batemans Shelf,2015,Fished,99,29.606060606060606,2.5182417626804243
+targeted_no_snapper_abundance,Batemans Shelf,2015,No-Take,62,32.403225806451616,3.363761498852596
+targeted_no_snapper_abundance,Batemans Shelf,2016,Fished,99,31.97979797979798,2.926255720426279
+targeted_no_snapper_abundance,Batemans Shelf,2016,No-Take,64,30.140625,3.6295378813142096
+targeted_no_snapper_abundance,Batemans Shelf,2022,Fished,120,39.53333333333333,5.283104688033784
+targeted_no_snapper_abundance,Batemans Shelf,2022,No-Take,64,33,2.986411022222292
+targeted_no_snapper_abundance,Hawkesbury Shelf,2019,Fished,336,28.68154761904762,1.6138749780810038
+targeted_no_snapper_abundance,Hawkesbury Shelf,2022,Fished,113,29.539823008849556,3.549697628685188
+targeted_no_snapper_abundance,Manning Shelf,2009,Fished,53,50.15094339622642,4.806215453533834
+targeted_no_snapper_abundance,Manning Shelf,2009,No-Take,38,51.26315789473684,9.799242590591126
+targeted_no_snapper_abundance,Manning Shelf,2010,Fished,61,45.42622950819672,8.239696630059038
+targeted_no_snapper_abundance,Manning Shelf,2010,No-Take,40,41.875,6.465310540462491
+targeted_no_snapper_abundance,Manning Shelf,2011,Fished,64,33.328125,3.485873894631846
+targeted_no_snapper_abundance,Manning Shelf,2011,No-Take,40,38.225,4.108541368842132
+targeted_no_snapper_abundance,Manning Shelf,2013,Fished,63,27.984126984126984,2.767162806317641
+targeted_no_snapper_abundance,Manning Shelf,2013,No-Take,44,30,2.1426406817077592
+targeted_no_snapper_abundance,Manning Shelf,2015,Fished,73,35.19178082191781,3.4082705353229743
+targeted_no_snapper_abundance,Manning Shelf,2015,No-Take,39,52.15384615384615,7.834449209423191
+targeted_no_snapper_abundance,Manning Shelf,2016,Fished,88,36.42045454545455,3.8278908797099804
+targeted_no_snapper_abundance,Manning Shelf,2016,No-Take,39,39.743589743589745,4.881278502895655
+targeted_no_snapper_abundance,Manning Shelf,2017,Fished,72,39.513888888888886,4.058646417416792
+targeted_no_snapper_abundance,Manning Shelf,2017,No-Take,40,37.925,3.9627087828196377
+targeted_no_snapper_abundance,Manning Shelf,2022,Fished,57,61,11.825829807103027
+targeted_no_snapper_abundance,Manning Shelf,2022,No-Take,40,70.4,15.214652182210441
+targeted_no_snapper_abundance,Tweed-Moreton,2010,Fished,40,16.35,1.6035017769612694
+targeted_no_snapper_abundance,Tweed-Moreton,2010,No-Take,24,20.416666666666668,4.013074947144766
+targeted_no_snapper_abundance,Tweed-Moreton,2011,Fished,48,26.479166666666668,4.848227502325217
+targeted_no_snapper_abundance,Tweed-Moreton,2011,No-Take,24,16.166666666666668,1.9060037359737505
+targeted_no_snapper_abundance,Tweed-Moreton,2015,Fished,82,28.548780487804876,3.057570286209497
+targeted_no_snapper_abundance,Tweed-Moreton,2015,No-Take,44,23.181818181818183,2.0190092203329217
+targeted_no_snapper_abundance,Tweed-Moreton,2016,Fished,48,19.104166666666668,2.0323709173052724
+targeted_no_snapper_abundance,Tweed-Moreton,2016,No-Take,24,22.875,4.668857857726253
+targeted_no_snapper_abundance,Tweed-Moreton,2022,Fished,47,20.872340425531913,3.0478176510600843
+targeted_no_snapper_abundance,Tweed-Moreton,2022,No-Take,23,19.956521739130434,2.6031891818460866
+targeted_no_snapper_abundance,Tweed-Moreton,2023,Fished,48,27.104166666666668,4.886408235730769
+targeted_no_snapper_abundance,Tweed-Moreton,2023,No-Take,24,19.625,3.2161348775703797
+targeted_no_snapper_both_abundance,Batemans Shelf,2010,Fished,16,15.5,4.836493219954584
+targeted_no_snapper_both_abundance,Batemans Shelf,2010,No-Take,15,11.4,1.2939419284827718
+targeted_no_snapper_both_abundance,Batemans Shelf,2011,Fished,44,17.90909090909091,2.5217485673669184
+targeted_no_snapper_both_abundance,Batemans Shelf,2011,No-Take,16,13.8125,2.7661928560146825
+targeted_no_snapper_both_abundance,Batemans Shelf,2015,Fished,99,20.575757575757574,2.352255237412783
+targeted_no_snapper_both_abundance,Batemans Shelf,2015,No-Take,62,17.838709677419356,1.6708521732543855
+targeted_no_snapper_both_abundance,Batemans Shelf,2016,Fished,99,22.383838383838384,2.846180523544676
+targeted_no_snapper_both_abundance,Batemans Shelf,2016,No-Take,64,16.3125,1.449184739338004
+targeted_no_snapper_both_abundance,Batemans Shelf,2022,Fished,120,31.508333333333333,5.127860899013011
+targeted_no_snapper_both_abundance,Batemans Shelf,2022,No-Take,64,20.828125,2.607086904331367
+targeted_no_snapper_both_abundance,Hawkesbury Shelf,2019,Fished,336,21.455357142857142,1.4710585442318118
+targeted_no_snapper_both_abundance,Hawkesbury Shelf,2022,Fished,113,23.646017699115045,3.4357457678573833
+targeted_no_snapper_both_abundance,Manning Shelf,2009,Fished,53,33.528301886792455,3.9063421854281057
+targeted_no_snapper_both_abundance,Manning Shelf,2009,No-Take,38,43.473684210526315,9.798810915908412
+targeted_no_snapper_both_abundance,Manning Shelf,2010,Fished,61,38.50819672131148,8.180632297192478
+targeted_no_snapper_both_abundance,Manning Shelf,2010,No-Take,40,31.525,4.726763339396913
+targeted_no_snapper_both_abundance,Manning Shelf,2011,Fished,64,25.6875,3.231546741923764
+targeted_no_snapper_both_abundance,Manning Shelf,2011,No-Take,40,25.775,3.8927097377744597
+targeted_no_snapper_both_abundance,Manning Shelf,2013,Fished,63,18.793650793650794,2.3512760564815167
+targeted_no_snapper_both_abundance,Manning Shelf,2013,No-Take,44,17.795454545454547,1.9367862991452107
+targeted_no_snapper_both_abundance,Manning Shelf,2015,Fished,73,25.835616438356166,3.1673283194023605
+targeted_no_snapper_both_abundance,Manning Shelf,2015,No-Take,39,33.87179487179487,7.0323313003911325
+targeted_no_snapper_both_abundance,Manning Shelf,2016,Fished,88,22.579545454545453,2.791880749019809
+targeted_no_snapper_both_abundance,Manning Shelf,2016,No-Take,39,24.487179487179485,4.8990995612763335
+targeted_no_snapper_both_abundance,Manning Shelf,2017,Fished,72,28.555555555555557,3.1904768856365746
+targeted_no_snapper_both_abundance,Manning Shelf,2017,No-Take,40,19.35,1.985056351328273
+targeted_no_snapper_both_abundance,Manning Shelf,2022,Fished,57,48.666666666666664,11.813407630015805
+targeted_no_snapper_both_abundance,Manning Shelf,2022,No-Take,40,54.55,12.915303484725555
+targeted_no_snapper_both_abundance,Tweed-Moreton,2010,Fished,40,8.925,0.779864797618217
+targeted_no_snapper_both_abundance,Tweed-Moreton,2010,No-Take,24,7.875,1.016730515932804
+targeted_no_snapper_both_abundance,Tweed-Moreton,2011,Fished,48,18.979166666666668,4.3852074018061895
+targeted_no_snapper_both_abundance,Tweed-Moreton,2011,No-Take,24,6.166666666666667,0.8632317661703628
+targeted_no_snapper_both_abundance,Tweed-Moreton,2015,Fished,82,18.463414634146343,2.498129087468197
+targeted_no_snapper_both_abundance,Tweed-Moreton,2015,No-Take,44,11.886363636363637,1.477175147208178
+targeted_no_snapper_both_abundance,Tweed-Moreton,2016,Fished,48,12.291666666666666,1.7790044065395112
+targeted_no_snapper_both_abundance,Tweed-Moreton,2016,No-Take,24,16.708333333333332,4.64792269583665
+targeted_no_snapper_both_abundance,Tweed-Moreton,2022,Fished,47,11.319148936170214,1.7719435341022927
+targeted_no_snapper_both_abundance,Tweed-Moreton,2022,No-Take,23,10.869565217391305,1.8737887764524683
+targeted_no_snapper_both_abundance,Tweed-Moreton,2023,Fished,48,16.375,4.238734025006968
+targeted_no_snapper_both_abundance,Tweed-Moreton,2023,No-Take,24,9.375,1.901384411727261
+targeted_no_snapper_comm_only_abundance,Batemans Shelf,2010,Fished,16,2.6875,0.7567405433832656
+targeted_no_snapper_comm_only_abundance,Batemans Shelf,2010,No-Take,15,4.733333333333333,2.034152840318981
+targeted_no_snapper_comm_only_abundance,Batemans Shelf,2011,Fished,44,3.659090909090909,1.166364031842585
+targeted_no_snapper_comm_only_abundance,Batemans Shelf,2011,No-Take,16,1.6875,0.4445854810944685
+targeted_no_snapper_comm_only_abundance,Batemans Shelf,2015,Fished,99,6.343434343434343,1.120558215589522
+targeted_no_snapper_comm_only_abundance,Batemans Shelf,2015,No-Take,62,11.338709677419354,2.7709056863750074
+targeted_no_snapper_comm_only_abundance,Batemans Shelf,2016,Fished,99,6.848484848484849,0.9979739975812014
+targeted_no_snapper_comm_only_abundance,Batemans Shelf,2016,No-Take,64,10.390625,2.6676539455417907
+targeted_no_snapper_comm_only_abundance,Batemans Shelf,2022,Fished,120,5.483333333333333,1.1967499951481184
+targeted_no_snapper_comm_only_abundance,Batemans Shelf,2022,No-Take,64,9.078125,1.7493344379913351
+targeted_no_snapper_comm_only_abundance,Hawkesbury Shelf,2019,Fished,336,4.613095238095238,0.5431922018329501
+targeted_no_snapper_comm_only_abundance,Hawkesbury Shelf,2022,Fished,113,3.495575221238938,0.6849847846138962
+targeted_no_snapper_comm_only_abundance,Manning Shelf,2009,Fished,53,14.150943396226415,2.8766862570988927
+targeted_no_snapper_comm_only_abundance,Manning Shelf,2009,No-Take,38,5.026315789473684,0.7547731867586955
+targeted_no_snapper_comm_only_abundance,Manning Shelf,2010,Fished,61,3.9672131147540983,1.1205890364390048
+targeted_no_snapper_comm_only_abundance,Manning Shelf,2010,No-Take,40,7.1,3.757010540992426
+targeted_no_snapper_comm_only_abundance,Manning Shelf,2011,Fished,64,5.203125,1.2850598481176072
+targeted_no_snapper_comm_only_abundance,Manning Shelf,2011,No-Take,40,8.775,1.9580496248393022
+targeted_no_snapper_comm_only_abundance,Manning Shelf,2013,Fished,63,6.26984126984127,1.3962143149660453
+targeted_no_snapper_comm_only_abundance,Manning Shelf,2013,No-Take,44,8.022727272727273,1.4373780438619341
+targeted_no_snapper_comm_only_abundance,Manning Shelf,2015,Fished,73,5.123287671232877,0.9399685066859609
+targeted_no_snapper_comm_only_abundance,Manning Shelf,2015,No-Take,39,14.743589743589743,2.9861845516323147
+targeted_no_snapper_comm_only_abundance,Manning Shelf,2016,Fished,88,10.863636363636363,2.380760451762973
+targeted_no_snapper_comm_only_abundance,Manning Shelf,2016,No-Take,39,11.205128205128204,1.658080238458109
+targeted_no_snapper_comm_only_abundance,Manning Shelf,2017,Fished,72,7.111111111111111,1.8372297002980067
+targeted_no_snapper_comm_only_abundance,Manning Shelf,2017,No-Take,40,14.325,3.4877785708061166
+targeted_no_snapper_comm_only_abundance,Manning Shelf,2022,Fished,57,8.789473684210526,1.570350447395382
+targeted_no_snapper_comm_only_abundance,Manning Shelf,2022,No-Take,40,10.675,3.548634172069514
+targeted_no_snapper_comm_only_abundance,Tweed-Moreton,2010,Fished,40,4.525,1.3742072306681088
+targeted_no_snapper_comm_only_abundance,Tweed-Moreton,2010,No-Take,24,6.333333333333333,1.9041018525106004
+targeted_no_snapper_comm_only_abundance,Tweed-Moreton,2011,Fished,48,3.1041666666666665,0.7551475733689488
+targeted_no_snapper_comm_only_abundance,Tweed-Moreton,2011,No-Take,24,6,1.583428677525955
+targeted_no_snapper_comm_only_abundance,Tweed-Moreton,2015,Fished,82,5.829268292682927,1.6234510026790467
+targeted_no_snapper_comm_only_abundance,Tweed-Moreton,2015,No-Take,44,5.636363636363637,1.3488272680514048
+targeted_no_snapper_comm_only_abundance,Tweed-Moreton,2016,Fished,48,2.6041666666666665,0.6807507740944994
+targeted_no_snapper_comm_only_abundance,Tweed-Moreton,2016,No-Take,24,2.375,0.8227131237910158
+targeted_no_snapper_comm_only_abundance,Tweed-Moreton,2022,Fished,47,5.148936170212766,2.1185884334670146
+targeted_no_snapper_comm_only_abundance,Tweed-Moreton,2022,No-Take,23,4.695652173913044,1.8420159760873012
+targeted_no_snapper_comm_only_abundance,Tweed-Moreton,2023,Fished,48,4.270833333333333,1.105971694701047
+targeted_no_snapper_comm_only_abundance,Tweed-Moreton,2023,No-Take,24,4.708333333333333,2.4821676818793255
+targeted_no_snapper_rec_only_abundance,Batemans Shelf,2010,Fished,16,2.125,0.6316314853879067
+targeted_no_snapper_rec_only_abundance,Batemans Shelf,2010,No-Take,15,2.4,0.47609522856952335
+targeted_no_snapper_rec_only_abundance,Batemans Shelf,2011,Fished,44,2.3181818181818183,0.24497643514564277
+targeted_no_snapper_rec_only_abundance,Batemans Shelf,2011,No-Take,16,2.5,0.3763863263545405
+targeted_no_snapper_rec_only_abundance,Batemans Shelf,2015,Fished,99,2.686868686868687,0.1992805368153774
+targeted_no_snapper_rec_only_abundance,Batemans Shelf,2015,No-Take,62,3.225806451612903,0.24054775633344472
+targeted_no_snapper_rec_only_abundance,Batemans Shelf,2016,Fished,99,2.7373737373737375,0.19025195599146233
+targeted_no_snapper_rec_only_abundance,Batemans Shelf,2016,No-Take,64,3.4375,0.35346569286388463
+targeted_no_snapper_rec_only_abundance,Batemans Shelf,2022,Fished,120,2.5416666666666665,0.12958446480992503
+targeted_no_snapper_rec_only_abundance,Batemans Shelf,2022,No-Take,64,3.09375,0.23958333333333334
+targeted_no_snapper_rec_only_abundance,Hawkesbury Shelf,2019,Fished,336,2.607142857142857,0.10664418422320249
+targeted_no_snapper_rec_only_abundance,Hawkesbury Shelf,2022,Fished,113,2.398230088495575,0.15060970849661012
+targeted_no_snapper_rec_only_abundance,Manning Shelf,2009,Fished,53,2.4716981132075473,0.3728871524148705
+targeted_no_snapper_rec_only_abundance,Manning Shelf,2009,No-Take,38,2.763157894736842,0.3645652734237162
+targeted_no_snapper_rec_only_abundance,Manning Shelf,2010,Fished,61,2.9344262295081966,0.22888283262512452
+targeted_no_snapper_rec_only_abundance,Manning Shelf,2010,No-Take,40,3.225,0.30694420273030665
+targeted_no_snapper_rec_only_abundance,Manning Shelf,2011,Fished,64,2.4375,0.21347814095749162
+targeted_no_snapper_rec_only_abundance,Manning Shelf,2011,No-Take,40,3.675,0.4673815495080147
+targeted_no_snapper_rec_only_abundance,Manning Shelf,2013,Fished,63,2.873015873015873,0.29546154326653695
+targeted_no_snapper_rec_only_abundance,Manning Shelf,2013,No-Take,44,4.181818181818182,0.4912261132804663
+targeted_no_snapper_rec_only_abundance,Manning Shelf,2015,Fished,73,4.205479452054795,0.7617568874629597
+targeted_no_snapper_rec_only_abundance,Manning Shelf,2015,No-Take,39,3.5128205128205128,0.6580466276788092
+targeted_no_snapper_rec_only_abundance,Manning Shelf,2016,Fished,88,2.977272727272727,0.1733085692315559
+targeted_no_snapper_rec_only_abundance,Manning Shelf,2016,No-Take,39,4.051282051282051,0.36171117896579186
+targeted_no_snapper_rec_only_abundance,Manning Shelf,2017,Fished,72,3.8472222222222223,0.3650732139908917
+targeted_no_snapper_rec_only_abundance,Manning Shelf,2017,No-Take,40,4.25,0.7474314993053517
+targeted_no_snapper_rec_only_abundance,Manning Shelf,2022,Fished,57,3.543859649122807,0.2832745502620881
+targeted_no_snapper_rec_only_abundance,Manning Shelf,2022,No-Take,40,5.175,1.0912751304123127
+targeted_no_snapper_rec_only_abundance,Tweed-Moreton,2010,Fished,40,2.9,0.2745625891934576
+targeted_no_snapper_rec_only_abundance,Tweed-Moreton,2010,No-Take,24,6.208333333333333,2.4590701425912145
+targeted_no_snapper_rec_only_abundance,Tweed-Moreton,2011,Fished,48,4.395833333333333,1.0462443740298562
+targeted_no_snapper_rec_only_abundance,Tweed-Moreton,2011,No-Take,24,4,0.44232586846469146
+targeted_no_snapper_rec_only_abundance,Tweed-Moreton,2015,Fished,82,4.2560975609756095,0.43340315454793776
+targeted_no_snapper_rec_only_abundance,Tweed-Moreton,2015,No-Take,44,5.659090909090909,0.9394699496403001
+targeted_no_snapper_rec_only_abundance,Tweed-Moreton,2016,Fished,48,4.208333333333333,0.47448958516521733
+targeted_no_snapper_rec_only_abundance,Tweed-Moreton,2016,No-Take,24,3.7916666666666665,0.3456728718015299
+targeted_no_snapper_rec_only_abundance,Tweed-Moreton,2022,Fished,47,4.404255319148936,0.5446396550100943
+targeted_no_snapper_rec_only_abundance,Tweed-Moreton,2022,No-Take,23,4.391304347826087,0.4251906358532871
+targeted_no_snapper_rec_only_abundance,Tweed-Moreton,2023,Fished,48,6.458333333333333,1.3663763530087405
+targeted_no_snapper_rec_only_abundance,Tweed-Moreton,2023,No-Take,24,5.541666666666667,0.6647958351369682
+targeted_rec_only_abundance,Batemans Shelf,2010,Fished,16,2.125,0.6316314853879067
+targeted_rec_only_abundance,Batemans Shelf,2010,No-Take,15,2.4,0.47609522856952335
+targeted_rec_only_abundance,Batemans Shelf,2011,Fished,44,2.3181818181818183,0.24497643514564277
+targeted_rec_only_abundance,Batemans Shelf,2011,No-Take,16,2.5,0.3763863263545405
+targeted_rec_only_abundance,Batemans Shelf,2015,Fished,99,2.686868686868687,0.1992805368153774
+targeted_rec_only_abundance,Batemans Shelf,2015,No-Take,62,3.225806451612903,0.24054775633344472
+targeted_rec_only_abundance,Batemans Shelf,2016,Fished,99,2.7373737373737375,0.19025195599146233
+targeted_rec_only_abundance,Batemans Shelf,2016,No-Take,64,3.4375,0.35346569286388463
+targeted_rec_only_abundance,Batemans Shelf,2022,Fished,120,2.5416666666666665,0.12958446480992503
+targeted_rec_only_abundance,Batemans Shelf,2022,No-Take,64,3.09375,0.23958333333333334
+targeted_rec_only_abundance,Hawkesbury Shelf,2019,Fished,336,2.607142857142857,0.10664418422320249
+targeted_rec_only_abundance,Hawkesbury Shelf,2022,Fished,113,2.398230088495575,0.15060970849661012
+targeted_rec_only_abundance,Manning Shelf,2009,Fished,53,2.4716981132075473,0.3728871524148705
+targeted_rec_only_abundance,Manning Shelf,2009,No-Take,38,2.763157894736842,0.3645652734237162
+targeted_rec_only_abundance,Manning Shelf,2010,Fished,61,2.9344262295081966,0.22888283262512452
+targeted_rec_only_abundance,Manning Shelf,2010,No-Take,40,3.225,0.30694420273030665
+targeted_rec_only_abundance,Manning Shelf,2011,Fished,64,2.4375,0.21347814095749162
+targeted_rec_only_abundance,Manning Shelf,2011,No-Take,40,3.675,0.4673815495080147
+targeted_rec_only_abundance,Manning Shelf,2013,Fished,63,2.873015873015873,0.29546154326653695
+targeted_rec_only_abundance,Manning Shelf,2013,No-Take,44,4.181818181818182,0.4912261132804663
+targeted_rec_only_abundance,Manning Shelf,2015,Fished,73,4.205479452054795,0.7617568874629597
+targeted_rec_only_abundance,Manning Shelf,2015,No-Take,39,3.5128205128205128,0.6580466276788092
+targeted_rec_only_abundance,Manning Shelf,2016,Fished,88,2.977272727272727,0.1733085692315559
+targeted_rec_only_abundance,Manning Shelf,2016,No-Take,39,4.051282051282051,0.36171117896579186
+targeted_rec_only_abundance,Manning Shelf,2017,Fished,72,3.8472222222222223,0.3650732139908917
+targeted_rec_only_abundance,Manning Shelf,2017,No-Take,40,4.25,0.7474314993053517
+targeted_rec_only_abundance,Manning Shelf,2022,Fished,57,3.543859649122807,0.2832745502620881
+targeted_rec_only_abundance,Manning Shelf,2022,No-Take,40,5.175,1.0912751304123127
+targeted_rec_only_abundance,Tweed-Moreton,2010,Fished,40,2.9,0.2745625891934576
+targeted_rec_only_abundance,Tweed-Moreton,2010,No-Take,24,6.208333333333333,2.4590701425912145
+targeted_rec_only_abundance,Tweed-Moreton,2011,Fished,48,4.395833333333333,1.0462443740298562
+targeted_rec_only_abundance,Tweed-Moreton,2011,No-Take,24,4,0.44232586846469146
+targeted_rec_only_abundance,Tweed-Moreton,2015,Fished,82,4.2560975609756095,0.43340315454793776
+targeted_rec_only_abundance,Tweed-Moreton,2015,No-Take,44,5.659090909090909,0.9394699496403001
+targeted_rec_only_abundance,Tweed-Moreton,2016,Fished,48,4.208333333333333,0.47448958516521733
+targeted_rec_only_abundance,Tweed-Moreton,2016,No-Take,24,3.7916666666666665,0.3456728718015299
+targeted_rec_only_abundance,Tweed-Moreton,2022,Fished,47,4.404255319148936,0.5446396550100943
+targeted_rec_only_abundance,Tweed-Moreton,2022,No-Take,23,4.391304347826087,0.4251906358532871
+targeted_rec_only_abundance,Tweed-Moreton,2023,Fished,48,6.458333333333333,1.3663763530087405
+targeted_rec_only_abundance,Tweed-Moreton,2023,No-Take,24,5.541666666666667,0.6647958351369682
 total_abundance,Batemans Shelf,2010,Fished,16,52.3125,8.992459225187883
 total_abundance,Batemans Shelf,2010,No-Take,15,42.4,5.482265781156372
 total_abundance,Batemans Shelf,2011,Fished,44,48.36363636363637,4.415891314152192
@@ -443,6 +1163,46 @@ total_abundance,Tweed-Moreton,2022,Fished,47,35.212765957446805,4.35400824086598
 total_abundance,Tweed-Moreton,2022,No-Take,23,42.08695652173913,5.303780828893832
 total_abundance,Tweed-Moreton,2023,Fished,48,46.666666666666664,6.5487352829494165
 total_abundance,Tweed-Moreton,2023,No-Take,24,41.083333333333336,4.838671464967809
+trophic_level,Batemans Shelf,2010,Fished,16,3.4466666343912693,0.04225665410945153
+trophic_level,Batemans Shelf,2010,No-Take,15,3.3911869072641503,0.03594842489813891
+trophic_level,Batemans Shelf,2011,Fished,44,3.373031503040774,0.023397250379768898
+trophic_level,Batemans Shelf,2011,No-Take,16,3.418536939406027,0.045628355054742144
+trophic_level,Batemans Shelf,2015,Fished,99,3.3862691425444704,0.013858455043432936
+trophic_level,Batemans Shelf,2015,No-Take,62,3.3784845215159853,0.020812261097108018
+trophic_level,Batemans Shelf,2016,Fished,99,3.3797964433988366,0.012907349535867927
+trophic_level,Batemans Shelf,2016,No-Take,64,3.4009857834678003,0.01910780817834088
+trophic_level,Batemans Shelf,2022,Fished,120,3.392636679137979,0.01414376231689604
+trophic_level,Batemans Shelf,2022,No-Take,64,3.3543344053945305,0.01788035341564902
+trophic_level,Hawkesbury Shelf,2019,Fished,336,3.416360323677479,0.007276133876627285
+trophic_level,Hawkesbury Shelf,2022,Fished,113,3.3751579506917038,0.012611151584611896
+trophic_level,Manning Shelf,2009,Fished,53,3.3853436490565865,0.013127209750633567
+trophic_level,Manning Shelf,2009,No-Take,38,3.3671225802866775,0.010976113404330821
+trophic_level,Manning Shelf,2010,Fished,61,3.3822070827631974,0.014124779702772013
+trophic_level,Manning Shelf,2010,No-Take,40,3.359701957274164,0.018774363992500844
+trophic_level,Manning Shelf,2011,Fished,64,3.3619770002610587,0.018724502009169943
+trophic_level,Manning Shelf,2011,No-Take,40,3.3800410035774484,0.0175281129520484
+trophic_level,Manning Shelf,2013,Fished,63,3.3733793565414287,0.016053426341562885
+trophic_level,Manning Shelf,2013,No-Take,44,3.3714940827754347,0.01731025630689864
+trophic_level,Manning Shelf,2015,Fished,73,3.3792086642337065,0.014844366960046151
+trophic_level,Manning Shelf,2015,No-Take,39,3.429621066183829,0.019939071252217607
+trophic_level,Manning Shelf,2016,Fished,88,3.411128415280283,0.01581100088913184
+trophic_level,Manning Shelf,2016,No-Take,39,3.391760721644371,0.01962882041784361
+trophic_level,Manning Shelf,2017,Fished,72,3.4147920747186795,0.009702972311625476
+trophic_level,Manning Shelf,2017,No-Take,40,3.4210524808360736,0.016278612177744893
+trophic_level,Manning Shelf,2022,Fished,57,3.3547424664586263,0.015827248308647845
+trophic_level,Manning Shelf,2022,No-Take,40,3.358676221514042,0.018337220537874635
+trophic_level,Tweed-Moreton,2010,Fished,40,3.4298617354537524,0.022851914138457004
+trophic_level,Tweed-Moreton,2010,No-Take,24,3.481160196126369,0.028693075514597818
+trophic_level,Tweed-Moreton,2011,Fished,48,3.433993140886144,0.019340433317976326
+trophic_level,Tweed-Moreton,2011,No-Take,24,3.491822965501286,0.019333169013302908
+trophic_level,Tweed-Moreton,2015,Fished,82,3.3844198677428463,0.0159491962220085
+trophic_level,Tweed-Moreton,2015,No-Take,44,3.464756694761565,0.025829631113215377
+trophic_level,Tweed-Moreton,2016,Fished,48,3.406723987911188,0.015215295878263745
+trophic_level,Tweed-Moreton,2016,No-Take,24,3.4877244213544794,0.0233884686773815
+trophic_level,Tweed-Moreton,2022,Fished,47,3.4214399911034525,0.016339517378554897
+trophic_level,Tweed-Moreton,2022,No-Take,23,3.477992046911065,0.024477671730858512
+trophic_level,Tweed-Moreton,2023,Fished,48,3.3425866630988454,0.01802723959981222
+trophic_level,Tweed-Moreton,2023,No-Take,24,3.439987110537187,0.03283118290439103
 wrasse_abundance,Batemans Shelf,2010,Fished,16,6.375,0.9525185912446364
 wrasse_abundance,Batemans Shelf,2010,No-Take,15,7.533333333333333,0.9945885326135372
 wrasse_abundance,Batemans Shelf,2011,Fished,44,7.363636363636363,0.5816893356275145

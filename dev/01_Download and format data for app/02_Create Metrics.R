@@ -102,7 +102,7 @@ bioregions <- bruv_metadata %>%
 #     )
 #   )
 # 
-# state_mp <- saveRDS(state_shp, "app_data/spatial/sa_state_mp.rds")
+# state_mp <- saveRDS(state_shp, "data/spatial/nsw_state_mp.RDS")
 
 # Get list of fish/shark/rays species ----
 fishes <- CheckEM::australia_life_history %>%
@@ -146,7 +146,7 @@ total_abundance_samples <- bruv_count %>%
 # TODO Make sure that all species are fish!!
 
 # Drop a genus "spp" record from a sample when a named species of the same
-# genus is also in that sample (same rule as the RLS/Dive data and DEW)
+# genus is also in that sample (same rule as the Dive data)
 species_richness_samples <- bruv_count %>%
   dplyr::filter(count > 0) %>%
   dplyr::group_by(sample_url, family, genus) %>%
@@ -562,6 +562,97 @@ group_top_10 <- dplyr::bind_rows(lapply(group_metric_names, function(metric_name
     dplyr::mutate(metric = metric_name)
 }))
 
+# Fishery, feeding, diversity and trophic level metrics ----
+# Lookups and matching rules are in lookup_helpers.R (shared with the RLS script)
+source("dev/01_Download and format data for app/lookup_helpers.R")
+
+bruv_taxa_traits <- bruv_count %>%
+  dplyr::distinct(family, genus, species) %>%
+  add_taxon_traits()
+
+bruv_count %>%
+  dplyr::left_join(bruv_taxa_traits, by = c("family", "genus", "species")) %>%
+  report_trait_coverage("count", "BRUVs")
+
+## Fishery categories and feeding types (abundance) ----
+# Sum of MaxN for all species in each category, per BRUV (zero where none seen)
+category_species <- taxon_categories(bruv_taxa_traits)
+
+category_abundance_samples <- dplyr::bind_rows(lapply(c(category_metric_names, target_split_metric_ids), function(metric_name) {
+  bruv_count %>%
+    dplyr::semi_join(dplyr::filter(category_species, metric == metric_name), by = c("family", "genus", "species")) %>%
+    dplyr::group_by(sample_url) %>%
+    dplyr::summarise(value = sum(count), .groups = "drop") %>%
+    dplyr::right_join(count_samples_df, by = "sample_url") %>%
+    dplyr::mutate(value = tidyr::replace_na(value, 0), metric = metric_name) %>%
+    dplyr::select(campaignid, sample, sample_url, metric, value)
+}))
+
+# Top 10 species in each category (average MaxN per BRUV, zeros included), by status
+category_top_10 <- dplyr::bind_rows(lapply(category_metric_names, function(metric_name) {
+
+  species_values <- bruv_count %>%
+    dplyr::semi_join(dplyr::filter(category_species, metric == metric_name), by = c("family", "genus", "species")) %>%
+    dplyr::group_by(sample_url, family, genus, species) %>%
+    dplyr::summarise(value = sum(count), .groups = "drop") %>%
+    dplyr::mutate(scientific = paste(family, genus, species)) %>%
+    tidyr::complete(sample_url = count_samples_df$sample_url,
+                    tidyr::nesting(scientific, family, genus, species),
+                    fill = list(value = 0)) %>%
+    dplyr::inner_join(count_samples_df %>% dplyr::select(sample_url, bioregion, year, status), by = "sample_url")
+
+  top_10 <- species_values %>%
+    dplyr::group_by(bioregion, year, scientific) %>%
+    dplyr::summarise(average = mean(value), .groups = "drop") %>%
+    dplyr::group_by(bioregion, year) %>%
+    dplyr::slice_max(average, n = 10, with_ties = FALSE) %>%
+    dplyr::ungroup() %>%
+    dplyr::distinct(bioregion, year, scientific)
+
+  species_values %>%
+    dplyr::semi_join(top_10, by = c("bioregion", "year", "scientific")) %>%
+    dplyr::group_by(bioregion, year, status, scientific, family, genus, species) %>%
+    dplyr::summarise(
+      se    = sd(value, na.rm = TRUE) / sqrt(sum(!is.na(value))),
+      value = mean(value),
+      .groups = "drop"
+    ) %>%
+    dplyr::mutate(metric = metric_name)
+}))
+
+## Diversity (Shannon, Simpson and inverse Simpson) ----
+# Per BRUV, from the MaxN of each species. A genus "spp" record is dropped when
+# a named species of that genus is in the same BRUV (as for species richness).
+# Simpson is 1 - D (Gini-Simpson). BRUVs with no fish score 0 for all three.
+diversity_samples <- bruv_count %>%
+  dplyr::filter(count > 0) %>%
+  dplyr::group_by(sample_url, family, genus) %>%
+  dplyr::filter(!(species == "spp" & any(species != "spp"))) %>%
+  dplyr::group_by(sample_url) %>%
+  dplyr::summarise(
+    shannon         = vegan::diversity(count, index = "shannon"),
+    simpson         = vegan::diversity(count, index = "simpson"),
+    inverse_simpson = vegan::diversity(count, index = "invsimpson"),
+    .groups = "drop"
+  ) %>%
+  dplyr::right_join(count_samples_df %>% dplyr::select(campaignid, sample, sample_url), by = "sample_url") %>%
+  tidyr::pivot_longer(c(shannon, simpson, inverse_simpson), names_to = "metric", values_to = "value") %>%
+  dplyr::mutate(value = tidyr::replace_na(value, 0)) %>%
+  dplyr::select(campaignid, sample, sample_url, metric, value)
+
+## Community-weighted mean trophic level ----
+# Average trophic level of the fish on each BRUV, weighting each species by its
+# MaxN: sum(MaxN x trophic level) / sum(MaxN). BRUVs with no fish have no value.
+trophic_level_samples <- bruv_count %>%
+  dplyr::left_join(bruv_taxa_traits %>% dplyr::select(family, genus, species, trophic_level),
+                   by = c("family", "genus", "species")) %>%
+  dplyr::filter(count > 0, !is.na(trophic_level)) %>%
+  dplyr::group_by(sample_url) %>%
+  dplyr::summarise(value = sum(count * trophic_level) / sum(count), .groups = "drop") %>%
+  dplyr::inner_join(count_samples_df %>% dplyr::select(campaignid, sample, sample_url), by = "sample_url") %>%
+  dplyr::mutate(metric = "trophic_level") %>%
+  dplyr::select(campaignid, sample, sample_url, metric, value)
+
 # Diagnostic plots for a20, b20, a30 and b30 ----
 top_10_diagnostic_a_and_b <- bind_rows(top_10_a20, 
                                        top_10_b20, 
@@ -569,7 +660,8 @@ top_10_diagnostic_a_and_b <- bind_rows(top_10_a20,
                                        top_10_b30,
                                        top_10_alt,
                                        top_10_blt,
-                                       group_top_10) %>%
+                                       group_top_10,
+                                       category_top_10) %>%
   dplyr::select(bioregion, year, status, scientific, family, genus, species, metric, value, se) %>%
   dplyr::left_join(
     common_names,
@@ -586,7 +678,10 @@ metrics <- bind_rows(total_abundance_samples,
                      a20_samples,
                      b30_samples,
                      a30_samples,
-                     group_abundance_samples) %>%
+                     group_abundance_samples,
+                     category_abundance_samples,
+                     diversity_samples,
+                     trophic_level_samples) %>%
   left_join(bioregions) %>%
   left_join(count_samples %>% 
               select(sample_url, sample, date_time, date, status)) %>%
@@ -771,6 +866,23 @@ bioregion_stats <- list(
   bioregion_count_stats,
   bioregion_length_stats) %>%
   purrr::reduce(left_join, by = "bioregion")
+
+# Species observed (for the "Species observed" value boxes) ----
+# One row per taxon per bioregion. A genus-only record (e.g. "spp") only counts
+# when no named species of that genus was seen in the bioregion.
+species_observed <- complete_bruv_count
+if (inherits(species_observed, "sf")) species_observed <- sf::st_drop_geometry(species_observed)
+
+species_observed <- species_observed %>%
+  dplyr::filter(count > 0) %>%
+  dplyr::distinct(bioregion, family, genus, species) %>%
+  dplyr::mutate(genus_only = is.na(species) | species %in% c("spp", "spp.", "sp", "sp.")) %>%
+  dplyr::group_by(bioregion, family, genus) %>%
+  dplyr::filter(!(genus_only & any(!genus_only))) %>%
+  dplyr::ungroup() %>%
+  dplyr::select(-genus_only)
+
+species_observed %>% dplyr::count(bioregion) # species per bioregion
 
 # Dataframes to use in app
 bruv_metadata
@@ -1060,6 +1172,7 @@ nsw_bruv_data <- structure(
     bruv_metadata = bruv_metadata,
     overview_stats = overview_stats,
     bioregion_stats = bioregion_stats,
+    species_observed = species_observed,
     top_species = top_species,
     top_50_most_abundant_species_bioregion_status_year = top_50_most_abundant_species_bioregion_status_year,
     metrics = metrics,

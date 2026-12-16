@@ -1,10 +1,15 @@
+# TEMPLATE: not in use yet. Runs only when started by hand (Actions tab), and
+# scripts/update_ga_data.R stops straight away until it is set up for the new
+# version of GlobalArchive.
+#
+# To run nightly, add under "on:" (GitHub schedules are UTC;
+# 14:30 UTC is 00:30 in Sydney, or 01:30 during daylight saving):
+#   schedule:
+#     - cron: "30 14 * * *"
+
 name: GA refresh (commit data) + deploy
 
 on:
-  schedule:
-    # GitHub schedules are UTC. 16:30 UTC == 00:30 Adelaide (ACDT, UTC+10:30)
-    # If you're on AEST (UTC+9:30), adjust accordingly.
-    - cron: "30 16 * * *"
   workflow_dispatch:
 
 permissions:
@@ -80,4 +85,3 @@ jobs:
         if: steps.changes.outputs.changed == 'true'
         run: |
           Rscript scripts/deploy.R
-          

@@ -1,0 +1,168 @@
+survey_id,block,species_name,size_class,n_rows,program,bioregion,location,site_code,site_name,date,depth_m
+2001403,1,Atypichthys strigatus,5,2,RLS,Manning Shelf,Port Stephens - North,NSW23,Latitude Reef,2010-03-18,7.3
+2001403,1,Atypichthys strigatus,7.5,2,RLS,Manning Shelf,Port Stephens - North,NSW23,Latitude Reef,2010-03-18,7.3
+2001403,1,Atypichthys strigatus,10,2,RLS,Manning Shelf,Port Stephens - North,NSW23,Latitude Reef,2010-03-18,7.3
+2001403,1,Coris picta,20,2,RLS,Manning Shelf,Port Stephens - North,NSW23,Latitude Reef,2010-03-18,7.3
+2001403,1,Morwong fuscus,20,2,RLS,Manning Shelf,Port Stephens - North,NSW23,Latitude Reef,2010-03-18,7.3
+2001403,1,Notolabrus gymnogenis,15,2,RLS,Manning Shelf,Port Stephens - North,NSW23,Latitude Reef,2010-03-18,7.3
+2001403,1,Notolabrus gymnogenis,20,2,RLS,Manning Shelf,Port Stephens - North,NSW23,Latitude Reef,2010-03-18,7.3
+2001403,1,Notolabrus gymnogenis,25,2,RLS,Manning Shelf,Port Stephens - North,NSW23,Latitude Reef,2010-03-18,7.3
+2001403,1,Notolabrus gymnogenis,30,2,RLS,Manning Shelf,Port Stephens - North,NSW23,Latitude Reef,2010-03-18,7.3
+2001403,1,Ophthalmolepis lineolatus,30,2,RLS,Manning Shelf,Port Stephens - North,NSW23,Latitude Reef,2010-03-18,7.3
+2001403,1,Parma microlepis,7.5,2,RLS,Manning Shelf,Port Stephens - North,NSW23,Latitude Reef,2010-03-18,7.3
+2001403,1,Parma unifasciata,10,2,RLS,Manning Shelf,Port Stephens - North,NSW23,Latitude Reef,2010-03-18,7.3
+2001403,1,Parma unifasciata,12.5,2,RLS,Manning Shelf,Port Stephens - North,NSW23,Latitude Reef,2010-03-18,7.3
+2001403,1,Parma unifasciata,15,2,RLS,Manning Shelf,Port Stephens - North,NSW23,Latitude Reef,2010-03-18,7.3
+2001403,1,Parma unifasciata,20,2,RLS,Manning Shelf,Port Stephens - North,NSW23,Latitude Reef,2010-03-18,7.3
+2001403,1,Pictilabrus laticlavius,15,2,RLS,Manning Shelf,Port Stephens - North,NSW23,Latitude Reef,2010-03-18,7.3
+2001403,1,Schuettea scalaripinnis,12.5,2,RLS,Manning Shelf,Port Stephens - North,NSW23,Latitude Reef,2010-03-18,7.3
+2001403,1,Scorpis lineolata,10,2,RLS,Manning Shelf,Port Stephens - North,NSW23,Latitude Reef,2010-03-18,7.3
+2001403,1,Scorpis lineolata,12.5,2,RLS,Manning Shelf,Port Stephens - North,NSW23,Latitude Reef,2010-03-18,7.3
+2001403,1,Trachurus novaezelandiae,12.5,2,RLS,Manning Shelf,Port Stephens - North,NSW23,Latitude Reef,2010-03-18,7.3
+2001403,1,Trachurus novaezelandiae,15,2,RLS,Manning Shelf,Port Stephens - North,NSW23,Latitude Reef,2010-03-18,7.3
+912344762,1,Ophthalmolepis lineolatus,12.5,2,RLS,Hawkesbury Shelf,Sydney,SYD64,Boat Harbour inside reserve,2015-04-16,8.1
+912344762,1,Ophthalmolepis lineolatus,15,2,RLS,Hawkesbury Shelf,Sydney,SYD64,Boat Harbour inside reserve,2015-04-16,8.1
+912344762,1,Ophthalmolepis lineolatus,20,2,RLS,Hawkesbury Shelf,Sydney,SYD64,Boat Harbour inside reserve,2015-04-16,8.1
+912344765,1,Ophthalmolepis lineolatus,12.5,2,RLS,Hawkesbury Shelf,Sydney,SYD64,Boat Harbour inside reserve,2015-04-16,8.2
+912344765,1,Ophthalmolepis lineolatus,15,2,RLS,Hawkesbury Shelf,Sydney,SYD64,Boat Harbour inside reserve,2015-04-16,8.2
+912344765,1,Ophthalmolepis lineolatus,20,2,RLS,Hawkesbury Shelf,Sydney,SYD64,Boat Harbour inside reserve,2015-04-16,8.2
+912346568,1,Ophthalmolepis lineolatus,12.5,2,RLS,Hawkesbury Shelf,Sydney,SYD36,Inside South Head,2016-03-26,6
+912346568,1,Ophthalmolepis lineolatus,15,2,RLS,Hawkesbury Shelf,Sydney,SYD36,Inside South Head,2016-03-26,6
+912346568,1,Ophthalmolepis lineolatus,20,2,RLS,Hawkesbury Shelf,Sydney,SYD36,Inside South Head,2016-03-26,6
+912346568,1,Ophthalmolepis lineolatus,25,2,RLS,Hawkesbury Shelf,Sydney,SYD36,Inside South Head,2016-03-26,6
+912346568,1,Ophthalmolepis lineolatus,30,2,RLS,Hawkesbury Shelf,Sydney,SYD36,Inside South Head,2016-03-26,6
+912346568,2,Ophthalmolepis lineolatus,12.5,2,RLS,Hawkesbury Shelf,Sydney,SYD36,Inside South Head,2016-03-26,6
+912346568,2,Ophthalmolepis lineolatus,20,2,RLS,Hawkesbury Shelf,Sydney,SYD36,Inside South Head,2016-03-26,6
+912350780,2,Notolabrus gymnogenis,15,2,RLS,Hawkesbury Shelf,NSW - Central,SYD57,Dragon Alley,2018-04-21,8
+912354577,2,Coris picta,15,2,RLS,Batemans Shelf,Jervis Bay,JBMP43,Nursery steps,2021-04-12,10
+923401107,1,Acanthopagrus australis,7.5,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923401107,1,Acanthopagrus australis,10,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923401107,1,Aplodactylus lophodon,20,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923401107,1,Atypichthys strigatus,5,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923401107,1,Atypichthys strigatus,7.5,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923401107,1,Morwong fuscus,10,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923401107,1,Notolabrus gymnogenis,10,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923401107,1,Notolabrus gymnogenis,12.5,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923401107,1,Ostorhinchus limenus,7.5,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923401107,1,Ostorhinchus limenus,10,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923401107,1,Parma microlepis,5,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923401107,1,Parma microlepis,7.5,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923401107,1,Parma microlepis,10,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923401107,1,Parma microlepis,12.5,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923401107,1,Parma microlepis,15,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923401107,1,Scorpis lineolata,7.5,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923401107,2,Atypichthys strigatus,5,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923401107,2,Atypichthys strigatus,7.5,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923401107,2,Notolabrus gymnogenis,12.5,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923401107,2,Notolabrus gymnogenis,15,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923401107,2,Ophthalmolepis lineolatus,15,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923401107,2,Ostorhinchus limenus,10,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923401107,2,Parma microlepis,7.5,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923401107,2,Parma microlepis,12.5,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923401107,2,Parma microlepis,15,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923401107,2,Scorpis lineolata,7.5,2,RLS,Hawkesbury Shelf,Sydney,SYD37,Middle Head Sth 2,2022-04-30,6
+923402081,1,Bodianus axillaris,10,2,RLS,Tweed-Moreton,Solitary Islands,SI17,Cleaner Station,2021-09-11,15
+923402277,1,Atypichthys strigatus,5,2,RLS,Batemans Shelf,Jervis Bay,JBMP-S26,Outer Tubes,2023-04-03,5.2
+923402277,1,Atypichthys strigatus,7.5,2,RLS,Batemans Shelf,Jervis Bay,JBMP-S26,Outer Tubes,2023-04-03,5.2
+923402277,1,Trachinops taeniatus,5,2,RLS,Batemans Shelf,Jervis Bay,JBMP-S26,Outer Tubes,2023-04-03,5.2
+923402277,1,Trachurus novaezelandiae,10,2,RLS,Batemans Shelf,Jervis Bay,JBMP-S26,Outer Tubes,2023-04-03,5.2
+923402277,2,Atypichthys strigatus,5,2,RLS,Batemans Shelf,Jervis Bay,JBMP-S26,Outer Tubes,2023-04-03,5.2
+923402277,2,Labroides dimidiatus,5,2,RLS,Batemans Shelf,Jervis Bay,JBMP-S26,Outer Tubes,2023-04-03,5.2
+923402277,2,Notolabrus gymnogenis,30,2,RLS,Batemans Shelf,Jervis Bay,JBMP-S26,Outer Tubes,2023-04-03,5.2
+923402277,2,Trachinops taeniatus,5,2,RLS,Batemans Shelf,Jervis Bay,JBMP-S26,Outer Tubes,2023-04-03,5.2
+923402277,2,Trachinops taeniatus,7.5,2,RLS,Batemans Shelf,Jervis Bay,JBMP-S26,Outer Tubes,2023-04-03,5.2
+923402284,1,Hypoplectrodes maccullochi,10,2,RLS,Batemans Shelf,Jervis Bay,JBMP43,Nursery steps,2023-03-31,15
+923403501,2,Trachinops taeniatus,5,2,RLS,Batemans Shelf,Jervis Bay,JBMP26,Drum & Drum Sticks,2024-03-24,18
+923403501,2,Trachinops taeniatus,7.5,2,RLS,Batemans Shelf,Jervis Bay,JBMP26,Drum & Drum Sticks,2024-03-24,18
+923404117,1,Atypichthys strigatus,10,2,RLS,Batemans Shelf,Batemans,BMP-S15,Burrewarra Point,2024-03-10,10.1
+923404117,1,Chromis hypsilepis,12.5,2,RLS,Batemans Shelf,Batemans,BMP-S15,Burrewarra Point,2024-03-10,10.1
+923404117,1,Chromis hypsilepis,15,2,RLS,Batemans Shelf,Batemans,BMP-S15,Burrewarra Point,2024-03-10,10.1
+923404117,1,Eupetrichthys angustipes,12.5,2,RLS,Batemans Shelf,Batemans,BMP-S15,Burrewarra Point,2024-03-10,10.1
+923404117,1,Morwong fuscus,15,2,RLS,Batemans Shelf,Batemans,BMP-S15,Burrewarra Point,2024-03-10,10.1
+923404117,1,Morwong fuscus,20,2,RLS,Batemans Shelf,Batemans,BMP-S15,Burrewarra Point,2024-03-10,10.1
+923404117,1,Ophthalmolepis lineolatus,15,3,RLS,Batemans Shelf,Batemans,BMP-S15,Burrewarra Point,2024-03-10,10.1
+923404117,1,Ophthalmolepis lineolatus,20,2,RLS,Batemans Shelf,Batemans,BMP-S15,Burrewarra Point,2024-03-10,10.1
+923404117,1,Ophthalmolepis lineolatus,25,2,RLS,Batemans Shelf,Batemans,BMP-S15,Burrewarra Point,2024-03-10,10.1
+923404117,1,Parma microlepis,12.5,2,RLS,Batemans Shelf,Batemans,BMP-S15,Burrewarra Point,2024-03-10,10.1
+923404117,1,Parma microlepis,15,2,RLS,Batemans Shelf,Batemans,BMP-S15,Burrewarra Point,2024-03-10,10.1
+923404117,1,Trachinops taeniatus,7.5,2,RLS,Batemans Shelf,Batemans,BMP-S15,Burrewarra Point,2024-03-10,10.1
+923404119,2,Atypichthys strigatus,7.5,2,RLS,Batemans Shelf,Batemans,BMP27,Caulerpa Reef,2024-03-09,5.2
+923404119,2,Atypichthys strigatus,10,2,RLS,Batemans Shelf,Batemans,BMP27,Caulerpa Reef,2024-03-09,5.2
+923404119,2,Atypichthys strigatus,12.5,2,RLS,Batemans Shelf,Batemans,BMP27,Caulerpa Reef,2024-03-09,5.2
+923404119,2,Eupetrichthys angustipes,10,3,RLS,Batemans Shelf,Batemans,BMP27,Caulerpa Reef,2024-03-09,5.2
+923404119,2,Eupetrichthys angustipes,12.5,2,RLS,Batemans Shelf,Batemans,BMP27,Caulerpa Reef,2024-03-09,5.2
+923404119,2,Notolabrus gymnogenis,12.5,2,RLS,Batemans Shelf,Batemans,BMP27,Caulerpa Reef,2024-03-09,5.2
+923404119,2,Notolabrus gymnogenis,15,3,RLS,Batemans Shelf,Batemans,BMP27,Caulerpa Reef,2024-03-09,5.2
+923404119,2,Notolabrus gymnogenis,20,2,RLS,Batemans Shelf,Batemans,BMP27,Caulerpa Reef,2024-03-09,5.2
+923404119,2,Olisthops cyanomelas,15,2,RLS,Batemans Shelf,Batemans,BMP27,Caulerpa Reef,2024-03-09,5.2
+923404119,2,Olisthops cyanomelas,25,2,RLS,Batemans Shelf,Batemans,BMP27,Caulerpa Reef,2024-03-09,5.2
+923404119,2,Ophthalmolepis lineolatus,12.5,2,RLS,Batemans Shelf,Batemans,BMP27,Caulerpa Reef,2024-03-09,5.2
+923404119,2,Trachinops taeniatus,7.5,2,RLS,Batemans Shelf,Batemans,BMP27,Caulerpa Reef,2024-03-09,5.2
+923404121,1,Achoerodus viridis,20,2,RLS,Batemans Shelf,Batemans,BMP-S29,Wasp Island,2024-03-09,5.2
+923404121,1,Achoerodus viridis,25,2,RLS,Batemans Shelf,Batemans,BMP-S29,Wasp Island,2024-03-09,5.2
+923404121,1,Aplodactylus lophodon,20,2,RLS,Batemans Shelf,Batemans,BMP-S29,Wasp Island,2024-03-09,5.2
+923404121,1,Atypichthys strigatus,10,2,RLS,Batemans Shelf,Batemans,BMP-S29,Wasp Island,2024-03-09,5.2
+923404121,1,Girella tricuspidata,15,2,RLS,Batemans Shelf,Batemans,BMP-S29,Wasp Island,2024-03-09,5.2
+923404121,1,Morwong fuscus,15,2,RLS,Batemans Shelf,Batemans,BMP-S29,Wasp Island,2024-03-09,5.2
+923404121,1,Morwong fuscus,20,3,RLS,Batemans Shelf,Batemans,BMP-S29,Wasp Island,2024-03-09,5.2
+923404121,1,Morwong fuscus,25,2,RLS,Batemans Shelf,Batemans,BMP-S29,Wasp Island,2024-03-09,5.2
+923404121,1,Notolabrus gymnogenis,12.5,2,RLS,Batemans Shelf,Batemans,BMP-S29,Wasp Island,2024-03-09,5.2
+923404121,1,Notolabrus gymnogenis,15,2,RLS,Batemans Shelf,Batemans,BMP-S29,Wasp Island,2024-03-09,5.2
+923404121,1,Ophthalmolepis lineolatus,10,3,RLS,Batemans Shelf,Batemans,BMP-S29,Wasp Island,2024-03-09,5.2
+923404121,1,Ophthalmolepis lineolatus,15,2,RLS,Batemans Shelf,Batemans,BMP-S29,Wasp Island,2024-03-09,5.2
+923404121,1,Ophthalmolepis lineolatus,20,2,RLS,Batemans Shelf,Batemans,BMP-S29,Wasp Island,2024-03-09,5.2
+923404121,1,Parma microlepis,7.5,2,RLS,Batemans Shelf,Batemans,BMP-S29,Wasp Island,2024-03-09,5.2
+923404121,1,Parma unifasciata,5,3,RLS,Batemans Shelf,Batemans,BMP-S29,Wasp Island,2024-03-09,5.2
+923404121,1,Parma unifasciata,7.5,3,RLS,Batemans Shelf,Batemans,BMP-S29,Wasp Island,2024-03-09,5.2
+923404121,1,Parma unifasciata,10,3,RLS,Batemans Shelf,Batemans,BMP-S29,Wasp Island,2024-03-09,5.2
+923404121,1,Parma unifasciata,12.5,3,RLS,Batemans Shelf,Batemans,BMP-S29,Wasp Island,2024-03-09,5.2
+923404121,1,Parma unifasciata,15,2,RLS,Batemans Shelf,Batemans,BMP-S29,Wasp Island,2024-03-09,5.2
+923404121,1,Pictilabrus laticlavius,12.5,2,RLS,Batemans Shelf,Batemans,BMP-S29,Wasp Island,2024-03-09,5.2
+923404121,1,Scorpis lineolata,15,3,RLS,Batemans Shelf,Batemans,BMP-S29,Wasp Island,2024-03-09,5.2
+923404123,1,Aplodactylus lophodon,20,2,RLS,Batemans Shelf,Batemans,BMP-S11,Tollgates Outer Mid Bay,2024-03-10,5.1
+923404123,1,Atypichthys strigatus,5,2,RLS,Batemans Shelf,Batemans,BMP-S11,Tollgates Outer Mid Bay,2024-03-10,5.1
+923404123,1,Morwong fuscus,35,2,RLS,Batemans Shelf,Batemans,BMP-S11,Tollgates Outer Mid Bay,2024-03-10,5.1
+923404123,1,Ophthalmolepis lineolatus,15,2,RLS,Batemans Shelf,Batemans,BMP-S11,Tollgates Outer Mid Bay,2024-03-10,5.1
+923404123,1,Ophthalmolepis lineolatus,35,2,RLS,Batemans Shelf,Batemans,BMP-S11,Tollgates Outer Mid Bay,2024-03-10,5.1
+923404123,1,Parma microlepis,12.5,2,RLS,Batemans Shelf,Batemans,BMP-S11,Tollgates Outer Mid Bay,2024-03-10,5.1
+923404123,1,Parma microlepis,15,2,RLS,Batemans Shelf,Batemans,BMP-S11,Tollgates Outer Mid Bay,2024-03-10,5.1
+923404123,1,Scorpis lineolata,7.5,2,RLS,Batemans Shelf,Batemans,BMP-S11,Tollgates Outer Mid Bay,2024-03-10,5.1
+923404123,1,Scorpis lineolata,10,2,RLS,Batemans Shelf,Batemans,BMP-S11,Tollgates Outer Mid Bay,2024-03-10,5.1
+923404123,1,Scorpis lineolata,12.5,2,RLS,Batemans Shelf,Batemans,BMP-S11,Tollgates Outer Mid Bay,2024-03-10,5.1
+923404123,1,Trachinops taeniatus,5,2,RLS,Batemans Shelf,Batemans,BMP-S11,Tollgates Outer Mid Bay,2024-03-10,5.1
+923404123,1,Trachinops taeniatus,7.5,2,RLS,Batemans Shelf,Batemans,BMP-S11,Tollgates Outer Mid Bay,2024-03-10,5.1
+923404123,2,Aplodactylus lophodon,20,3,RLS,Batemans Shelf,Batemans,BMP-S11,Tollgates Outer Mid Bay,2024-03-10,5.1
+923404123,2,Morwong fuscus,20,2,RLS,Batemans Shelf,Batemans,BMP-S11,Tollgates Outer Mid Bay,2024-03-10,5.1
+923404123,2,Ophthalmolepis lineolatus,12.5,2,RLS,Batemans Shelf,Batemans,BMP-S11,Tollgates Outer Mid Bay,2024-03-10,5.1
+923404123,2,Ophthalmolepis lineolatus,15,2,RLS,Batemans Shelf,Batemans,BMP-S11,Tollgates Outer Mid Bay,2024-03-10,5.1
+923404123,2,Ophthalmolepis lineolatus,20,2,RLS,Batemans Shelf,Batemans,BMP-S11,Tollgates Outer Mid Bay,2024-03-10,5.1
+923404123,2,Ophthalmolepis lineolatus,30,2,RLS,Batemans Shelf,Batemans,BMP-S11,Tollgates Outer Mid Bay,2024-03-10,5.1
+923404123,2,Parma microlepis,10,2,RLS,Batemans Shelf,Batemans,BMP-S11,Tollgates Outer Mid Bay,2024-03-10,5.1
+923404123,2,Scorpis lineolata,7.5,2,RLS,Batemans Shelf,Batemans,BMP-S11,Tollgates Outer Mid Bay,2024-03-10,5.1
+923404123,2,Trachinops taeniatus,5,2,RLS,Batemans Shelf,Batemans,BMP-S11,Tollgates Outer Mid Bay,2024-03-10,5.1
+923404123,2,Trachinops taeniatus,7.5,2,RLS,Batemans Shelf,Batemans,BMP-S11,Tollgates Outer Mid Bay,2024-03-10,5.1
+923404128,1,Atypichthys strigatus,10,2,RLS,Batemans Shelf,Batemans,BMP-S10,Shark Gutter NE Tollgates,2024-03-09,10.1
+923404128,1,Atypichthys strigatus,12.5,2,RLS,Batemans Shelf,Batemans,BMP-S10,Shark Gutter NE Tollgates,2024-03-09,10.1
+923404128,1,Carcharias taurus,150,2,RLS,Batemans Shelf,Batemans,BMP-S10,Shark Gutter NE Tollgates,2024-03-09,10.1
+923404128,1,Carcharias taurus,200,2,RLS,Batemans Shelf,Batemans,BMP-S10,Shark Gutter NE Tollgates,2024-03-09,10.1
+923404128,1,Morwong fuscus,25,2,RLS,Batemans Shelf,Batemans,BMP-S10,Shark Gutter NE Tollgates,2024-03-09,10.1
+923404128,1,Notolabrus gymnogenis,15,2,RLS,Batemans Shelf,Batemans,BMP-S10,Shark Gutter NE Tollgates,2024-03-09,10.1
+923404128,1,Notolabrus gymnogenis,25,2,RLS,Batemans Shelf,Batemans,BMP-S10,Shark Gutter NE Tollgates,2024-03-09,10.1
+923404128,1,Notolabrus gymnogenis,30,2,RLS,Batemans Shelf,Batemans,BMP-S10,Shark Gutter NE Tollgates,2024-03-09,10.1
+923404128,1,Ophthalmolepis lineolatus,25,2,RLS,Batemans Shelf,Batemans,BMP-S10,Shark Gutter NE Tollgates,2024-03-09,10.1
+923404128,1,Ophthalmolepis lineolatus,30,2,RLS,Batemans Shelf,Batemans,BMP-S10,Shark Gutter NE Tollgates,2024-03-09,10.1
+923404128,1,Parma microlepis,12.5,2,RLS,Batemans Shelf,Batemans,BMP-S10,Shark Gutter NE Tollgates,2024-03-09,10.1
+923404758,1,Atypichthys strigatus,7.5,2,RLS,Batemans Shelf,Batemans,BMP-S16,Jimmies Island,2024-12-19,5.2
+923404758,1,Chromis hypsilepis,7.5,2,RLS,Batemans Shelf,Batemans,BMP-S16,Jimmies Island,2024-12-19,5.2
+923404758,1,Morwong fuscus,25,2,RLS,Batemans Shelf,Batemans,BMP-S16,Jimmies Island,2024-12-19,5.2
+923404758,1,Notolabrus gymnogenis,12.5,2,RLS,Batemans Shelf,Batemans,BMP-S16,Jimmies Island,2024-12-19,5.2
+923404758,1,Notolabrus gymnogenis,15,2,RLS,Batemans Shelf,Batemans,BMP-S16,Jimmies Island,2024-12-19,5.2
+923404758,1,Parma unifasciata,10,2,RLS,Batemans Shelf,Batemans,BMP-S16,Jimmies Island,2024-12-19,5.2
+923404758,1,Parma unifasciata,12.5,2,RLS,Batemans Shelf,Batemans,BMP-S16,Jimmies Island,2024-12-19,5.2
+923404758,1,Parma unifasciata,15,2,RLS,Batemans Shelf,Batemans,BMP-S16,Jimmies Island,2024-12-19,5.2
+923404758,1,Scorpis lineolata,7.5,2,RLS,Batemans Shelf,Batemans,BMP-S16,Jimmies Island,2024-12-19,5.2
+923404758,1,Trachurus novaezelandiae,15,2,RLS,Batemans Shelf,Batemans,BMP-S16,Jimmies Island,2024-12-19,5.2
+923404758,2,Chromis hypsilepis,10,2,RLS,Batemans Shelf,Batemans,BMP-S16,Jimmies Island,2024-12-19,5.2
+923404758,2,Morwong fuscus,40,2,RLS,Batemans Shelf,Batemans,BMP-S16,Jimmies Island,2024-12-19,5.2
+923404758,2,Parma unifasciata,10,2,RLS,Batemans Shelf,Batemans,BMP-S16,Jimmies Island,2024-12-19,5.2
+923404758,2,Trachinops taeniatus,7.5,2,RLS,Batemans Shelf,Batemans,BMP-S16,Jimmies Island,2024-12-19,5.2

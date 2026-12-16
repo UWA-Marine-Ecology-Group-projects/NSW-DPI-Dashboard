@@ -1,0 +1,25 @@
+site_code,site_name,location,bioregion,status,latitude_dd,longitude_dd,n_surveys,first_date,last_date,in_state_waters,dist_to_state_waters_m,water_type,estuary_name,cwth_marine_park_zone
+BMP8,Tuross Lake boat ramp,Batemans,Batemans Shelf,Fished,-36.07,150.13,1,2009-07-28,2009-07-28,TRUE,0,State coastal waters,TRUE,NA
+NSW59,Merimbula Wharf,Eden,Twofold Shelf,Fished,-36.9,149.93,2,2023-03-01,2023-03-02,TRUE,0,State coastal waters,TRUE,NA
+JBMP24,Drum Inlet,Jervis Bay,Batemans Shelf,Fished,-35.05,150.84,1,2008-05-08,2008-05-08,TRUE,0,State coastal waters,TRUE,NA
+NSW54,Hole in the Wall,Jervis Bay,Batemans Shelf,Fished,-35.13,150.75,8,2004-05-23,2023-05-23,FALSE,1253,"Landward of state waters (estuary, river, bay or land)",FALSE,NA
+JBMP37,Murrays Reef Jetty,Jervis Bay,Batemans Shelf,Fished,-35.13,150.75,14,2008-05-23,2024-03-24,FALSE,1253,"Landward of state waters (estuary, river, bay or land)",TRUE,NA
+NSW52,Old Lighthouse South,Jervis Bay,Batemans Shelf,Fished,-35.15,150.76,4,2009-06-05,2009-06-05,FALSE,136,"Landward of state waters (estuary, river, bay or land)",FALSE,NA
+JBMP38,South Bowen,Jervis Bay,Batemans Shelf,Fished,-35.12,150.77,1,2008-05-06,2008-05-06,FALSE,198,"Landward of state waters (estuary, river, bay or land)",FALSE,NA
+JBMP6,Spider Cave,Jervis Bay,Batemans Shelf,Fished,-35.14,150.76,6,2009-03-15,2024-03-24,FALSE,318,"Landward of state waters (estuary, river, bay or land)",FALSE,NA
+NSW51,Steamers,Jervis Bay,Batemans Shelf,Fished,-35.18,150.71,4,2009-06-05,2009-06-05,FALSE,416,"Landward of state waters (estuary, river, bay or land)",FALSE,NA
+JBMP50,Whistling Kite,Jervis Bay,Batemans Shelf,Fished,-35.13,150.75,4,2011-04-16,2011-04-16,FALSE,1253,"Landward of state waters (estuary, river, bay or land)",FALSE,NA
+JBMP41,White Pointer Swimthrus,Jervis Bay,Batemans Shelf,Fished,-35.12,150.77,1,2008-08-09,2008-08-09,FALSE,198,"Landward of state waters (estuary, river, bay or land)",FALSE,NA
+NSW18,SWANSEA BRIDGE NORTH,NSW - Central,Hawkesbury Shelf,Fished,-33.09,151.64,1,2009-10-18,2009-10-18,TRUE,0,State coastal waters,TRUE,NA
+NSW20,SWANSEA CHANNEL EAST,NSW - Central,Hawkesbury Shelf,Fished,-33.08,151.65,2,2010-01-16,2011-01-22,TRUE,0,State coastal waters,TRUE,NA
+NSW17,Swansea Bridge,NSW - Central,Hawkesbury Shelf,Fished,-33.09,151.64,2,2009-06-07,2009-06-07,TRUE,0,State coastal waters,TRUE,NA
+NSW50,"Maloneys Bay, Shellharbour",NSW - South,Batemans Shelf,Fished,-34.6,150.89,4,2015-04-11,2017-01-07,TRUE,0,State coastal waters,TRUE,NA
+NSW36,"The Gutter, Shell Harbour",NSW - South,Batemans Shelf,Fished,-34.59,150.9,3,2017-01-07,2018-05-02,TRUE,0,State coastal waters,TRUE,NA
+PS29,Boat Harbour North,Port Stephens,Manning Shelf,Fished,-32.79,152.11,22,2008-07-13,2022-05-07,TRUE,0,State coastal waters,TRUE,NA
+PS27,Boat Harbour South,Port Stephens,Manning Shelf,Fished,-32.79,152.11,37,2008-10-19,2026-03-20,TRUE,0,State coastal waters,TRUE,NA
+PS4,Governers Wharf (Fingal Island),Port Stephens,Manning Shelf,Fished,-32.74,152.19,55,2009-05-09,2026-03-15,TRUE,0,State coastal waters,TRUE,NA
+SI29,Red Rock Estuary,Solitary Islands,Tweed-Moreton,Fished,-29.98,153.23,5,2018-05-29,2023-03-03,TRUE,0,State coastal waters,TRUE,NA
+SYD64,Boat Harbour inside reserve,Sydney,Hawkesbury Shelf,Fished,-34.04,151.2,10,2015-04-16,2018-03-30,TRUE,0,State coastal waters,TRUE,NA
+SYD56,Long Reef Basin,Sydney,Hawkesbury Shelf,Fished,-33.74,151.31,7,2014-04-02,2018-05-29,TRUE,0,State coastal waters,TRUE,NA
+SYD44,Quarantine Jetty,Sydney,Hawkesbury Shelf,Fished,-33.81,151.28,3,2009-03-27,2009-03-27,TRUE,0,State coastal waters,TRUE,NA
+NSW57,Seascape area Tweed River,Tweed Heads,Tweed-Moreton,Fished,-28.17,153.55,2,2022-01-31,2023-03-19,TRUE,0,State coastal waters,TRUE,NA

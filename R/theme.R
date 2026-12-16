@@ -1,81 +1,78 @@
-library(bslib)
+# NSW DPIRD palette (from dpird.nsw.gov.au) ----
+dpird_cols <- c(
+  navy      = "#063F5C", # header, headings, links, section boxes
+  navy_dark = "#002E45", # footer / hover
+  teal      = "#68C7BB", # selected item highlight
+  grey      = "#E6EBEE", # panels and side menus
+  line      = "#DEE2E6", # thin borders
+  ink       = "#212529"  # body text
+)
 
-client_cols <- c(
-  navy   = "#063F5C",
-  crimson = "#A9173A",
-  powder = "#CBEDFD",
-  teal   = "#67C7BB",
-  blue   = "#087CC1"
+# Fished / No-Take colours, used in every plot
+status_cols <- c("Fished" = "#A9173A", "No-Take" = "#67C7BB")
+
+scale_colour_status <- function(...) scale_colour_manual(values = status_cols, ...)
+scale_fill_status   <- function(...) scale_fill_manual(values = status_cols, ...)
+
+# BRUV and dive transect colours on the maps
+method_cols <- c("BRUVs" = dpird_cols[["navy"]], "Dive transects" = "#C600FF")
+
+# Theme of the time plots
+theme_dashboard <- function(base_size = 16) {
+  theme_minimal(base_size = base_size) +
+    theme(
+      panel.grid.minor = element_blank(),
+      strip.text = element_text(hjust = 0, face = "bold"),
+      axis.text.x = element_text(angle = 90, vjust = 0.5, hjust = 1)
+    )
+}
+
+# Roboto is loaded from Google Fonts in ui.R (no download at app start-up)
+dpird_font <- font_collection(
+  "Roboto", "system-ui", "-apple-system", "'Segoe UI'", "Arial", "sans-serif"
 )
 
 client_theme <- bs_theme(
   version = 5,
-  preset = "shiny",
-  
-  # Core Bootstrap colours
-  bg = "#F6FBFE",
-  fg = "#0B2533",
-  
-  primary = client_cols[["navy"]],
-  secondary = client_cols[["teal"]],
-  success = client_cols[["teal"]],
-  info = client_cols[["blue"]],
-  
-  # No amber/orange in the client palette, so use crimson for clinical/risk alerts.
-  warning = client_cols[["crimson"]],
-  danger = client_cols[["crimson"]],
-  
-  # Typography: professional, scientific, readable.
-  base_font = font_collection(
-    font_google("Inter", local = TRUE),
-    "system-ui",
-    "-apple-system",
-    "BlinkMacSystemFont",
-    "'Segoe UI'",
-    "sans-serif"
-  ),
-  heading_font = font_collection(
-    font_google("IBM Plex Sans", local = TRUE),
-    "system-ui",
-    "-apple-system",
-    "BlinkMacSystemFont",
-    "'Segoe UI'",
-    "sans-serif"
-  ),
-  code_font = font_collection(
-    font_google("IBM Plex Mono", local = TRUE),
-    "'SFMono-Regular'",
-    "'Consolas'",
-    "'Liberation Mono'",
-    "monospace"
-  ),
-  
-  # Lower-level Bootstrap variables
-  "font-size-base" = "0.95rem",
-  "body-bg" = "#F6FBFE",
-  "body-color" = "#0B2533",
-  
-  "link-color" = client_cols[["blue"]],
-  "link-hover-color" = client_cols[["navy"]],
-  
-  "component-active-bg" = client_cols[["navy"]],
+
+  bg = "#FFFFFF",
+  fg = dpird_cols[["ink"]],
+
+  primary   = dpird_cols[["navy"]],
+  secondary = dpird_cols[["teal"]],
+  success   = dpird_cols[["teal"]],
+  info      = dpird_cols[["navy"]],
+  warning   = status_cols[["Fished"]],
+  danger    = status_cols[["Fished"]],
+
+  base_font    = dpird_font,
+  heading_font = dpird_font,
+
+  # Typography (as on dpird.nsw.gov.au: light 15px body, bold navy headings)
+  "font-size-base"       = "0.9375rem",
+  "font-weight-base"     = 300,
+  "headings-font-weight" = 700,
+  "headings-color"       = dpird_cols[["navy"]],
+
+  "link-color"       = dpird_cols[["navy"]],
+  "link-hover-color" = dpird_cols[["navy_dark"]],
+
+  "component-active-bg"    = dpird_cols[["navy"]],
   "component-active-color" = "#FFFFFF",
-  
-  "border-color" = "rgba(6, 63, 92, 0.18)",
-  "border-radius" = "0.75rem",
-  "border-radius-sm" = "0.45rem",
-  "border-radius-lg" = "1rem",
-  
-  "box-shadow" = "0 0.45rem 1.4rem rgba(6, 63, 92, 0.10)",
-  "box-shadow-sm" = "0 0.15rem 0.65rem rgba(6, 63, 92, 0.08)",
-  
-  "input-border-color" = "rgba(6, 63, 92, 0.25)",
-  "input-focus-border-color" = client_cols[["blue"]],
-  "input-focus-box-shadow" = "0 0 0 0.22rem rgba(8, 124, 193, 0.18)",
-  
-  "navbar-dark-color" = "rgba(255, 255, 255, 0.86)",
-  "navbar-dark-hover-color" = "#FFFFFF",
-  "navbar-dark-active-color" = "#FFFFFF",
-  
-  "table-hover-bg" = "rgba(203, 237, 253, 0.38)"
+
+  # Cards: white, thin light border, 4px corners, soft shadow (DPIRD home page)
+  "border-color"     = dpird_cols[["line"]],
+  "border-radius"    = "4px",
+  "border-radius-sm" = "3px",
+  "border-radius-lg" = "4px",
+  "box-shadow"       = "0 0.5rem 1rem rgba(0, 0, 0, 0.15)",
+  "box-shadow-sm"    = "0 0.125rem 0.25rem rgba(0, 0, 0, 0.075)",
+
+  "input-border-color"       = "#CED4DA",
+  "input-focus-border-color" = dpird_cols[["navy"]],
+  "input-focus-box-shadow"   = "0 0 0 0.2rem rgba(6, 63, 92, 0.18)",
+
+  "navbar-dark-color"        = "#FFFFFF",
+  "navbar-dark-hover-color"  = "#FFFFFF",
+  "navbar-dark-active-color" = "#FFFFFF"
 )

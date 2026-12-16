@@ -1,0 +1,161 @@
+family,genus,species,total,size_class,survey_id,site_name,date,program
+Tetraodontidae,Canthigaster,janthinoptera,1,5,10000068,Inside North Head,2012-03-18,RLS
+Berycidae,Centroberyx,affinis,12,15,2000860,Steves Bommie (668),2009-05-17,RLS
+Synodontidae,Trachinocephalus,trachinus,1,15,2000921,Middle Head Sth,2009-08-03,RLS
+Callionymidae,Foetorepus,calauropomus,1,30,2001036,Moon Island South Inshore,2009-12-19,RLS
+Gobiidae,Arenigobius,frenatus,1,10,2001039,Gunamatta Baths,2009-08-01,RLS
+Squatinidae,Squatina,australis,1,150,2001047,Inside North Head,2009-03-27,RLS
+Chaetodontidae,Parachaetodon,ocellatus,1,30,2001050,Elbow Cave Mooring N Solitary Is,2008-06-06,RLS
+Blenniidae,Cirripectes,alboapicalis,2,10,2001137,Anemone Bay N Solitary Is,2008-06-06,RLS
+Paralichthyidae,Pseudorhombus,jenynsii,1,25,2001249,Tuross Lake boat ramp,2009-07-28,RLS
+Monacanthidae,Paramonacanthus,otisensis,1,10,2001346,Boat Harbour South,2008-10-19,RLS
+Monacanthidae,Paramonacanthus,otisensis,1,20,2001346,Boat Harbour South,2008-10-19,RLS
+Labridae,Novaculoides,macrolepidotus,1,2.5,2001373,The Gantry S Solitary Is,2008-06-09,RLS
+Serranidae,Chromileptes,altivelis,2,2.5,2001376,The Gantry S Solitary Is,2008-06-09,RLS
+Acanthuridae,Acanthurus,nigricans,10,10,2001399,Anemone mooring Julien Rocks,2010-07-27,RLS
+Acanthuridae,Acanthurus,nigricans,2,25,2001399,Anemone mooring Julien Rocks,2010-07-27,RLS
+Pomacentridae,Amblyglyphidodon,curacao,15,7.5,2001399,Anemone mooring Julien Rocks,2010-07-27,RLS
+Pomacentridae,Amblyglyphidodon,curacao,8,10,2001399,Anemone mooring Julien Rocks,2010-07-27,RLS
+Lethrinidae,Lethrinus,miniatus,2,35,2001399,Anemone mooring Julien Rocks,2010-07-27,RLS
+Pomacentridae,Amblyglyphidodon,curacao,25,7.5,2001399,Anemone mooring Julien Rocks,2010-07-27,RLS
+Tripterygiidae,Enneapterygius,hemimelas,3,2.5,2001400,Elwoods Mooring Julien Rocks,2010-07-29,RLS
+Tripterygiidae,Enneapterygius,hemimelas,2,5,2001400,Elwoods Mooring Julien Rocks,2010-07-29,RLS
+Pomacentridae,Stegastes,albifasciatus,4,5,2001400,Elwoods Mooring Julien Rocks,2010-07-29,RLS
+Pomacentridae,Stegastes,albifasciatus,1,7.5,2001400,Elwoods Mooring Julien Rocks,2010-07-29,RLS
+Tripterygiidae,Enneapterygius,hemimelas,2,2.5,2001400,Elwoods Mooring Julien Rocks,2010-07-29,RLS
+Gobiesocidae,Aspasmogaster,tasmaniensis,1,2.5,2001431,North Head S,2008-12-10,RLS
+Labridae,Siphonognathus,beddomei,1,5,2001567,Nursery steps,2008-02-04,RLS
+Gobiidae,Valenciennea,longipinnis,1,5,2001861,Dolphin Cove,2008-02-21,RLS
+Callanthiidae,Callanthias,australis,1,5,2001866,Bowens Island SW,2008-02-21,RLS
+Clinidae,Heteroclinus,tristis,1,10,2002388,Murrays Reef,2009-02-28,RLS
+Tetraodontidae,Tetractenos,hamiltoni,1,20,2002454,North Head,2011-01-16,RLS
+Apogonidae,Ostorhinchus,nigrofasciatus,1,7.5,2002630,North Rock,2011-07-30,RLS
+Labridae,Labropsis,xanthonota,3,5,2002634,The Gantry S Solitary Is,2010-12-06,RLS
+Labridae,Labropsis,xanthonota,3,7.5,2002634,The Gantry S Solitary Is,2010-12-06,RLS
+Syngnathidae,Maroubra,perserrata,2,5,2002642,Cabbage Tree Island West,2011-01-25,RLS
+Mullidae,Parupeneus,barberinus,1,5,2002677,Whistling Kite,2011-04-16,RLS
+Synodontidae,Synodus,similis,1,20,2002753,Green Point Camp Cove,2011-03-26,RLS
+Carcharhinidae,Carcharhinus,obscurus,1,125,2002759,Fairy Bower,2011-03-28,RLS
+Nemipteridae,Scolopsis,regina,1,12.5,2002762,Governers Wharf (Fingal Island),2011-04-23,RLS
+Cheilodactylidae,Nemadactylus,valenciennesi,1,30,3002534,Howe Outer,2011-02-02,RLS
+Cheilodactylidae,Nemadactylus,valenciennesi,1,35,3002534,Howe Outer,2011-02-02,RLS
+Serranidae,Hypoplectrodes,wilsoni,1,12.5,812300042,Snapper Point,2005-12-06,ATRC
+Sillaginidae,Sillaginodes,punctatus,1,20,812310303,Bowen Island NW,2005-06-01,ATRC
+Sillaginidae,Sillago,flindersi,1,30,812310393,Murrays Reef,1996-05-15,ATRC
+Pomacentridae,Parma,mccullochi,2,7.5,812310841,Drum and Drumstick North (Gumgetters),2006-05-19,ATRC
+Pomacentridae,Parma,mccullochi,1,10,812310841,Drum and Drumstick North (Gumgetters),2006-05-19,ATRC
+Pomacentridae,Parma,mccullochi,5,12.5,812310841,Drum and Drumstick North (Gumgetters),2006-05-19,ATRC
+Pomacentridae,Parma,mccullochi,1,12.5,812310841,Drum and Drumstick North (Gumgetters),2006-05-19,ATRC
+Gobiidae,Nesogobius,pulchellus,1,2.5,812311083,Hole in the Wall,2004-05-23,ATRC
+Bovichtidae,Bovichtus,angustifrons,1,15,812319004,Honeysuckle Bay,2007-12-04,ATRC
+Monacanthidae,Meuschenia,hippocrepis,1,35,812320504,The Docks 1 The Gulch,2007-05-11,ATRC
+Gobiidae,Callogobius,depressus,2,10,812321481,Bowens Island SW,2009-06-01,ATRC
+Urolophidae,Urolophus,sufflavus,1,40,812321493,Murrays Reef,2009-06-01,ATRC
+Urolophidae,Urolophus,cruciatus,1,62.5,812331301,West Longnose Point,2017-11-29,ATRC
+Aracanidae,Aracana,aurita,1,30,812331321,Tollgates Outer Mid Bay,2017-11-29,ATRC
+Aploactinidae,Aploactisoma,milesii,1,5,912343000,Fingal Island Sanctuary,2012-11-26,RLS
+Aploactinidae,Aploactisoma,milesii,2,7.5,912343000,Fingal Island Sanctuary,2012-11-26,RLS
+Aploactinidae,Aploactisoma,milesii,2,10,912343000,Fingal Island Sanctuary,2012-11-26,RLS
+Apogonidae,Ostorhinchus,taeniophorus,1,5,912343489,South Boulder Wall,2013-04-26,RLS
+Gobiidae,Eviota,afelei,2,2.5,912343491,Mattys Mooring NW Solitary Is,2013-04-27,RLS
+Labridae,Bodianus,diana,1,2.5,912343491,Mattys Mooring NW Solitary Is,2013-04-27,RLS
+Pomacentridae,Neopomacentrus,bankieri,1,2.5,912343491,Mattys Mooring NW Solitary Is,2013-04-27,RLS
+Microcanthidae,Tilodon,sexfasciatus,2,20,912344695,Steamer's Head,2014-11-24,RLS
+Apogonidae,Cheilodipterus,quinquelineatus,2,12.5,912344790,Inside South Head,2015-03-21,RLS
+Labridae,Labrichthys,unilineatus,1,2.5,912344995,Montague Is NW shallow bay,2015-03-30,RLS
+Acanthuridae,Acanthurus,mata,1,5,912346095,Cabbage Tree Island West,2016-04-10,RLS
+Carangidae,Scyris,indica,1,35,912346113,Pimpernel Rock,2016-04-20,RLS
+Pomacentridae,Chromis,xanthura,1,10,912346113,Pimpernel Rock,2016-04-20,RLS
+Labridae,Bodianus,unimaculatus,1,20,912346120,Steves Bommie (668),2016-04-21,RLS
+Acanthuridae,Naso,annulatus,1,5,912346424,Shelley Beach North,2015-04-01,RLS
+Labridae,Cheilinus,chlorourus,1,12.5,912346527,Canyons North Solitary,2016-05-07,RLS
+Gobiidae,Gobiodon,citrinus,4,5,912346531,Buchanans Wall,2016-05-09,RLS
+Serranidae,Cephalopholis,cyanostigma,1,35,912346533,Canyons North Solitary,2016-05-07,RLS
+Chaetodontidae,Chaetodon,lineolatus,1,5,912346540,Turtle cove,2016-05-06,RLS
+Carangidae,Trachinotus,baillonii,1,50,912346541,Anemone Bay N Solitary Is,2016-05-07,RLS
+Acanthuridae,Acanthurus,auranticavus,1,30,912346550,Anemone Bay N Solitary Is,2016-05-07,RLS
+Chaetodontidae,Chaetodon,ornatissimus,1,12.5,912346550,Anemone Bay N Solitary Is,2016-05-07,RLS
+Acanthuridae,Ctenochaetus,striatus,1,5,912346565,Camp Cove NE,2016-03-19,RLS
+Pomacentridae,Chrysiptera,biocellata,1,2.5,912347803,Elbow Cave Mooring N Solitary Is,2017-05-06,RLS
+Tetraodontidae,Arothron,meleagris,1,10,912347805,SW Solitary,2017-05-07,RLS
+Serranidae,Cephalopholis,boenak,1,15,912347807,South Boulder Wall,2017-05-05,RLS
+Serranidae,Cephalopholis,boenak,2,20,912347807,South Boulder Wall,2017-05-05,RLS
+Scorpaenidae,Scorpaenopsis,eschmeyeri,1,10,912347812,Mattys Mooring NW Solitary Is,2017-05-01,RLS
+Apogonidae,Pristiapogon,fraenatus,1,2.5,912350029,Kurnell - The Steps,2016-05-01,RLS
+Acanthuridae,Naso,tonganus,3,75,912350795,Manta Mooring NW Solitary Is,2018-05-08,RLS
+Myliobatidae,Mobula,alfredi,1,200,912350795,Manta Mooring NW Solitary Is,2018-05-08,RLS
+Labridae,Cirrhilabrus,exquisitus,2,2.5,912350836,Elbow Cave Mooring N Solitary Is,2013-04-26,RLS
+Labridae,Cirrhilabrus,exquisitus,4,5,912350836,Elbow Cave Mooring N Solitary Is,2013-04-26,RLS
+Labridae,Cirrhilabrus,exquisitus,1,7.5,912350836,Elbow Cave Mooring N Solitary Is,2013-04-26,RLS
+Labridae,Cirrhilabrus,exquisitus,1,10,912350836,Elbow Cave Mooring N Solitary Is,2013-04-26,RLS
+Labridae,Cirrhilabrus,exquisitus,1,20,912350836,Elbow Cave Mooring N Solitary Is,2013-04-26,RLS
+Pomacentridae,Dascyllus,aruanus,2,2.5,912350843,Manta Mooring NW Solitary Is,2013-04-27,RLS
+Pomacentridae,Dascyllus,aruanus,2,5,912350843,Manta Mooring NW Solitary Is,2013-04-27,RLS
+Mobulidae,Mobula,birostris,1,150,912350843,Manta Mooring NW Solitary Is,2013-04-27,RLS
+Mobulidae,Mobula,birostris,1,200,912350843,Manta Mooring NW Solitary Is,2013-04-27,RLS
+Apogonidae,Ostorhinchus,apogonoides,8,7.5,912350849,Surgeons Reef,2013-04-27,RLS
+Labridae,Halichoeres,nigrescens,2,7.5,912350849,Surgeons Reef,2013-04-27,RLS
+Pomacentridae,Neopomacentrus,azysron,1,5,912350849,Surgeons Reef,2013-04-27,RLS
+Gobiidae,Eviota,sigillata,6,5,912350854,Eastern Bay Sth Solitary,2013-04-26,RLS
+Blenniidae,Meiacanthus,atrodorsalis,1,5,912350855,North Boulder Wall S Solitary Is,2013-04-26,RLS
+Cirrhitidae,Neocirrhites,armatus,1,7.5,912350857,Mattys Mooring NW Solitary Is,2013-04-27,RLS
+Cirrhitidae,Cirrhitichthys,oxycephalus,1,7.5,912352272,Cleaner Station,2019-05-17,RLS
+Monacanthidae,Oxymonacanthus,longirostris,1,12.5,912352275,Anemone Bay N Solitary Is,2019-05-18,RLS
+Labridae,Halichoeres,melanurus,1,2.5,912352278,South Boulder Wall,2019-05-17,RLS
+Serranidae,Epinephelus,rivulatus,1,20,912352279,Buchanans Wall,2019-05-17,RLS
+Labridae,Oxycheilinus,orientalis,1,5,912352280,Elbow Cave Mooring N Solitary Is,2019-05-18,RLS
+Synodontidae,Synodus,rubromarmoratus,1,10,912352281,Canyons North Solitary,2019-05-18,RLS
+Caesionidae,Pterocaesio,tile,1,15,912352288,Cleaner Station,2019-05-17,RLS
+Carangidae,Scomberoides,lysan,10,25,912352289,The Gantry S Solitary Is,2019-05-17,RLS
+Balistidae,Melichthys,vidua,1,12.5,912352290,Elbow Cave Mooring N Solitary Is,2019-05-18,RLS
+Clupeidae,Herklotsichthys,castelnaui,70,10,912352292,Red Rock Estuary,2019-05-19,RLS
+Clupeidae,Herklotsichthys,castelnaui,50,12.5,912352292,Red Rock Estuary,2019-05-19,RLS
+Clupeidae,Herklotsichthys,castelnaui,80,10,912352292,Red Rock Estuary,2019-05-19,RLS
+Clupeidae,Herklotsichthys,castelnaui,20,12.5,912352292,Red Rock Estuary,2019-05-19,RLS
+Gobiidae,Fusigobius,inframaculatus,2,5,912353944,Woolgoolga Point,2019-08-29,RLS
+Gobiidae,Gobiodon,quinquestrigatus,1,2.5,912353979,Mattys Mooring NW Solitary Is,2020-08-14,RLS
+Gobiidae,Gobiodon,quinquestrigatus,2,5,912353979,Mattys Mooring NW Solitary Is,2020-08-14,RLS
+Kyphosidae,Kyphosus,cinerascens,1,12.5,912353987,Inside North Head,2020-06-27,RLS
+Lethrinidae,Lethrinus,obsoletus,2,10,912354760,Manta Mooring NW Solitary Is,2021-06-07,RLS
+Lethrinidae,Lethrinus,obsoletus,28,2.5,912354760,Manta Mooring NW Solitary Is,2021-06-07,RLS
+Lethrinidae,Lethrinus,obsoletus,28,5,912354760,Manta Mooring NW Solitary Is,2021-06-07,RLS
+Lethrinidae,Lethrinus,obsoletus,1,7.5,912354760,Manta Mooring NW Solitary Is,2021-06-07,RLS
+Scombridae,Scomberomorus,commerson,1,40,912354761,Anemone mooring Julien Rocks,2021-06-16,RLS
+Labridae,Choerodon,schoenleinii,1,62.5,912354763,Anemone mooring Julien Rocks,2021-06-16,RLS
+Apogonidae,Taeniamia,fucata,1,7.5,912354763,Anemone mooring Julien Rocks,2021-06-16,RLS
+Dasyatidae,Hemitrygon,fluviorum,1,300,923400001,Nambucca Heads RSL,2021-08-07,RLS
+Blenniidae,Cirripectes,castaneus,1,7.5,923400422,SW Solitary North Mooring,2021-06-12,RLS
+Blenniidae,Cirripectes,castaneus,1,10,923400422,SW Solitary North Mooring,2021-06-12,RLS
+Labridae,Choerodon,graphicus,1,10,923400423,Red Rock Estuary,2020-11-05,RLS
+Pomacanthidae,Chaetodontoplus,meredithi,1,5,923400425,SW Solitary,2021-06-12,RLS
+Kuhliidae,Kuhlia,mugil,10,12.5,923400428,Red Rock Estuary,2021-06-27,RLS
+Acanthuridae,Acanthurus,grammoptilus,3,5,923400709,Seascape area Tweed River,2022-01-31,RLS
+Acanthuridae,Acanthurus,grammoptilus,2,7.5,923400709,Seascape area Tweed River,2022-01-31,RLS
+Acanthuridae,Acanthurus,grammoptilus,2,12.5,923400709,Seascape area Tweed River,2022-01-31,RLS
+Acanthuridae,Acanthurus,grammoptilus,3,15,923400709,Seascape area Tweed River,2022-01-31,RLS
+Acanthuridae,Acanthurus,grammoptilus,2,20,923400709,Seascape area Tweed River,2022-01-31,RLS
+Acanthuridae,Acanthurus,grammoptilus,3,5,923400709,Seascape area Tweed River,2022-01-31,RLS
+Acanthuridae,Acanthurus,grammoptilus,2,7.5,923400709,Seascape area Tweed River,2022-01-31,RLS
+Acanthuridae,Acanthurus,grammoptilus,2,40,923400709,Seascape area Tweed River,2022-01-31,RLS
+Belonidae,Tylosurus,gavialoides,1,50,923400918,Manta Mooring NW Solitary Is,2022-05-04,RLS
+Muraenidae,Gymnothorax,cribroris,1,50,923400918,Manta Mooring NW Solitary Is,2022-05-04,RLS
+Apogonidae,Rhabdamia,gracilis,200,5,923400988,Manta Mooring NW Solitary Is,2022-05-04,RLS
+Pomacentridae,Chrysiptera,caesifrons,1,5,923400988,Manta Mooring NW Solitary Is,2022-05-04,RLS
+Paralichthyidae,Pseudorhombus,arsius,1,25,923401098,Camp Cove middle reef,2021-12-11,RLS
+Serranidae,Lepidoperca,caesiopercula,3,12.5,923401746,Geek Flats (667),2023-06-01,RLS
+Monacanthidae,Cantherhines,fronticinctus,1,7.5,923401775,Manta Mooring NW Solitary Is,2023-04-12,RLS
+Lutjanidae,Lutjanus,gibbus,1,7.5,923401897,Fairy Bower,2023-03-23,RLS
+Labridae,Scarus,psittacus,20,5,923401904,South Clovelly,2023-05-07,RLS
+Labridae,Scarus,psittacus,1,25,923401904,South Clovelly,2023-05-07,RLS
+Muraenidae,Gymnothorax,flavimarginatus,1,62.5,923401926,Seascape area Tweed River,2023-03-19,RLS
+Holocentridae,Sargocentron,ittodai,1,15,923402081,Cleaner Station,2021-09-11,RLS
+Dasyatidae,Taeniurops,meyeni,1,250,923402082,The Gantry S Solitary Is,2021-09-11,RLS
+Soleidae,Aseraggodes,lenisquamis,1,10,923402086,Merimbula Wharf,2023-03-01,RLS
+Labridae,Leptoscarus,vaigiensis,1,25,923403179,Fairy Bower,2023-12-16,RLS
+Carangidae,Atropus,mentalis,2,25,923403467,Governers Wharf (Fingal Island),2024-05-26,RLS
+Lutjanidae,Lutjanus,argentimaculatus,1,35,923403467,Governers Wharf (Fingal Island),2024-05-26,RLS
+Pomacentridae,Chromis,chrysura,1,2.5,923404502,Cabbage Tree N2,2024-11-12,RLS
+Pentanchidae,Asymbolus,analis,1,50,923404762,Lilly Pilly North,2024-12-19,RLS
+Gobiidae,Gnatholepis,cauerensis,1,5,923404930,Elephant Rock,2025-03-22,RLS
+Serranidae,Epinephelus,maculatus,1,2.5,923404934,Cabbage Tree Island West,2025-03-23,RLS
+Neosebastidae,Neosebastes,scorpaenoides,1,35,923405885,North Hd SW,2025-11-23,RLS

@@ -1,0 +1,336 @@
+/* =====================================================================
+   NSW DPIRD dashboard styles
+   Matches dpird.nsw.gov.au: Roboto, navy header, white cards with a thin
+   light border and soft shadow, teal highlight for the selected item.
+   All app styling lives here (it used to be spread across ui.R).
+   ===================================================================== */
+
+:root {
+  --dpird-navy: #063F5C;
+  --dpird-navy-dark: #002E45;
+  --dpird-teal: #68C7BB;
+  --dpird-grey: #E6EBEE;
+  --dpird-line: #DEE2E6;
+  --dpird-ink: #212529;
+  --dpird-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+  --dpird-font: 'Roboto', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+}
+
+/* ---- Typography ---------------------------------------------------- */
+html, body, .bslib-page,
+.navbar, .nav-link, .btn, .form-control, .form-select, .dropdown-menu,
+.card, .bslib-card, .value-box, .sidebar, .bslib-sidebar,
+.selectize-control, .selectize-input, .selectize-dropdown, .selectize-dropdown-content,
+table.dataTable, table.dataTable *,
+.leaflet-container, .leaflet-control, .leaflet-control * {
+  font-family: var(--dpird-font) !important;
+}
+
+body {
+  font-weight: 300;
+  letter-spacing: -0.2px;
+  color: var(--dpird-ink);
+  background: #FFFFFF;
+}
+
+h1, h2, h3, h4, h5, h6 { color: var(--dpird-navy); font-weight: 700; }
+strong, b, label, .form-label, .control-label { font-weight: 500; }
+a { color: var(--dpird-navy); }
+a:hover { color: var(--dpird-navy-dark); }
+
+.page-header h3 { font-weight: 700; margin-bottom: 0.25rem; }
+.kpi-title { font-weight: 700; color: var(--dpird-navy); margin-bottom: 1rem; }
+
+/* ---- Navbar (navy, like the DPIRD header) -------------------------- */
+.bslib-page .navbar {
+  position: sticky; top: 0; z-index: 1050;
+  background-color: var(--dpird-navy) !important;
+  border-bottom: 0;
+}
+.bslib-page { scroll-padding-top: var(--bslib-navbar-height, 56px); }
+
+.navbar .app-title { color: #FFFFFF; font-weight: 700; font-size: 1.15rem; }
+.navbar .app-subtitle { color: #C6D9E2; font-weight: 300; font-size: 0.85rem; }
+
+.navbar .nav-link {
+  color: #FFFFFF !important;
+  font-weight: 400;
+  border-bottom: 4px solid transparent;
+}
+.navbar .nav-link:hover { border-bottom-color: rgba(104, 199, 187, 0.6); }
+.navbar .nav-link.active {
+  font-weight: 500;
+  border-bottom-color: var(--dpird-teal);
+}
+
+/* Logo on a white plate so the colour logo reads on the navy bar */
+.navbar-logo {
+  height: 58px;
+  background: #FFFFFF;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+/* BRUVS | switch | Dive in the navbar */
+.method-switch { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1rem; }
+.method-switch .form-group, .method-switch .form-check { margin-bottom: 0; }
+.navbar .method-switch,
+.navbar .bslib-nav-item .method-switch {
+  display: inline-flex;
+  width: max-content !important;
+  margin: 0 1rem 0 0;
+  padding: 0.3rem 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 2rem;
+  color: #FFFFFF;
+  font-weight: 500;
+}
+.navbar .method-switch .form-check-label { color: #FFFFFF; font-weight: 500; }
+.navbar .method-switch .shiny-input-container { width: auto !important; }
+
+.form-check-input:checked {
+  background-color: var(--dpird-teal);
+  border-color: var(--dpird-teal);
+}
+
+/* ---- Cards (white, thin light border, 4px corners, soft shadow) ---- */
+.card, .bslib-card {
+  border: 1px solid var(--dpird-line);
+  border-radius: 4px;
+  box-shadow: var(--dpird-shadow);
+}
+
+/* Card titles: solid navy box with white bold text (DPIRD section boxes) */
+.card > .card-header {
+  background-color: var(--dpird-navy);
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 1.05rem;
+  border-bottom: 0;
+  padding: 0.75rem 1rem;
+}
+
+/* Metric tabs inside a card: teal underline for the selected tab */
+.card > .card-header .nav-link { color: #FFFFFF; font-weight: 400; border: 0; border-bottom: 4px solid transparent; }
+.card > .card-header .nav-link:hover { border-bottom-color: rgba(104, 199, 187, 0.6); }
+.card > .card-header .nav-link.active {
+  color: #FFFFFF;
+  background: transparent;
+  font-weight: 500;
+  border-bottom-color: var(--dpird-teal);
+}
+
+/* ---- Value boxes: white cards, teal top bar, big navy icon in a circle -- */
+.bslib-value-box.overview-value-box,
+.bslib-value-box.bioregion-value-box,
+.value-box {
+  background-color: #FFFFFF !important;
+  color: var(--dpird-navy) !important;
+  border: 1px solid var(--dpird-line) !important;
+  border-top: 6px solid var(--dpird-teal) !important;
+  border-radius: 4px !important;
+  box-shadow: var(--dpird-shadow) !important;
+  min-height: 170px;
+}
+
+.overview-value-box .value-box-title,
+.bioregion-value-box .value-box-title {
+  color: #4F6F7C;
+  font-weight: 500;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.15rem;
+}
+
+.overview-value-box .value-box-value,
+.bioregion-value-box .value-box-value {
+  color: var(--dpird-navy);
+  font-weight: 700;
+  line-height: 1.1;
+}
+.overview-value-box .value-box-value { font-size: 2.9rem; }
+.bioregion-value-box .value-box-value { font-size: 1.9rem; white-space: nowrap; }
+
+/* Small breakdown line under the number (e.g. BRUVS 160,577 · Dive 3,587,370) */
+.vb-sub { font-size: 0.875rem; color: #4F6F7C; margin: 0.35rem 0 0 0; }
+
+/* Icon in a light teal circle */
+.vb-icon {
+  width: 6rem;
+  height: 6rem;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background-color: #E1F3F0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+.bioregion-value-box .vb-icon { width: 5rem; height: 5rem; }
+
+.value-box-showcase,
+.value-box-showcase svg,
+.value-box-showcase i { color: var(--dpird-navy) !important; }
+
+/* bslib gives showcase icons a blue gradient by default; use plain navy */
+html body .bslib-value-box .value-box-showcase svg,
+html body .bslib-value-box.default .value-box-showcase > svg.bi,
+html body .bslib-value-box.default .value-box-showcase > svg.fa {
+  fill: var(--dpird-navy) !important;
+}
+
+.vb-icon svg { width: 3.2rem !important; height: 3.2rem !important; fill: var(--dpird-navy) !important; }
+.bioregion-value-box .vb-icon svg { width: 2.6rem !important; height: 2.6rem !important; }
+.vb-icon .dpird-icon-img { width: 4.4rem; height: auto; }
+.bioregion-value-box .vb-icon .dpird-icon-img { width: 3.6rem; }
+.dpird-icon-img { width: 4.5rem; height: auto; }
+
+/* ---- Sidebar ------------------------------------------------------- */
+.bslib-sidebar-layout > .sidebar,
+.bslib-layout-sidebar-sidebar,
+.bslib-layout-sidebar-sidebar .bslib-sidebar,
+.bslib-layout-sidebar-sidebar .sidebar-content,
+.bslib-layout-sidebar-sidebar .offcanvas-body {
+  background-color: var(--dpird-grey) !important;
+  color: var(--dpird-ink);
+}
+.bslib-layout-sidebar-sidebar { padding-top: 0.75rem; border-right: 1px solid var(--dpird-line) !important; }
+
+/* ---- Layout: sticky sidebar, map fills it, main column scrolls ----- */
+@media (min-width: 992px) {
+  .bslib-layout-sidebar-sidebar {
+    position: sticky;
+    top: var(--bslib-navbar-height, 56px);
+    height: calc(100dvh - var(--bslib-navbar-height, 56px));
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  .sidebar-map-card { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; margin-bottom: 0; }
+  .sidebar-map-card .card-body { flex: 1 1 auto; min-height: 0; padding: 0; display: flex; flex-direction: column; }
+  .sidebar-map-fill { flex: 1 1 auto; min-height: 0; }
+  .sidebar-map-card .leaflet-container { height: 100% !important; width: 100% !important; }
+  .bslib-layout-sidebar-main {
+    height: calc(100dvh - var(--bslib-navbar-height, 56px));
+    overflow: auto;
+  }
+}
+
+/* ---- Spinners: maps and plots fill their card ----------------------- */
+.map-full-wrapper,
+.map-full-wrapper .shiny-spinner-output-container,
+.map-full-wrapper .shiny-spinner-placeholder,
+.plot-full-wrapper,
+.plot-full-wrapper .shiny-spinner-output-container,
+.plot-full-wrapper .shiny-spinner-placeholder { height: 100%; }
+.map-full-wrapper .leaflet-container { height: 100% !important; width: 100% !important; }
+
+/* ---- Inputs -------------------------------------------------------- */
+.form-control, .form-select, .selectize-input { border-radius: 4px; }
+.selectize-input.focus { border-color: var(--dpird-navy); box-shadow: 0 0 0 0.2rem rgba(6, 63, 92, 0.18); }
+
+/* ---- Small helpers used in the value boxes ------------------------- */
+.pp-wrap { display: flex; justify-content: space-between; gap: 2rem; margin-top: 0.25rem; }
+.pp-col  { text-align: center; flex: 1; }
+.pp-lab  { font-size: 1rem; opacity: 0.85; display: block; }
+.pp-val  { font-size: 1.25rem; font-weight: 700; margin-top: 0.25rem; display: block; }
+.pp-title-center .value-box-title { text-align: center; width: 100%; }
+.vb-icon-wrap { padding-top: 2rem; }
+
+/* ---- Metric dropdown description (Bioregion sidebar) ---------------- */
+.metric-description {
+  font-size: 0.875rem;
+  color: #4F6F7C;
+  margin: -0.5rem 0 1rem 0;
+  line-height: 1.35;
+}
+
+/* ---- Bioregion sidebar: method switch and years sampled -------------- */
+.sidebar .method-switch { color: var(--dpird-navy); font-weight: 500; }
+.sidebar .method-switch .shiny-input-container { width: auto !important; }
+
+.sidebar-years h6,
+.sidebar-summary h6 { display: flex; align-items: center; gap: 0.4rem; margin-bottom: 0.6rem; }
+.sidebar-years h6 .bi,
+.sidebar-summary h6 .bi { width: 1.1rem; height: 1.1rem; fill: var(--dpird-navy); }
+
+.sidebar-summary p { font-size: 0.9rem; line-height: 1.45; margin-bottom: 0.6rem; }
+.sidebar-summary strong { font-weight: 700; color: var(--dpird-navy); }
+
+.year-chips { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.year-chip {
+  background: #FFFFFF;
+  border: 1px solid var(--dpird-line);
+  border-left: 3px solid var(--dpird-teal);
+  border-radius: 3px;
+  padding: 0.1rem 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--dpird-navy);
+}
+
+/* Map clusters in the colour of their method (BRUVs navy, dive purple) */
+.method-cluster { background: transparent; }
+.method-cluster div {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 3px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.method-cluster span {
+  color: #FFFFFF;
+  font-weight: 500;
+  font-size: 12px;
+}
+
+/* ---- Loaders in the Bioregion value boxes -------------------------- */
+/* A spinner takes the place of each count while it loads or updates, a
+   spinner sits in the empty icon circle, and a grey bar takes the place of
+   the box title until it arrives. (bslib puts the value-box-value and
+   value-box-title classes on the outputs themselves.) */
+.bioregion-value-box .shiny-text-output.value-box-value {
+  position: relative;
+  min-height: 2.2rem;
+}
+.bioregion-value-box .shiny-text-output.value-box-value:empty::after,
+.bioregion-value-box .shiny-text-output.value-box-value.recalculating::after,
+.bioregion-value-box .vb-icon .shiny-html-output:empty::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 1.6rem;
+  height: 1.6rem;
+  margin-top: -0.8rem;
+  border: 3px solid var(--dpird-grey);
+  border-top-color: var(--dpird-navy);
+  border-radius: 50%;
+  animation: dpird-spin 0.8s linear infinite;
+}
+.bioregion-value-box .shiny-text-output.value-box-value.recalculating {
+  opacity: 1 !important;
+  color: transparent;
+}
+.bioregion-value-box .vb-icon .shiny-html-output:empty {
+  position: relative;
+  width: 1.6rem;
+  height: 1.6rem;
+}
+.bioregion-value-box .vb-icon .shiny-html-output:empty::after { left: 0; }
+.bioregion-value-box .shiny-text-output.value-box-title:empty {
+  display: inline-block;
+  width: 7rem;
+  height: 0.9em;
+  border-radius: 3px;
+  vertical-align: middle;
+  background: linear-gradient(90deg, var(--dpird-grey) 25%, #F4F6F8 50%, var(--dpird-grey) 75%);
+  background-size: 200% 100%;
+  animation: dpird-shimmer 1.2s ease-in-out infinite;
+}
+@keyframes dpird-spin { to { transform: rotate(360deg); } }
+@keyframes dpird-shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }

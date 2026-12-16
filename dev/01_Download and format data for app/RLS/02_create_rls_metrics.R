@@ -14,9 +14,9 @@
 #   - "bruv_metadata" holds the transect metadata (name kept so the app
 #     code works for both methods)
 #
-# Decisions (checked with Brooke 13/11/2026):
+# Decisions:
 #   - Each metric is calculated per block, then the blocks are averaged to
-#     give one value per transect (like DEW). For abundance and biomass this
+#     give one value per transect. For abundance and biomass this
 #     is the transect total divided by the number of blocks
 #   - Biomass uses the RLS biomass column (grams)
 #   - Size thresholds use size_class >= 20 cm and >= 30 cm (BRUV uses length_mm >= 200 and >= 300)
@@ -24,8 +24,7 @@
 #   - ALT/BLT: same large-bodied carnivore list as BRUVs, fish with
 #     size_class (in mm) > length at maturity
 #   - Species richness drops a genus "spp" record in a block when a named
-#     species of the same genus is also in that block (DEW rule, now also
-#     used for BRUVs)
+#     species of the same genus is also in that block (same rule as BRUVs)
 #   - CTI uses CheckEM::create_cti() for each block, then blocks averaged
 #################################################################
 
@@ -193,6 +192,69 @@ group_abundance_samples <- bind_rows(lapply(names(group_fish), function(metric_n
     average_blocks(metric_name)
 }))
 
+## Fishery, feeding, diversity and trophic level metrics ----
+# Lookups and matching rules are in lookup_helpers.R (shared with the BRUV script)
+source("dev/01_Download and format data for app/lookup_helpers.R")
+
+rls_taxa_traits <- rls_fish %>%
+  distinct(family, genus, species) %>%
+  add_taxon_traits()
+
+rls_fish %>%
+  left_join(rls_taxa_traits, by = c("family", "genus", "species")) %>%
+  report_trait_coverage("total", "Dive")
+
+## Fishery categories and feeding types (abundance) ----
+# Sum of all species in each category, averaged over blocks (zero where none seen)
+category_species <- taxon_categories(rls_taxa_traits)
+
+all_category_metrics <- c(category_metric_names, target_split_metric_ids)
+category_fish <- lapply(setNames(all_category_metrics, all_category_metrics), function(metric_name) {
+  rls_fish %>%
+    semi_join(filter(category_species, metric == metric_name), by = c("family", "genus", "species"))
+})
+
+category_abundance_samples <- bind_rows(lapply(all_category_metrics, function(metric_name) {
+  category_fish[[metric_name]] %>%
+    transmute(survey_id, value = total) %>%
+    average_blocks(metric_name)
+}))
+
+## Diversity (Shannon, Simpson and inverse Simpson) ----
+# Per block, from the count of each species, then the mean of the blocks (as
+# for species richness). A genus "spp" record is dropped when a named species
+# of that genus is in the same block. Simpson is 1 - D (Gini-Simpson).
+# Blocks with no fish score 0 for all three.
+diversity_blocks <- block_species %>%
+  filter(count > 0) %>%
+  group_by(survey_id, block, family, genus) %>%
+  filter(!(species == "spp" & any(species != "spp"))) %>%
+  group_by(survey_id, block) %>%
+  summarise(
+    shannon         = vegan::diversity(count, index = "shannon"),
+    simpson         = vegan::diversity(count, index = "simpson"),
+    inverse_simpson = vegan::diversity(count, index = "invsimpson"),
+    .groups = "drop"
+  )
+
+diversity_samples <- bind_rows(lapply(c("shannon", "simpson", "inverse_simpson"), function(index) {
+  diversity_blocks %>%
+    transmute(survey_id, block, value = .data[[index]]) %>%
+    mean_of_blocks(index)
+}))
+
+## Community-weighted mean trophic level ----
+# Average trophic level of the fish on each transect (both blocks together),
+# weighting each species by its count: sum(count x trophic level) / sum(count).
+# Transects with no fish have no value.
+trophic_level_samples <- rls_fish %>%
+  left_join(rls_taxa_traits %>% select(family, genus, species, trophic_level),
+            by = c("family", "genus", "species")) %>%
+  filter(total > 0, !is.na(trophic_level)) %>%
+  group_by(survey_id) %>%
+  summarise(value = sum(total * trophic_level) / sum(total), .groups = "drop") %>%
+  mutate(metric = "trophic_level")
+
 # Combine all metrics ----
 metrics <- bind_rows(
   total_abundance_samples,
@@ -204,7 +266,10 @@ metrics <- bind_rows(
   a20_samples,
   b30_samples,
   a30_samples,
-  group_abundance_samples
+  group_abundance_samples,
+  category_abundance_samples,
+  diversity_samples,
+  trophic_level_samples
 ) %>%
   left_join(
     rls_metadata %>% select(survey_id, campaignid, sample, sample_url, bioregion, status, date, year),
@@ -212,7 +277,7 @@ metrics <- bind_rows(
   ) %>%
   select(campaignid, sample, sample_url, metric, value, bioregion, status, date, year)
 
-# Every metric has one value per transect (CTI can have fewer)
+# Every metric has one value per transect (CTI and trophic level can have fewer)
 metrics %>% count(metric)
 
 metrics_mean_se <- metrics %>%
@@ -266,7 +331,8 @@ top_10_diagnostic_a_and_b <- bind_rows(
   top_10_by_status(teleosts_bigger_30, "b30", use_biomass = TRUE),
   top_10_by_status(lbc_fish, "alt"),
   top_10_by_status(lbc_fish, "blt", use_biomass = TRUE),
-  bind_rows(lapply(names(group_fish), function(metric_name) top_10_by_status(group_fish[[metric_name]], metric_name)))
+  bind_rows(lapply(names(group_fish), function(metric_name) top_10_by_status(group_fish[[metric_name]], metric_name))),
+  bind_rows(lapply(category_metric_names, function(metric_name) top_10_by_status(category_fish[[metric_name]], metric_name)))
 ) %>%
   select(bioregion, year, status, scientific, family, genus, species, metric, value, se) %>%
   left_join(common_names, by = c("family", "genus", "species")) %>%
@@ -408,6 +474,21 @@ bioregion_stats <- bioregion_metadata_stats %>%
   left_join(bioregion_count_stats, by = "bioregion") %>%
   left_join(bioregion_length_stats, by = "bioregion")
 
+# Species observed (for the "Species observed" value boxes) ----
+# One row per taxon per bioregion. A genus-only record (e.g. "spp") only counts
+# when no named species of that genus was seen in the bioregion.
+species_observed <- rls_fish %>%
+  filter(total > 0) %>%
+  left_join(rls_metadata %>% select(survey_id, bioregion), by = "survey_id") %>%
+  distinct(bioregion, family, genus, species) %>%
+  mutate(genus_only = is.na(species) | species %in% c("spp", "spp.", "sp", "sp.")) %>%
+  group_by(bioregion, family, genus) %>%
+  filter(!(genus_only & any(!genus_only))) %>%
+  ungroup() %>%
+  select(-genus_only)
+
+species_observed %>% count(bioregion) # species per bioregion
+
 bioregion_stats
 
 # CTI top 10 (diagnostic plot) ----
@@ -530,6 +611,7 @@ nsw_rls_data <- structure(
     # Dataframes
     bruv_metadata = rls_metadata, # transect metadata (name kept for the app)
     overview_stats = overview_stats,
+    species_observed = species_observed,
     bioregion_stats = bioregion_stats,
     top_species = top_species,
     top_50_most_abundant_species_bioregion_status_year = top_50_most_abundant_species_bioregion_status_year,

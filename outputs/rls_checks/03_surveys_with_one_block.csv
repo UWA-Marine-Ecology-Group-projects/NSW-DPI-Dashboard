@@ -1,0 +1,41 @@
+survey_id,n_blocks,program,bioregion,location,site_code,site_name,date,depth_m
+2000856,1,RLS,Hawkesbury Shelf,Sydney,SYD54,Freshwater north,2009-09-27,8
+2000978,1,RLS,Hawkesbury Shelf,Sydney,SYD42,Inside North Head,2010-02-21,5.7
+2001054,1,RLS,Tweed-Moreton,Solitary Islands,SI1,Elbow Cave Mooring N Solitary Is,2009-03-15,8
+2001058,1,RLS,Hawkesbury Shelf,NSW - Central,NSW13,Terrigal Haven,2009-07-19,4.6
+2001228,1,RLS,Batemans Shelf,Jervis Bay,JBMP33,Summercloud Bay,2009-06-21,6
+2001249,1,RLS,Batemans Shelf,Batemans,BMP8,Tuross Lake boat ramp,2009-07-28,2
+2001403,1,RLS,Manning Shelf,Port Stephens - North,NSW23,Latitude Reef,2010-03-18,7.3
+2001589,1,RLS,Tweed-Moreton,Solitary Islands,SI23,Canyons North Solitary,2009-03-15,14
+2001859,1,RLS,Batemans Shelf,Jervis Bay,JBMP35,Dolphin Cove,2008-02-21,2.9
+2001860,1,RLS,Batemans Shelf,Jervis Bay,JBMP35,Dolphin Cove,2008-02-21,3
+2001861,1,RLS,Batemans Shelf,Jervis Bay,JBMP35,Dolphin Cove,2008-02-21,3.1
+2001862,1,RLS,Batemans Shelf,Jervis Bay,JBMP35,Dolphin Cove,2008-02-21,3.2
+2001863,1,RLS,Batemans Shelf,Jervis Bay,JBMP35,Dolphin Cove,2008-02-21,3.5
+2001864,1,RLS,Batemans Shelf,Jervis Bay,JBMP35,Dolphin Cove,2008-02-21,4
+2001865,1,RLS,Batemans Shelf,Jervis Bay,JBMP35,Dolphin Cove,2008-02-21,5
+2001866,1,RLS,Batemans Shelf,Jervis Bay,JBMP-S16,Bowens Island SW,2008-02-21,2
+2001867,1,RLS,Batemans Shelf,Jervis Bay,JBMP-S16,Bowens Island SW,2008-02-21,2.5
+2001868,1,RLS,Batemans Shelf,Jervis Bay,JBMP-S16,Bowens Island SW,2008-02-21,2.8
+2001869,1,RLS,Batemans Shelf,Jervis Bay,JBMP-S16,Bowens Island SW,2008-02-21,3
+2001870,1,RLS,Batemans Shelf,Jervis Bay,JBMP-S16,Bowens Island SW,2008-02-21,4
+2001871,1,RLS,Batemans Shelf,Jervis Bay,JBMP-S16,Bowens Island SW,2008-02-21,4.1
+2001872,1,RLS,Batemans Shelf,Jervis Bay,JBMP-S16,Bowens Island SW,2008-02-21,6
+2002783,1,RLS,Hawkesbury Shelf,Sydney,SYD28,Neilsen Park East,2011-05-14,3.5
+912340270,1,RLS,Manning Shelf,Port Stephens,PS2,Nth Shark Gutters,2012-05-11,15
+912346416,1,RLS,Batemans Shelf,Jervis Bay,JBMP-S17,Murrays Reef,2015-02-16,5.3
+912346417,1,RLS,Batemans Shelf,Jervis Bay,JBMP-S17,Murrays Reef,2015-02-16,5.2
+912353808,1,ATRC,Batemans Shelf,Batemans,BMP-S25,Bingi Bingi Point,2019-11-23,5.2
+923402942,1,RLS,Batemans Shelf,Batemans,BMP-S3,Belowla Island South West,2024-02-25,8
+923402944,1,RLS,Batemans Shelf,Batemans,BMP-S16,Jimmies Island,2024-02-24,10.2
+923402948,1,RLS,Batemans Shelf,Batemans,BMP28,Pretty Point NW,2024-02-24,6
+923402950,1,RLS,Batemans Shelf,Batemans,BMP-S1,Brush Island Mid North,2024-02-25,7
+923402951,1,RLS,Batemans Shelf,Batemans,BMP-S22,Garden Point,2024-02-24,5.1
+923404633,1,RLS,Batemans Shelf,Jervis Bay,JBMP13,Tubes JB,2024-03-25,5
+923404641,1,RLS,Batemans Shelf,Jervis Bay,JBMP26,Drum & Drum Sticks,2024-03-24,9
+923404649,1,RLS,Batemans Shelf,Jervis Bay,JBMP-S26,Outer Tubes,2024-03-25,5.2
+923404661,1,RLS,Batemans Shelf,Jervis Bay,JBMP-S22,Drum and Drumstick,2024-03-24,5.3
+923404664,1,RLS,Batemans Shelf,Jervis Bay,JBMP-S26,Outer Tubes,2024-03-25,5.1
+923404667,1,RLS,Batemans Shelf,Jervis Bay,JBMP-S2,The Docks 1 The Gulch,2024-03-23,10.3
+923404670,1,RLS,Batemans Shelf,Jervis Bay,JBMP13,Tubes JB,2024-03-25,8
+923404671,1,RLS,Batemans Shelf,Jervis Bay,JBMP-S17,Murrays Reef,2024-03-24,5

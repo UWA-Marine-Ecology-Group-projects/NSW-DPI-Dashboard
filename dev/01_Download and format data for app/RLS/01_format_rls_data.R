@@ -20,7 +20,7 @@
 #     "Actinopteri" relabelled as Actinopterygii)
 #   - Records not identified to at least family are dropped
 #   - Blocks are kept separate here. Metrics are calculated per block and then
-#     averaged to the transect (survey) in script 02, like DEW
+#     averaged to the transect (survey) in script 02
 #
 # Outputs (data/tidy/):
 #   - rls_surveys.rds  one row per transect (survey_id) with site, bioregion, status, date
@@ -90,7 +90,7 @@ bioregions <- st_read("data/spatial/Marine_Bioregions.shp") %>%
   select(bioregion)
 
 # NSW Sanctuary Zones (No-Take) ----
-sanctuary_zones <- readRDS("app_data/spatial/sa_state_mp.RDS") %>% # NSW state marine parks (CAPAD)
+sanctuary_zones <- readRDS("data/spatial/nsw_state_mp.RDS") %>% # NSW state marine parks (CAPAD)
   st_as_sf() %>%
   filter(zone_type %in% "Sanctuary Zone") %>%
   st_transform(3577) %>%
@@ -156,7 +156,7 @@ rls_blocks <- rls_fish_raw %>%
   semi_join(rls_surveys_final, by = "survey_id") %>%
   distinct(survey_id, block)
 
-# Surveys in the survey list with no fish data at all (can't tell if they are zeros or missing, so dropped like DEW)
+# Surveys in the survey list with no fish data at all (can't tell if they are zeros or missing, so dropped)
 surveys_without_fish <- anti_join(rls_surveys_final, rls_blocks, by = "survey_id")
 surveys_without_fish
 
@@ -179,7 +179,7 @@ rls_fish <- rls_fish_raw %>%
   mutate(class = if_else(class %in% c("Teleostei", "Actinopteri"), "Actinopterygii", class)) %>%
   filter(class %in% c("Actinopterygii", "Elasmobranchii")) %>%
 
-  # Split names into genus and species (same steps as DEW)
+  # Split names into genus and species
   separate(species_name, into = c("genus", "species"), extra = "merge", fill = "right", remove = FALSE) %>%
   mutate(species = str_remove_all(species, "\\.")) %>% # "spp." to "spp"
   mutate(genus = if_else(genus == family, "Unknown", genus)) %>% # e.g. "Labridae spp."

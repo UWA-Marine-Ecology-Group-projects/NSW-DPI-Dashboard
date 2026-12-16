@@ -15,3 +15,8 @@ secrets/
 scripts
 scripts/
 renv.lock
+README.md
+NSW Campaigns for Statewide BRUVs Reef Fish Dashboard.csv
+nsw_campaigns.csv
+outputs
+outputs/
