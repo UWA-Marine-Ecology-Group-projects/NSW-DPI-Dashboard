@@ -17,6 +17,16 @@ scale_fill_status   <- function(...) scale_fill_manual(values = status_cols, ...
 # BRUV and dive transect colours on the maps
 method_cols <- c("BRUVs" = dpird_cols[["navy"]], "Dive transects" = "#C600FF")
 
+# Habitat classes on the Habitat map (order of the pie slices), coloured
+# like what they are
+habitat_cols <- c(
+  "Macroalgae"            = "#7A8B2E",
+  "Seagrasses"            = "#2E8B57",
+  "Sessile invertebrates" = "#E07B39",
+  "Consolidated (hard)"   = "#5C5B57",
+  "Unconsolidated (soft)" = "#E3CF9A"
+)
+
 # Theme of the time plots
 theme_dashboard <- function(base_size = 16) {
   theme_minimal(base_size = base_size) +

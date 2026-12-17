@@ -19,6 +19,7 @@ ui <- page_navbar(
       href = "https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
     ),
     tags$link(rel = "stylesheet", href = "dpird.css"),
+    tags$script(src = "dpird.js"), # minimising cards
     tags$link(rel = "icon", type = "image/png", href = "favicon-32x32.png")
   ),
 
@@ -82,7 +83,7 @@ nav_panel(
       ),
 
       card(
-        card_header("Overview"),
+        collapsible_header("Overview"),
         card_body(
           p(HTML("Subtidal rocky reefs support many of NSW’s most ecologically, culturally and economically important fish species. Effective monitoring of these fish communities is essential for understanding ecosystem condition, detecting environmental change, and providing evidence to support the sustainable management of marine resources. This includes fisheries stock assessments, harvest strategies and broader marine estate management by providing independent information on the abundance, distribution and population structure of reef-associated fish species.")),
           p("This dashboard presents data collected through the NSW Statewide Baited Remote Underwater Video (BRUV) program, part of the NSW Marine Estate Management Strategy (MEMS) Subtidal Reef Monitoring Program, and the NSW Australian Temperate Reef Collaboration (NSW DPIRD and University of Tasmania) and the citizen science program Reef Life Survey. The program provides a consistent, long-term assessment of fish assemblages across NSW coastal waters, generating information on species diversity, relative abundance and spatial patterns. These data support the evaluation of environmental outcomes and help inform fisheries management, marine park management and evidence-based decision making across the NSW marine estate.")
@@ -93,7 +94,7 @@ nav_panel(
 
     card(
       full_screen = TRUE,
-      card_header("Map of sampling locations"),
+      collapsible_header("Map of sampling locations"),
       div(
         class = "map-full-wrapper",
         with_spinner(leafletOutput("map", height = "100%"))
@@ -153,6 +154,9 @@ nav_panel(
     div(
       class = "container-fluid",
 
+      # Name of the chosen bioregion
+      uiOutput("bioregion_title"),
+
       layout_columns(
         col_widths = c(7, 5),
 
@@ -161,7 +165,7 @@ nav_panel(
           min_height = 600,
           max_height = 800,
           full_screen = TRUE,
-          card_header("Survey Effort"),
+          collapsible_header("Survey Effort"),
           div(
             class = "map-full-wrapper",
             with_spinner(leafletOutput("bioregion_survey_effort", height = "100%"))
@@ -169,6 +173,9 @@ nav_panel(
         ),
 
         div(
+
+          # Photo of the chosen bioregion, with credit
+          uiOutput("bioregion_image"),
 
           h3("Bioregion overview"),
 
@@ -209,9 +216,20 @@ nav_panel(
           ))
       ),
 
+      # Habitat around each BRUV in the bioregion (BRUV imagery only, so the
+      # same for BRUVs and Dive). Starts minimised: the map has hundreds of pie
+      # charts, so it is only drawn when someone opens the card.
+      card(
+        class = "card-collapsed",
+        full_screen = TRUE,
+        collapsible_header("Habitat (from BRUV imagery)", collapsed = TRUE),
+        with_spinner(leafletOutput("bioregion_habitat_map", height = 560)),
+        card_footer(uiOutput("bioregion_habitat_summary"))
+      ),
+
       card(
         min_height = 500,
-        card_header("Most abundant species"),
+        collapsible_header("Most abundant species"),
         full_screen = TRUE,
 
         layout_sidebar(

@@ -9,7 +9,7 @@
 #   group:       heading in the "Choose a metric" dropdown
 #   label:       dropdown and plot title
 #   y_lab:       axis label of the time plot
-#   description: shown under the dropdown
+#   description: shown under the dropdown; HTML, so species names go in <em></em>
 #   top10:       TRUE for metrics with a "Top 10 species by year" plot
 metric_row <- function(id, group, label, y_lab, description, top10 = FALSE) {
   data.frame(id = id, group = group, label = label, y_lab = y_lab,
@@ -38,7 +38,7 @@ metric_table <- rbind(
   metric_row("targeted_abundance", "Fisheries", "Abundance of targeted species", n_fish,
              "Number of fish of species targeted by commercial or recreational fishers in NSW.", top10 = TRUE),
   metric_row("targeted_no_snapper_abundance", "Fisheries", "Abundance of targeted species (excl. snapper)", n_fish,
-             "Number of targeted fish, leaving out snapper (Chrysophrys auratus), which often dominates BRUV counts.", top10 = TRUE),
+             "Number of targeted fish, leaving out snapper (<em>Chrysophrys auratus</em>).", top10 = TRUE),
   metric_row("bycatch_abundance", "Fisheries", "Abundance of by-catch species", n_fish,
              "Number of fish of species caught as by-catch in NSW fisheries.", top10 = TRUE),
   metric_row("nontarget_abundance", "Fisheries", "Abundance of non-target species", n_fish,
@@ -143,10 +143,28 @@ metric_condition <- function(ids) {
 }
 
 # ---- sidebar controls ----------------------------------------------------------
+# Selectize rendering for species names: italic scientific name, then the
+# common name in brackets
+species_option_render_js <- "{
+  option: function(item, escape) { return '<div>' + italicSpecies(item.label, escape) + '</div>'; },
+  item:   function(item, escape) { return '<div>' + italicSpecies(item.label, escape) + '</div>'; }
+}"
+
+species_option_js <- tags$script(HTML("
+  function italicSpecies(label, escape) {
+    var m = /^(\\S+)\\s+(\\S+)(.*)$/.exec(label);
+    if (!m) return escape(label);
+    var genus = '<em>' + escape(m[1]) + '</em>';
+    var sp = /^spp?\\.?$/.test(m[2]) ? escape(m[2]) : '<em>' + escape(m[2]) + '</em>';
+    return genus + ' ' + sp + escape(m[3]);
+  }
+"))
+
 metric_select_ui <- function(prefix = "bioregion") {
   choices <- lapply(metric_groups, function(ids) stats::setNames(ids, unname(metric_defs[ids])))
 
   tagList(
+    species_option_js,
     selectInput(
       inputId = "metric",
       label = "Choose a metric:",
@@ -156,7 +174,7 @@ metric_select_ui <- function(prefix = "bioregion") {
     ),
 
     # Short description of the chosen metric
-    div(class = "metric-description", textOutput("metric_description")),
+    div(class = "metric-description", uiOutput("metric_description")),
 
     # Split targeted species into recreational / commercial panels
     conditionalPanel(
@@ -164,14 +182,17 @@ metric_select_ui <- function(prefix = "bioregion") {
       input_switch("target_split", "Split by fishery (recreational / commercial)", value = FALSE)
     ),
 
-    # Species picker (only for the "Choose a species" metric)
+    # Species picker (only for the "Choose a species" metric).
+    # Names are "Genus species (Common name)"; the scientific name is shown
+    # in italics (only the genus for "Genus spp").
     conditionalPanel(
       condition = metric_condition("species"),
-      selectInput(
+      selectizeInput(
         inputId = metric_species_input_id(prefix, "species"),
         label = "Choose a species:",
         choices = NULL,
-        width = "100%"
+        width = "100%",
+        options = list(render = I(species_option_render_js))
       )
     )
   )
@@ -188,13 +209,13 @@ metric_panel_ui <- function(prefix = "bioregion") {
 
       card(
         full_screen = TRUE,
-        card_header(textOutput("metric_panel_title", inline = TRUE)),
+        collapsible_header(uiOutput("metric_panel_title", inline = TRUE)),
         metric_plotOutput(prefix, "metric", "year", height = 600)
       ),
 
       card(
         full_screen = TRUE,
-        card_header("Spatial"),
+        collapsible_header(uiOutput("metric_panel_spatial_title", inline = TRUE)),
         metric_leafletOutput(prefix, "metric", "map", height = 600)
       )
     ),
@@ -204,7 +225,7 @@ metric_panel_ui <- function(prefix = "bioregion") {
       condition = metric_condition("total_abundance"),
       card(
         full_screen = TRUE,
-        card_header("Compare most abundant species by year"),
+        collapsible_header("Compare most abundant species by year"),
         layout_columns(
           col_widths = c(6, 6),
           div(
@@ -231,7 +252,7 @@ metric_panel_ui <- function(prefix = "bioregion") {
       condition = metric_condition(c("cti", ab_diagnostic_metrics)),
       card(
         full_screen = TRUE,
-        card_header(textOutput("metric_diagnostic_title", inline = TRUE)),
+        collapsible_header(textOutput("metric_diagnostic_title", inline = TRUE)),
         card_body(
           fillable = FALSE,
           input_switch("diagnostic_all_years", "Show all years (default: last 9 years sampled)", value = FALSE),
@@ -245,7 +266,7 @@ metric_panel_ui <- function(prefix = "bioregion") {
       condition = metric_condition("species_richness"),
       card(
         full_screen = TRUE,
-        card_header("Species accumulation"),
+        collapsible_header("Species accumulation"),
         metric_plotlyOutput(prefix, "species_richness", "diagnostic", height = 700)
       )
     ),
@@ -255,7 +276,7 @@ metric_panel_ui <- function(prefix = "bioregion") {
       condition = metric_condition("species"),
       card(
         full_screen = TRUE,
-        card_header("Length distribution"),
+        collapsible_header("Length distribution"),
         card_body(
           fillable = FALSE,
           input_switch(

@@ -24,20 +24,26 @@ base_map <- function(max_zoom = 20, current_zoom = 9) {
       lng2 = nsw_map_bounds$lng2, lat2 = nsw_map_bounds$lat2
     ) |>
     setView(lng = mean(nsw_bruv_data$bruv_metadata$longitude_dd), lat = mean_lat, current_zoom) |>
+    # Marine park zones get their own layer below everything else (Leaflet's
+    # overlays are at 400), so turning a park layer back on can't draw it over
+    # the sampling points or habitat pies
+    addMapPane("zones", zIndex = 350) |>
     addPolygons(
       data = state_mp,
       color = "black", weight = 1,
       fillColor = ~state_pal(zone_type), fillOpacity = 0.8,
       group = "NSW Marine Parks",
       popup = ~esc(comments),
-      label = ~comments
+      label = ~comments,
+      options = pathOptions(pane = "zones")
     ) |>
     addPolygons(
       data = commonwealth.mp,
       color = "black", weight = 1,
       fillColor = ~commonwealth.pal(zone), fillOpacity = 0.8,
       popup = ~esc(ZoneName),
-      group = "Commonwealth Marine Parks"
+      group = "Commonwealth Marine Parks",
+      options = pathOptions(pane = "zones")
     ) |>
     addLegend(
       pal = commonwealth.pal, values = commonwealth.mp$zone, opacity = 1,
@@ -271,6 +277,93 @@ server <- function(input, output, session) {
     years <- sort(unique(bioregion_metadata()$year))
     div(class = "year-chips", lapply(years, function(y) span(class = "year-chip", y)))
   })
+
+  # Bioregion title and photo ----
+  output$bioregion_title <- renderUI({
+    req(input$bioregion)
+    h2(class = "bioregion-title", input$bioregion)
+  })
+
+  output$bioregion_image <- renderUI({
+    req(input$bioregion)
+    img_info <- bioregion_images[[input$bioregion]]
+    if (is.null(img_info)) return(NULL)
+    div(
+      class = "bioregion-image",
+      tags$img(src = img_info$src, alt = img_info$alt),
+      span(class = "photo-credit", paste("Photo:", img_info$credit))
+    )
+  })
+
+  # Habitat ----
+  # One pie per BRUV with habitat annotations: the proportion of points in
+  # each habitat class. Habitat comes from BRUV imagery only, so it is the
+  # same whichever method is chosen.
+  bioregion_habitat <- reactive({
+    req(input$bioregion)
+    validate(need(!is.null(nsw_bruv_habitat),
+                  "No habitat data yet: run 03_format_habitat.R in dev/01_Download and format data for app/."))
+    dplyr::filter(nsw_bruv_habitat, bioregion == input$bioregion)
+  })
+
+  output$bioregion_habitat_map <- renderLeaflet({
+    hab <- bioregion_habitat()
+    validate(need(nrow(hab) > 0, "No BRUVs with habitat annotations in this bioregion."))
+
+    # Only the classes found in this bioregion, in the order of habitat_cols
+    classes <- names(habitat_cols)[colSums(hab[names(habitat_cols)]) > 0]
+
+    pct <- function(x) paste0(round(100 * x), "%")
+    popups <- vapply(seq_len(nrow(hab)), function(i) {
+      rows <- vapply(classes, function(cl) {
+        if (hab[[cl]][i] > 0) paste0(esc(cl), ": ", pct(hab[[cl]][i]), "<br>") else ""
+      }, character(1))
+      paste0(
+        site_popup(hab[i, ]),
+        paste(rows, collapse = ""),
+        "Points annotated: ", hab$n_points[i], "<br>",
+        if (!is.na(hab$mean_relief[i])) paste0("Mean relief (0\u20135): ", round(hab$mean_relief[i], 1)) else ""
+      )
+    }, character(1))
+
+    base_map(current_zoom = 6) |>
+      fit_to_points(hab) |>
+      leaflet.minicharts::addMinicharts(
+        lng = hab$longitude_dd,
+        lat = hab$latitude_dd,
+        type = "pie",
+        chartdata = as.matrix(hab[classes]),
+        colorPalette = unname(habitat_cols[classes]),
+        width = 20,
+        transitionTime = 0,
+        popup = leaflet.minicharts::popupArgs(html = popups),
+        legendPosition = "bottomleft"
+      ) |>
+      add_layers_control(character(0)) |>
+      hideGroup("Commonwealth Marine Parks")
+  }) |>
+    bindCache(input$bioregion, "habitat_map")
+
+  # Line under the map: how many BRUVs have habitat, and the average mix
+  output$bioregion_habitat_summary <- renderUI({
+    hab <- bioregion_habitat()
+    req(nrow(hab) > 0)
+    stats <- nsw_bruv_data$bioregion_stats
+    n_bruvs <- sum(stats$num_bruvs[stats$bioregion == input$bioregion])
+
+    mix <- sort(colMeans(hab[names(habitat_cols)]), decreasing = TRUE)
+    mix <- mix[mix > 0]
+    mix_text <- paste0(round(100 * mix), "% ", tolower(names(mix)), collapse = ", ")
+
+    p(
+      class = "habitat-summary",
+      HTML(paste0(
+        "Habitat annotated for <strong>", scales::comma(nrow(hab)), "</strong> of ",
+        scales::comma(n_bruvs), " BRUVs in this bioregion. Average cover: ", esc(mix_text), "."
+      ))
+    )
+  }) |>
+    bindCache(input$bioregion, "habitat_summary")
 
   # Most abundant species ----
   # Number of species to plot, kept to 1-20 whatever is typed in the box
@@ -1396,15 +1489,34 @@ server <- function(input, output, session) {
     bindCache(input$method, input$bioregion, input$metric, isTRUE(input$diagnostic_all_years), "metric_diagnostic")
 
   # Text for the chosen metric ----
-  output$metric_description <- renderText({
+  # Descriptions are written in R/metric_ui.R and may hold <em> for species names
+  output$metric_description <- renderUI({
     req(input$metric)
-    metric_descriptions[[input$metric]]
+    HTML(metric_descriptions[[input$metric]])
   })
 
-  output$metric_panel_title <- renderText({
+  # Card titles: "<metric> - Temporal trends" and "<metric> - Spatial trends".
+  # For a single species, its name (scientific name in italics) is the metric.
+  metric_title <- reactive({
     req(input$metric)
-    metric_defs[[input$metric]]
+    if (identical(input$metric, "species")) {
+      sp <- input[[metric_species_input_id("bioregion", "species")]]
+      req(sp)
+      parts <- regmatches(sp, regexec("^(\\S+) (\\S+)(.*)$", sp))[[1]]
+      if (length(parts) == 4) {
+        sci <- if (parts[3] %in% c("spp", "sp", "spp.", "sp.")) paste0("<em>", esc(parts[2]), "</em> ", esc(parts[3]))
+               else paste0("<em>", esc(parts[2]), " ", esc(parts[3]), "</em>")
+        paste0(sci, esc(parts[4]))
+      } else {
+        esc(sp)
+      }
+    } else {
+      esc(metric_defs[[input$metric]])
+    }
   })
+
+  output$metric_panel_title <- renderUI(HTML(paste(metric_title(), "\u2013 Temporal trends")))
+  output$metric_panel_spatial_title <- renderUI(HTML(paste(metric_title(), "\u2013 Spatial trends")))
 
   output$metric_diagnostic_title <- renderText({
     req(input$metric)

@@ -18,6 +18,35 @@ source("R/metric_ui.R") # metric table, output ids and the metric panel UI
 load("app_data/nsw_bruv_data.Rdata") # BRUVS
 load("app_data/nsw_rls_data.Rdata")  # Dive (RLS and ATRC), made in dev/01_Download and format data for app/RLS/
 
+# Habitat around each BRUV, made by dev/01_Download and format data for app/03_format_habitat.R
+habitat_path <- "app_data/nsw_bruv_habitat.rds"
+nsw_bruv_habitat <- if (file.exists(habitat_path)) readRDS(habitat_path) else NULL
+
+# Bioregion photos (in www/), shown on the Bioregion page with a credit ----
+# A bioregion with no entry shows no photo.
+bioregion_images <- list(
+  "Batemans Shelf" = list(
+    src = "About-Batemans-Marine-Park_NaroomaBeach_JustinGilligan_BMP.jpg",
+    alt = "Narooma Beach, Batemans Marine Park",
+    credit = "Justin Gilligan"
+  ),
+  "Hawkesbury Shelf" = list(
+    src = "Barrenjoey-Head-5-crimson-banded-wrasse-copyright-Renata-Pronk.jpg",
+    alt = "Crimson-banded wrasse at Barrenjoey Head",
+    credit = "Renata Pronk"
+  ),
+  "Manning Shelf" = list(
+    src = "PSGLMPRockpool4aDavid-Harasti-1.jpg",
+    alt = "Rock pool, Port Stephens-Great Lakes Marine Park",
+    credit = "David Harasti"
+  ),
+  "Tweed-Moreton" = list(
+    src = "CIAR_Gary-Shuttleworth_Australian-sawtail_open-water-above-rocky-reef_edited.jpg",
+    alt = "Australian sawtail over rocky reef, Cook Island Aquatic Reserve",
+    credit = "Gary Shuttleworth"
+  )
+)
+
 # Overview page numbers (BRUVS and Dive) ----
 ov_bruv <- nsw_bruv_data$overview_stats[1, ]
 ov_dive <- nsw_rls_data$overview_stats[1, ]
