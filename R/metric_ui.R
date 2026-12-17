@@ -199,6 +199,8 @@ metric_select_ui <- function(prefix = "bioregion") {
 }
 
 # ---- metric panel (built once in ui.R) ------------------------------------------
+# The time plot and map are open. The extra cards under them start minimised,
+# so their (slower) plots are only drawn when someone opens them.
 metric_panel_ui <- function(prefix = "bioregion") {
 
   tagList(
@@ -224,8 +226,9 @@ metric_panel_ui <- function(prefix = "bioregion") {
     conditionalPanel(
       condition = metric_condition("total_abundance"),
       card(
+        class = "card-collapsed",
         full_screen = TRUE,
-        collapsible_header("Compare most abundant species by year"),
+        collapsible_header("Compare most abundant species by year", collapsed = TRUE),
         layout_columns(
           col_widths = c(6, 6),
           div(
@@ -251,8 +254,9 @@ metric_panel_ui <- function(prefix = "bioregion") {
     conditionalPanel(
       condition = metric_condition(c("cti", ab_diagnostic_metrics)),
       card(
+        class = "card-collapsed",
         full_screen = TRUE,
-        collapsible_header(textOutput("metric_diagnostic_title", inline = TRUE)),
+        collapsible_header(textOutput("metric_diagnostic_title", inline = TRUE), collapsed = TRUE),
         card_body(
           fillable = FALSE,
           input_switch("diagnostic_all_years", "Show all years (default: last 9 years sampled)", value = FALSE),
@@ -265,8 +269,9 @@ metric_panel_ui <- function(prefix = "bioregion") {
     conditionalPanel(
       condition = metric_condition("species_richness"),
       card(
+        class = "card-collapsed",
         full_screen = TRUE,
-        collapsible_header("Species accumulation"),
+        collapsible_header("Species accumulation", collapsed = TRUE),
         metric_plotlyOutput(prefix, "species_richness", "diagnostic", height = 700)
       )
     ),
@@ -275,8 +280,9 @@ metric_panel_ui <- function(prefix = "bioregion") {
     conditionalPanel(
       condition = metric_condition("species"),
       card(
+        class = "card-collapsed",
         full_screen = TRUE,
-        collapsible_header("Length distribution"),
+        collapsible_header("Length distribution", collapsed = TRUE),
         card_body(
           fillable = FALSE,
           input_switch(
