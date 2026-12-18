@@ -396,3 +396,26 @@ html body .bslib-value-box.default .value-box-showcase > svg.fa {
   color: #FFFFFF;
   background: rgba(0, 0, 0, 0.45);
 }
+
+/* Maps: the app font at a readable size. Leaflet sets its own font
+   (12 px Helvetica) on cluster numbers, popups, tooltips and legends. */
+.leaflet-container { font-size: 0.875rem; }
+.leaflet-container .marker-cluster div,
+.leaflet-container .method-cluster,
+.leaflet-container .leaflet-popup-content,
+.leaflet-container .leaflet-tooltip,
+.leaflet-container .leaflet-control-layers,
+.leaflet-container .legend,
+.leaflet-container .info,
+.leaflet-container svg text {
+  font-family: var(--dpird-font) !important;
+}
+.leaflet-container .leaflet-popup-content { font-size: 0.9rem; line-height: 1.45; }
+.leaflet-container .leaflet-control-layers,
+.leaflet-container .legend,
+.leaflet-container .info { font-size: 0.875rem; line-height: 1.4; }
+.leaflet-container .method-cluster span { font-size: 0.85rem; font-weight: 500; }
+
+/* Year menu above the Habitat map */
+.habitat-year { padding: 0.75rem 1rem 0 1rem; }
+.habitat-year .form-group { margin-bottom: 0.25rem; }

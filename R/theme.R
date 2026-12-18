@@ -27,9 +27,51 @@ habitat_cols <- c(
   "Unconsolidated (soft)" = "#E3CF9A"
 )
 
+# Font of plots drawn in R ----
+# Roboto, the app font, from fonts/ (Apache 2.0 licence, fonts/LICENSE.txt).
+# Shiny draws plots with the ragg package when it is installed, and ragg finds
+# fonts registered with systemfonts. Without these packages the plots use the
+# standard sans-serif font instead.
+plot_font <- "sans"
+if (requireNamespace("ragg", quietly = TRUE) &&
+    requireNamespace("systemfonts", quietly = TRUE) &&
+    file.exists("fonts/Roboto-Regular.ttf")) {
+  # Registered under its own name, so it doesn't clash with a Roboto
+  # installed on the computer
+  if (!"Roboto DPIRD" %in% systemfonts::registry_fonts()$family) {
+    systemfonts::register_font(
+      name       = "Roboto DPIRD",
+      plain      = "fonts/Roboto-Regular.ttf",
+      bold       = "fonts/Roboto-Bold.ttf",
+      italic     = "fonts/Roboto-Italic.ttf",
+      bolditalic = "fonts/Roboto-BoldItalic.ttf"
+    )
+  }
+  plot_font <- "Roboto DPIRD"
+}
+
+# Font settings for the interactive (plotly) plots, drawn by the browser
+plotly_font <- list(
+  family = "Roboto, system-ui, 'Segoe UI', Arial, sans-serif",
+  size   = 15,
+  color  = dpird_cols[["ink"]]
+)
+
+# App text colour on top of a ggplot theme
+dashboard_text <- function() {
+  theme(text = element_text(colour = dpird_cols[["ink"]]),
+        axis.text = element_text(colour = dpird_cols[["ink"]]))
+}
+
+# Classic plot theme in the app font
+theme_classic_dashboard <- function(base_size = 15) {
+  theme_classic(base_size = base_size, base_family = plot_font) + dashboard_text()
+}
+
 # Theme of the time plots
-theme_dashboard <- function(base_size = 16) {
-  theme_minimal(base_size = base_size) +
+theme_dashboard <- function(base_size = 18) {
+  theme_minimal(base_size = base_size, base_family = plot_font) +
+    dashboard_text() +
     theme(
       panel.grid.minor = element_blank(),
       strip.text = element_text(hjust = 0, face = "bold"),

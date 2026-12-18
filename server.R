@@ -299,16 +299,36 @@ server <- function(input, output, session) {
   # One pie per BRUV with habitat annotations: the proportion of points in
   # each habitat class. Habitat comes from BRUV imagery only, so it is the
   # same whichever method is chosen.
+  # Year of each BRUV, from its date (as in 02_Create Metrics.R)
+  habitat_years <- function(hab) substr(as.character(hab$date), 1, 4)
+
+  # Year menu: the years with habitat in the chosen bioregion
+  observeEvent(input$bioregion, {
+    yrs <- if (is.null(nsw_bruv_habitat)) {
+      character(0)
+    } else {
+      sort(unique(habitat_years(nsw_bruv_habitat[nsw_bruv_habitat$bioregion == input$bioregion, ])))
+    }
+    updateSelectInput(session, "habitat_year", choices = c("All years", yrs), selected = "All years")
+  })
+
+  # BRUVs with habitat in the chosen bioregion and year
   bioregion_habitat <- reactive({
-    req(input$bioregion)
+    req(input$bioregion, input$habitat_year)
     validate(need(!is.null(nsw_bruv_habitat),
                   "No habitat data yet: run 03_format_habitat.R in dev/01_Download and format data for app/."))
-    dplyr::filter(nsw_bruv_habitat, bioregion == input$bioregion)
+    hab <- dplyr::filter(nsw_bruv_habitat, bioregion == input$bioregion)
+    if (input$habitat_year != "All years") hab <- hab[habitat_years(hab) == input$habitat_year, ]
+    hab
   })
 
   output$bioregion_habitat_map <- renderLeaflet({
     hab <- bioregion_habitat()
-    validate(need(nrow(hab) > 0, "No BRUVs with habitat annotations in this bioregion."))
+    validate(need(nrow(hab) > 0, if (identical(input$habitat_year, "All years")) {
+      "No BRUVs with habitat annotations in this bioregion."
+    } else {
+      paste("No BRUVs with habitat annotations in", input$habitat_year)
+    }))
 
     # Only the classes found in this bioregion, in the order of habitat_cols
     classes <- names(habitat_cols)[colSums(hab[names(habitat_cols)]) > 0]
@@ -342,7 +362,7 @@ server <- function(input, output, session) {
       add_layers_control(character(0)) |>
       hideGroup("Commonwealth Marine Parks")
   }) |>
-    bindCache(input$bioregion, "habitat_map")
+    bindCache(input$bioregion, input$habitat_year, "habitat_map")
 
   # Line under the map: how many BRUVs have habitat, and the average mix
   output$bioregion_habitat_summary <- renderUI({
@@ -350,6 +370,15 @@ server <- function(input, output, session) {
     req(nrow(hab) > 0)
     stats <- nsw_bruv_data$bioregion_stats
     n_bruvs <- sum(stats$num_bruvs[stats$bioregion == input$bioregion])
+    where <- "this bioregion"
+    if (input$habitat_year != "All years") {
+      # All BRUVs deployed in the bioregion that year, with or without habitat
+      md <- nsw_bruv_data$bruv_metadata
+      if (inherits(md, "sf")) md <- sf::st_drop_geometry(md)
+      md <- md[md$bioregion == input$bioregion & as.character(md$year) == input$habitat_year, ]
+      n_bruvs <- if ("sample_url" %in% names(md)) dplyr::n_distinct(md$sample_url) else nrow(md)
+      where <- paste("this bioregion in", input$habitat_year)
+    }
 
     mix <- sort(colMeans(hab[names(habitat_cols)]), decreasing = TRUE)
     mix <- mix[mix > 0]
@@ -359,11 +388,11 @@ server <- function(input, output, session) {
       class = "habitat-summary",
       HTML(paste0(
         "Habitat annotated for <strong>", scales::comma(nrow(hab)), "</strong> of ",
-        scales::comma(n_bruvs), " BRUVs in this bioregion. Average cover: ", esc(mix_text), "."
+        scales::comma(n_bruvs), " BRUVs in ", where, ". Average cover: ", esc(mix_text), "."
       ))
     )
   }) |>
-    bindCache(input$bioregion, "habitat_summary")
+    bindCache(input$bioregion, input$habitat_year, "habitat_summary")
 
   # Most abundant species ----
   # Number of species to plot, kept to 1-20 whatever is typed in the box
@@ -397,8 +426,8 @@ server <- function(input, output, session) {
     p <- ggplot(plot_df, aes(x = average_abundance, y = label, fill = status)) +
       labs(x = paste("Average abundance per", sample_unit()), y = NULL, fill = NULL) +
       scale_x_continuous(expand = expansion(mult = c(0, 0.05))) +
-      theme_classic() +
-      theme(legend.position = "bottom", axis.text.y = ggtext::element_markdown(size = 12))
+      theme_classic_dashboard() +
+      theme(legend.position = "bottom", axis.text.y = ggtext::element_markdown(size = 14))
 
     if (include_status) {
       dodge <- position_dodge(width = 0.75)
@@ -706,8 +735,8 @@ server <- function(input, output, session) {
       scale_fill_status() +
       scale_x_continuous(expand = expansion(mult = c(0, 0.05))) +
       labs(x = paste("Average abundance per", sample_unit()), y = NULL, title = selected_year, fill = NULL) +
-      theme_classic() +
-      theme(legend.position = "bottom", axis.text.y = ggtext::element_markdown(size = 12))
+      theme_classic_dashboard() +
+      theme(legend.position = "bottom", axis.text.y = ggtext::element_markdown(size = 14))
   }
 
   # Left and right plots: each year compared with the other
@@ -748,7 +777,7 @@ server <- function(input, output, session) {
     ggplot(df, aes(x = tidytext::reorder_within(label, rls_thermal_niche, year), y = maxn, fill = rls_thermal_niche)) +
       geom_col(colour = "black", linewidth = 0.25) +
       geom_errorbar(aes(ymin = pmax(maxn - se, 0), ymax = maxn + se), width = 0.2) +
-      geom_text(aes(y = max_maxn + 1, label = paste0(niche_lab, "°C")), hjust = 0, size = 3.5) +
+      geom_text(aes(y = max_maxn + 1, label = paste0(niche_lab, "°C")), hjust = 0, size = 5) +
       coord_flip(clip = "off") +
       facet_wrap(~year, scales = "free_y") +
       tidytext::scale_x_reordered() +
@@ -766,11 +795,11 @@ server <- function(input, output, session) {
       ) +
       guides(fill = "none") +
       labs(x = "Species", y = expression(Log[10]~(Average~abundance~+~1))) +
-      theme_classic() +
+      theme_classic_dashboard() +
       theme(
-        axis.text.y = ggtext::element_markdown(size = 12),
-        axis.text.x = element_text(size = 13),
-        strip.text  = element_text(size = 14, face = "bold")
+        axis.text.y = ggtext::element_markdown(size = 14),
+        axis.text.x = element_text(size = 15),
+        strip.text  = element_text(size = 16, face = "bold")
       )
   }
 
@@ -1140,9 +1169,7 @@ server <- function(input, output, session) {
           align = "left"
         ),
 
-        font = list(
-          family = "Barlow"
-        ),
+        font = plotly_font,
 
         margin = list(
           l = 80,
@@ -1366,6 +1393,16 @@ server <- function(input, output, session) {
   make_species_length_plot <- function(df, facet_by_year = FALSE) {
     validate(need(nrow(df) > 0, paste("No length measurements available for", selected_species())))
 
+    # Longest fish measured: one dashed line for each year panel, or one line
+    # for all years when the plot isn't split by year
+    max_df <- dplyr::filter(df, count > 0)
+    max_df <- if (facet_by_year) {
+      dplyr::summarise(dplyr::group_by(max_df, year), max_length = max(length_mm), .groups = "drop")
+    } else {
+      dplyr::summarise(max_df, max_length = max(length_mm))
+    }
+    max_df$label <- paste0("Max ", scales::comma(max_df$max_length), " mm")
+
     p <- ggplot(df, aes(x = length_mm, fill = status, weight = count)) +
       geom_histogram(
         aes(y = after_stat(density * width)),
@@ -1376,17 +1413,26 @@ server <- function(input, output, session) {
         colour = "white",
         linewidth = 0.2
       ) +
+      geom_vline(
+        data = max_df, aes(xintercept = max_length), inherit.aes = FALSE,
+        linetype = "dashed", linewidth = 0.6, colour = dpird_cols[["navy"]]
+      ) +
+      geom_text(
+        data = max_df, aes(x = max_length, y = Inf, label = label), inherit.aes = FALSE,
+        hjust = 1.05, vjust = 1.6, size = 4.5, family = plot_font, colour = dpird_cols[["navy"]]
+      ) +
       scale_fill_status(drop = FALSE) +
       scale_x_continuous(expand = expansion(mult = c(0.01, 0.02))) +
       scale_y_continuous(labels = scales::label_percent()) +
       labs(x = "Fish length (mm)", y = "Proportion of fish measured", fill = NULL) +
-      theme_minimal(base_size = 16) +
+      theme_minimal(base_size = 18, base_family = plot_font) +
+      dashboard_text() +
       theme(legend.position = "bottom", panel.grid.minor = element_blank())
 
     if (facet_by_year) {
       p <- p +
         facet_wrap(~ year, ncol = 3) +
-        theme(strip.text = element_text(size = 14, face = "bold"))
+        theme(strip.text = element_text(size = 16, face = "bold"))
     }
     p
   }
@@ -1454,12 +1500,12 @@ server <- function(input, output, session) {
         expand = expansion(mult = c(0, 0.08))
       ) +
       labs(x = trimws(x_lab), y = NULL, fill = NULL) +
-      theme_classic() +
+      theme_classic_dashboard() +
       theme(
         legend.position = "bottom",
-        axis.text.y = ggtext::element_markdown(size = 12),
+        axis.text.y = ggtext::element_markdown(size = 14),
         strip.background = element_blank(),
-        strip.text = element_text(size = 12, face = "bold")
+        strip.text = element_text(size = 16, face = "bold")
       )
   }
 

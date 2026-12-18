@@ -223,6 +223,10 @@ nav_panel(
         class = "card-collapsed",
         full_screen = TRUE,
         collapsible_header("Habitat (from BRUV imagery)", collapsed = TRUE),
+        div(
+          class = "habitat-year",
+          selectInput("habitat_year", "Year sampled", choices = "All years", width = "200px")
+        ),
         with_spinner(leafletOutput("bioregion_habitat_map", height = 560)),
         card_footer(uiOutput("bioregion_habitat_summary"))
       ),

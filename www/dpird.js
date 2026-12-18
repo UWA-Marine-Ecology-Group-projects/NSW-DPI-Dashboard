@@ -15,6 +15,9 @@ $(document).on('click', '.card-collapse-btn', function (e) {
         var w = HTMLWidgets.find('#' + this.id);
         if (w && w.getMap) w.getMap().invalidateSize();
       });
+      // Shiny only draws outputs it knows are visible: the 'shown' event
+      // makes it check again (otherwise a plot can wait with a spinner)
+      card.trigger('shown');
       $(window).trigger('resize');
     }, 50);
   }

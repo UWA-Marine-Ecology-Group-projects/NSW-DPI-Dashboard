@@ -7,7 +7,13 @@ library(here)
 library(sf)
 library(vegan)
 
-common_names <- CheckEM::australia_life_history %>%
+# Life-history table with the values DPIRD confirmed filled in (thermal
+# niches, sizes at maturity) and the confirmed species groups: see
+# confirm_lists.R. Used below wherever CheckEM's table was used.
+source("dev/01_Download and format data for app/confirm_lists.R")
+life_history <- nsw_life_history()
+
+common_names <- life_history %>%
   select(family, genus, species, australian_common_name)
 
 # TODO - should Pseudocaranx georgianus be spp in everything?
@@ -105,7 +111,7 @@ bioregions <- bruv_metadata %>%
 # state_mp <- saveRDS(state_shp, "data/spatial/nsw_state_mp.RDS")
 
 # Get list of fish/shark/rays species ----
-fishes <- CheckEM::australia_life_history %>%
+fishes <- life_history %>%
   dplyr::filter(class %in% c("Actinopterygii", "Elasmobranchii")) %>%
   dplyr::select(family, genus, species, rls_thermal_niche, australian_common_name)
 
@@ -164,7 +170,7 @@ species_richness_samples <- bruv_count %>%
 ## CTI ----
 cti_samples <- bruv_count %>%
   left_join(bruv_metadata) %>%
-  CheckEM::create_cti() %>%
+  CheckEM::create_cti(life_history = life_history) %>%
   dplyr::full_join(count_samples) %>%
   dplyr::filter(!is.na(cti)) %>%
   dplyr::mutate(metric = "cti") %>%
@@ -188,7 +194,7 @@ distinct_species <- samples_missing_cti %>% distinct(family, genus, species)
 # TODO # 13 samples missing fish - ask Tim what to do for samples that did not observe any fish? Todd and I spoke about it and I think that I remove them.
 
 ## BLT ----
-large_bodied_carnivores <- CheckEM::australia_life_history %>%
+large_bodied_carnivores <- life_history %>%
   dplyr::filter(fb_trophic_level > 2.8) %>%
   dplyr::filter(length_max_cm > 40) %>%
   dplyr::filter(class %in% "Actinopterygii") %>%
@@ -212,7 +218,7 @@ nsw_lbc <- semi_join(large_bodied_carnivores, bruv_count) %>%
 # 69 species in NSW data that have trophic level over 2.8 and max length above 400 mm
 # only 20 of them have a size of maturity
 
-genus_length <- CheckEM::australia_life_history %>%
+genus_length <- life_history %>%
   dplyr::group_by(family, genus) %>%
   summarise(fb_genus_a = mean(fb_a, na.rm = T),
             fb_genus_b = mean(fb_b, na.rm = T),
@@ -310,15 +316,15 @@ alt_samples <- length_mass_lbc %>%
   dplyr::rename(value = number) %>%
   dplyr::select(campaignid, sample, sample_url, metric, value) 
 
-lh <- CheckEM::australia_life_history
+lh <- life_history
 
 # Teleosts (bony fish) only, for B20, B30, A20 and A30
-teleosts <- CheckEM::australia_life_history %>%
+teleosts <- life_history %>%
   dplyr::filter(class %in% "Actinopterygii") %>%
   dplyr::distinct(family, genus, species)
 
 length_for_size_biomass <- bruv_length %>%
-  left_join(CheckEM::australia_life_history) %>%
+  left_join(life_history) %>%
   dplyr::left_join(genus_length) %>%
   dplyr::mutate(fb_a = if_else(is.na(fb_a), fb_genus_a, fb_a),
                 fb_b = if_else(is.na(fb_b), fb_genus_b, fb_b),
@@ -495,24 +501,10 @@ top_10_b30 <- fish_bigger_300_status %>%
                 value = avg_mass_g / 1000, se = se_mass / 1000)
 
 # Group abundance metrics ----
-# Sum of MaxN for all species in each group, per BRUV (zero where none seen)
-#   - Elasmobranchs: class Elasmobranchii (sharks and rays)
-#   - Wrasses: Labridae (and Odacidae, if listed separately)
-#   - Sparids: Sparidae
-#   - Morwongs: Cheilodactylidae, plus Latridae morwongs (not the trumpeters
-#     Latris, Latridopsis and Mendosoma)
-group_species <- CheckEM::australia_life_history %>%
-  dplyr::mutate(
-    group = dplyr::case_when(
-      class %in% "Elasmobranchii" ~ "elasmobranch_abundance",
-      family %in% c("Labridae", "Odacidae") ~ "wrasse_abundance",
-      family %in% "Sparidae" ~ "sparid_abundance",
-      family %in% "Cheilodactylidae" ~ "morwong_abundance",
-      family %in% "Latridae" & !genus %in% c("Latris", "Latridopsis", "Mendosoma") ~ "morwong_abundance"
-    )
-  ) %>%
-  dplyr::filter(!is.na(group)) %>%
-  dplyr::distinct(family, genus, species, group)
+# Sum of MaxN for all species in each group, per BRUV (zero where none seen).
+# Elasmobranchs, wrasses, sparids and morwongs: the rule and DPIRD's changes
+# to it are in confirm_lists.R (nsw_species_groups())
+group_species <- nsw_species_groups(life_history)
 
 group_metric_names <- c("elasmobranch_abundance", "wrasse_abundance", "sparid_abundance", "morwong_abundance")
 
@@ -895,7 +887,7 @@ metrics
 
 # Diagnostic plots ----
 # CTI -----
-sti <- CheckEM::australia_life_history %>%
+sti <- life_history %>%
   clean_names() %>%
   dplyr::select(family, genus, species, rls_thermal_niche) %>%
   mutate(scientific = paste(family, genus, species, sep = " ")) %>%
